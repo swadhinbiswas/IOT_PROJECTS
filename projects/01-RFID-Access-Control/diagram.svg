@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#1e293b"/></linearGradient>
+<filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.35"/></filter>
+<marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#94a3b8"/></marker></defs>
+<rect width="900" height="520" fill="url(#bg)" rx="18"/>
+<text x="450.0" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#f1f5f9" font-weight="bold">RFID Access Control with LCD</text>
+<text x="450.0" y="64" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#94a3b8">Circuit / Block Diagram</text>
+<line x1="165.0" y1="315.0" x2="165.0" y2="175.0" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arrow)" opacity="0.9"/>
+<text x="165.0" y="237.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#cbd5e1">Scan UID</text>
+<line x1="165.0" y1="175.0" x2="450.0" y2="240.0" stroke="#34d399" stroke-width="2.5" marker-end="url(#arrow)" opacity="0.9"/>
+<text x="307.5" y="199.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#cbd5e1">SPI (SS/SCK/MOSI/MISO/RST)</text>
+<line x1="450.0" y1="240.0" x2="730.0" y2="175.0" stroke="#a78bfa" stroke-width="2.5" marker-end="url(#arrow)" opacity="0.9"/>
+<text x="590.0" y="199.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#cbd5e1">I2C (SDA/SCL)</text>
+<line x1="450.0" y1="240.0" x2="730.0" y2="315.0" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arrow)" opacity="0.9"/>
+<text x="590.0" y="269.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#cbd5e1">UART 9600</text>
+<line x1="450.0" y1="390.0" x2="450.0" y2="240.0" stroke="#fbbf24" stroke-width="2.5" marker-end="url(#arrow)" opacity="0.9"/>
+<text x="450.0" y="307.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#cbd5e1">Power</text>
+<line x1="450.0" y1="390.0" x2="165.0" y2="175.0" stroke="#fbbf24" stroke-width="2.5" marker-end="url(#arrow)" opacity="0.9"/>
+<text x="307.5" y="274.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#cbd5e1">3.3V</text>
+<line x1="450.0" y1="390.0" x2="730.0" y2="175.0" stroke="#fbbf24" stroke-width="2.5" marker-end="url(#arrow)" opacity="0.9"/>
+<text x="590.0" y="274.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#cbd5e1">5V</text>
+<g filter="url(#shadow)"><rect x="350" y="200" width="200" height="80" rx="12" fill="#2563eb" stroke="#e2e8f0" stroke-opacity="0.25" stroke-width="1.5"/></g>
+<text x="450.0" y="232.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold">ESP32</text>
+<text x="450.0" y="250.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#e2e8f0" font-weight="normal">Main Controller</text>
+<g filter="url(#shadow)"><rect x="80" y="140" width="170" height="70" rx="12" fill="#059669" stroke="#e2e8f0" stroke-opacity="0.25" stroke-width="1.5"/></g>
+<text x="165.0" y="167.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold">MFRC522</text>
+<text x="165.0" y="185.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#e2e8f0" font-weight="normal">RFID Reader</text>
+<g filter="url(#shadow)"><rect x="80" y="280" width="170" height="70" rx="12" fill="#0d9488" stroke="#e2e8f0" stroke-opacity="0.25" stroke-width="1.5"/></g>
+<text x="165.0" y="307.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold">RFID Card/Tag</text>
+<text x="165.0" y="325.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#e2e8f0" font-weight="normal">13.56 MHz</text>
+<g filter="url(#shadow)"><rect x="640" y="140" width="180" height="70" rx="12" fill="#7c3aed" stroke="#e2e8f0" stroke-opacity="0.25" stroke-width="1.5"/></g>
+<text x="730.0" y="167.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold">16x2 I2C LCD</text>
+<text x="730.0" y="185.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#e2e8f0" font-weight="normal">Status Display</text>
+<g filter="url(#shadow)"><rect x="640" y="280" width="180" height="70" rx="12" fill="#475569" stroke="#e2e8f0" stroke-opacity="0.25" stroke-width="1.5"/></g>
+<text x="730.0" y="307.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold">Serial Monitor</text>
+<text x="730.0" y="325.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#e2e8f0" font-weight="normal">Debug/UID Log</text>
+<g filter="url(#shadow)"><rect x="350" y="360" width="200" height="60" rx="12" fill="#b45309" stroke="#e2e8f0" stroke-opacity="0.25" stroke-width="1.5"/></g>
+<text x="450.0" y="382.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold">3.3V / 5V Power</text>
+<text x="450.0" y="400.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#e2e8f0" font-weight="normal">Common GND</text>
+<text x="880" y="502" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#64748b">swadhinbiswas.cse@gmail.com | github.com/swadhinbiswas</text>
+</svg>
