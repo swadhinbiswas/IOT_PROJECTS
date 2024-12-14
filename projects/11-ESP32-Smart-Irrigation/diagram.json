@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "author": "Swadhin Biswas",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-slide-potentiometer",
+      "id": "pot",
+      "top": 360,
+      "left": 200,
+      "attrs": {
+        "value": "80"
+      }
+    },
+    {
+      "type": "wokwi-relay-module",
+      "id": "relay",
+      "top": 360,
+      "left": 420,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led",
+      "top": 700,
+      "left": 420,
+      "attrs": {
+        "color": "red"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:D34",
+      "pot:SIG",
+      "",
+      []
+    ],
+    [
+      "pot:VCC",
+      "esp:5V",
+      "",
+      []
+    ],
+    [
+      "pot:GND",
+      "esp:GND",
+      "",
+      []
+    ],
+    [
+      "esp:D26",
+      "relay:IN",
+      "",
+      []
+    ],
+    [
+      "relay:VCC",
+      "esp:5V",
+      "",
+      []
+    ],
+    [
+      "relay:GND",
+      "esp:GND",
+      "",
+      []
+    ],
+    [
+      "esp:D2",
+      "led:A",
+      "",
+      []
+    ],
+    [
+      "led:C",
+      "esp:GND",
+      "",
+      []
+    ]
+  ],
+  "dependencies": {}
+}
