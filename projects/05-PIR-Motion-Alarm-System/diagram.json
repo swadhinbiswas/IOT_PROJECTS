@@ -27,31 +27,31 @@
   ],
   "connections": [
     [
-      "esp:D13",
-      "pir:out",
+      "esp:13",
+      "pir:OUT",
       "",
       []
     ],
     [
-      "esp:D12",
-      "bz:+",
+      "esp:12",
+      "bz:2",
       "",
       []
     ],
     [
-      "pir:vcc",
+      "pir:VCC",
       "esp:5V",
       "",
       []
     ],
     [
-      "pir:gnd",
+      "pir:GND",
       "esp:GND",
       "",
       []
     ],
     [
-      "bz:-",
+      "bz:1",
       "esp:GND",
       "",
       []

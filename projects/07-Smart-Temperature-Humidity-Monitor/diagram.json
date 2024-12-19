@@ -23,7 +23,7 @@
   ],
   "connections": [
     [
-      "esp:D4",
+      "esp:4",
       "dht:SDA",
       "",
       []

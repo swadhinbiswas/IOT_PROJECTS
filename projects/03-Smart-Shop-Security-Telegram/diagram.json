@@ -34,55 +34,55 @@
   ],
   "connections": [
     [
-      "esp:D18",
-      "us:trig",
+      "esp:18",
+      "us:TRIG",
       "",
       []
     ],
     [
-      "esp:D19",
-      "us:echo",
+      "esp:19",
+      "us:ECHO",
       "",
       []
     ],
     [
-      "esp:D2",
-      "pir:out",
+      "esp:2",
+      "pir:OUT",
       "",
       []
     ],
     [
-      "esp:D23",
-      "bz:+",
+      "esp:23",
+      "bz:2",
       "",
       []
     ],
     [
-      "us:vcc",
+      "us:VCC",
       "esp:5V",
       "",
       []
     ],
     [
-      "us:gnd",
+      "us:GND",
       "esp:GND",
       "",
       []
     ],
     [
-      "pir:vcc",
+      "pir:VCC",
       "esp:5V",
       "",
       []
     ],
     [
-      "pir:gnd",
+      "pir:GND",
       "esp:GND",
       "",
       []
     ],
     [
-      "bz:-",
+      "bz:1",
       "esp:GND",
       "",
       []

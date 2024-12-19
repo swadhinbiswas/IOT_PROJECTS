@@ -27,37 +27,37 @@
   ],
   "connections": [
     [
-      "esp:D2",
-      "us:trig",
+      "esp:2",
+      "us:TRIG",
       "",
       []
     ],
     [
-      "esp:D4",
-      "us:echo",
+      "esp:4",
+      "us:ECHO",
       "",
       []
     ],
     [
-      "esp:D5",
-      "bz:+",
+      "esp:5",
+      "bz:2",
       "",
       []
     ],
     [
-      "us:vcc",
+      "us:VCC",
       "esp:5V",
       "",
       []
     ],
     [
-      "us:gnd",
+      "us:GND",
       "esp:GND",
       "",
       []
     ],
     [
-      "bz:-",
+      "bz:1",
       "esp:GND",
       "",
       []
