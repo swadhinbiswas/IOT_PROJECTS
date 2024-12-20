@@ -12,25 +12,25 @@
 <text x="24" y="49" font-family="Arial,sans-serif" font-size="11" fill="#94a3b8">MQ-135 air quality is shown on OLED + web page; LED warns on poor air</text>
 <text x="1078" y="32" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#38bdf8">ANIMATED WIRING DIAGRAM</text>
 <path d="M 158.0 264.4 C 321.8 264.4, 321.8 337.2, 485.6 337.2" fill="none" stroke="#d97706" stroke-width="3" opacity="0.9" id="wire0"/>
-<circle r="4.2" fill="#d97706"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 158.0 264.4 C 321.8 264.4, 321.8 337.2, 485.6 337.2"/></circle>
+<circle cx="158.0" cy="264.4" r="4.2" fill="#d97706"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 158.0 264.4 C 321.8 264.4, 321.8 337.2, 485.6 337.2"/></circle>
 <path d="M 614.4 376.4 C 740.2 376.4, 740.2 259.6, 866.0 259.6" fill="none" stroke="#7c3aed" stroke-width="3" opacity="0.9" id="wire1"/>
-<circle r="4.2" fill="#7c3aed"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 614.4 376.4 C 740.2 376.4, 740.2 259.6, 866.0 259.6"/></circle>
+<circle cx="614.4" cy="376.4" r="4.2" fill="#7c3aed"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 614.4 376.4 C 740.2 376.4, 740.2 259.6, 866.0 259.6"/></circle>
 <path d="M 614.4 398.8 C 749.2 398.8, 749.2 259.6, 884.0 259.6" fill="none" stroke="#7c3aed" stroke-width="3" opacity="0.9" id="wire2"/>
-<circle r="4.2" fill="#7c3aed"><animateMotion dur="3.0s" repeatCount="indefinite" path="M 614.4 398.8 C 749.2 398.8, 749.2 259.6, 884.0 259.6"/></circle>
+<circle cx="614.4" cy="398.8" r="4.2" fill="#7c3aed"><animateMotion dur="3.0s" repeatCount="indefinite" path="M 614.4 398.8 C 749.2 398.8, 749.2 259.6, 884.0 259.6"/></circle>
 <path d="M 485.6 359.6 C 663.0 359.6, 663.0 438.4, 840.5 438.4" fill="none" stroke="#f97316" stroke-width="3" opacity="0.9" id="wire3"/>
-<circle r="4.2" fill="#f97316"><animateMotion dur="3.4s" repeatCount="indefinite" path="M 485.6 359.6 C 663.0 359.6, 663.0 438.4, 840.5 438.4"/></circle>
+<circle cx="485.6" cy="359.6" r="4.2" fill="#f97316"><animateMotion dur="3.4s" repeatCount="indefinite" path="M 485.6 359.6 C 663.0 359.6, 663.0 438.4, 840.5 438.4"/></circle>
 <path d="M 70.0 620.0 C 102.0 620.0, 102.0 264.4, 134.0 264.4" fill="none" stroke="#ef4444" stroke-width="3" opacity="0.9" id="wire4"/>
-<circle r="4.2" fill="#ef4444"><animateMotion dur="3.8s" repeatCount="indefinite" path="M 70.0 620.0 C 102.0 620.0, 102.0 264.4, 134.0 264.4"/></circle>
+<circle cx="70.0" cy="620.0" r="4.2" fill="#ef4444"><animateMotion dur="3.8s" repeatCount="indefinite" path="M 70.0 620.0 C 102.0 620.0, 102.0 264.4, 134.0 264.4"/></circle>
 <path d="M 70.0 620.0 C 459.0 620.0, 459.0 259.6, 848.0 259.6" fill="none" stroke="#ef4444" stroke-width="3" opacity="0.9" id="wire5"/>
-<circle r="4.2" fill="#ef4444"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 70.0 620.0 C 459.0 620.0, 459.0 259.6, 848.0 259.6"/></circle>
+<circle cx="70.0" cy="620.0" r="4.2" fill="#ef4444"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 70.0 620.0 C 459.0 620.0, 459.0 259.6, 848.0 259.6"/></circle>
 <path d="M 158.0 331.6 C 149.0 331.6, 149.0 620.0, 140.0 620.0" fill="none" stroke="#334155" stroke-width="3" opacity="0.9" id="wire6"/>
-<circle r="4.2" fill="#334155"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 158.0 331.6 C 149.0 331.6, 149.0 620.0, 140.0 620.0"/></circle>
+<circle cx="158.0" cy="331.6" r="4.2" fill="#334155"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 158.0 331.6 C 149.0 331.6, 149.0 620.0, 140.0 620.0"/></circle>
 <path d="M 866.0 320.4 C 503.0 320.4, 503.0 620.0, 140.0 620.0" fill="none" stroke="#334155" stroke-width="3" opacity="0.9" id="wire7"/>
-<circle r="4.2" fill="#334155"><animateMotion dur="3.0s" repeatCount="indefinite" path="M 866.0 320.4 C 503.0 320.4, 503.0 620.0, 140.0 620.0"/></circle>
+<circle cx="866.0" cy="320.4" r="4.2" fill="#334155"><animateMotion dur="3.0s" repeatCount="indefinite" path="M 866.0 320.4 C 503.0 320.4, 503.0 620.0, 140.0 620.0"/></circle>
 <path d="M 849.5 438.4 C 494.8 438.4, 494.8 620.0, 140.0 620.0" fill="none" stroke="#334155" stroke-width="3" opacity="0.9" id="wire8"/>
-<circle r="4.2" fill="#334155"><animateMotion dur="3.4s" repeatCount="indefinite" path="M 849.5 438.4 C 494.8 438.4, 494.8 620.0, 140.0 620.0"/></circle>
+<circle cx="849.5" cy="438.4" r="4.2" fill="#334155"><animateMotion dur="3.4s" repeatCount="indefinite" path="M 849.5 438.4 C 494.8 438.4, 494.8 620.0, 140.0 620.0"/></circle>
 <path d="M 485.6 337.2 C 745.3 337.2, 745.3 100.0, 1005.0 100.0" fill="none" stroke="#0891b2" stroke-width="3" opacity="0.9" id="wire9"/>
-<circle r="4.2" fill="#0891b2"><animateMotion dur="3.8s" repeatCount="indefinite" path="M 485.6 337.2 C 745.3 337.2, 745.3 100.0, 1005.0 100.0"/></circle>
+<circle cx="485.6" cy="337.2" r="4.2" fill="#0891b2"><animateMotion dur="3.8s" repeatCount="indefinite" path="M 485.6 337.2 C 745.3 337.2, 745.3 100.0, 1005.0 100.0"/></circle>
 <g filter="url(#soft)"><rect x="933" y="72" width="144" height="56" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/></g>
 <text x="1005" y="96" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#075985">Cloud / Internet</text>
 <text x="1005" y="114" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#0369a1">API / MQTT / Web</text>

@@ -12,31 +12,31 @@
 <text x="24" y="49" font-family="Arial,sans-serif" font-size="11" fill="#94a3b8">RFID authentication drives a servo lock with green/red LED + buzzer feedback</text>
 <text x="1078" y="32" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#38bdf8">ANIMATED WIRING DIAGRAM</text>
 <path d="M 79.0 300.6 C 374.5 300.6, 374.5 326.0, 670.0 326.0" fill="none" stroke="#2563eb" stroke-width="3" opacity="0.9" id="wire0"/>
-<circle r="4.2" fill="#2563eb"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 79.0 300.6 C 374.5 300.6, 374.5 326.0, 670.0 326.0"/></circle>
+<circle cx="79.0" cy="300.6" r="4.2" fill="#2563eb"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 79.0 300.6 C 374.5 300.6, 374.5 326.0, 670.0 326.0"/></circle>
 <path d="M 98.0 300.6 C 354.0 300.6, 354.0 494.0, 610.0 494.0" fill="none" stroke="#2563eb" stroke-width="3" opacity="0.9" id="wire1"/>
-<circle r="4.2" fill="#2563eb"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 98.0 300.6 C 354.0 300.6, 354.0 494.0, 610.0 494.0"/></circle>
+<circle cx="98.0" cy="300.6" r="4.2" fill="#2563eb"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 98.0 300.6 C 354.0 300.6, 354.0 494.0, 610.0 494.0"/></circle>
 <path d="M 117.0 300.6 C 393.5 300.6, 393.5 494.0, 670.0 494.0" fill="none" stroke="#2563eb" stroke-width="3" opacity="0.9" id="wire2"/>
-<circle r="4.2" fill="#2563eb"><animateMotion dur="3.0s" repeatCount="indefinite" path="M 117.0 300.6 C 393.5 300.6, 393.5 494.0, 670.0 494.0"/></circle>
+<circle cx="117.0" cy="300.6" r="4.2" fill="#2563eb"><animateMotion dur="3.0s" repeatCount="indefinite" path="M 117.0 300.6 C 393.5 300.6, 393.5 494.0, 670.0 494.0"/></circle>
 <path d="M 79.0 367.4 C 359.5 367.4, 359.5 494.0, 640.0 494.0" fill="none" stroke="#2563eb" stroke-width="3" opacity="0.9" id="wire3"/>
-<circle r="4.2" fill="#2563eb"><animateMotion dur="3.4s" repeatCount="indefinite" path="M 79.0 367.4 C 359.5 367.4, 359.5 494.0, 640.0 494.0"/></circle>
+<circle cx="79.0" cy="367.4" r="4.2" fill="#2563eb"><animateMotion dur="3.4s" repeatCount="indefinite" path="M 79.0 367.4 C 359.5 367.4, 359.5 494.0, 640.0 494.0"/></circle>
 <path d="M 98.0 367.4 C 369.0 367.4, 369.0 326.0, 640.0 326.0" fill="none" stroke="#2563eb" stroke-width="3" opacity="0.9" id="wire4"/>
-<circle r="4.2" fill="#2563eb"><animateMotion dur="3.8s" repeatCount="indefinite" path="M 98.0 367.4 C 369.0 367.4, 369.0 326.0, 640.0 326.0"/></circle>
+<circle cx="98.0" cy="367.4" r="4.2" fill="#2563eb"><animateMotion dur="3.8s" repeatCount="indefinite" path="M 98.0 367.4 C 369.0 367.4, 369.0 326.0, 640.0 326.0"/></circle>
 <path d="M 460.0 326.0 C 655.0 326.0, 655.0 278.0, 850.0 278.0" fill="none" stroke="#f97316" stroke-width="3" opacity="0.9" id="wire5"/>
-<circle r="4.2" fill="#f97316"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 460.0 326.0 C 655.0 326.0, 655.0 278.0, 850.0 278.0"/></circle>
+<circle cx="460.0" cy="326.0" r="4.2" fill="#f97316"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 460.0 326.0 C 655.0 326.0, 655.0 278.0, 850.0 278.0"/></circle>
 <path d="M 490.0 326.0 C 645.2 326.0, 645.2 428.4, 800.5 428.4" fill="none" stroke="#f97316" stroke-width="3" opacity="0.9" id="wire6"/>
-<circle r="4.2" fill="#f97316"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 490.0 326.0 C 645.2 326.0, 645.2 428.4, 800.5 428.4"/></circle>
+<circle cx="490.0" cy="326.0" r="4.2" fill="#f97316"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 490.0 326.0 C 645.2 326.0, 645.2 428.4, 800.5 428.4"/></circle>
 <path d="M 520.0 326.0 C 710.2 326.0, 710.2 428.4, 900.5 428.4" fill="none" stroke="#f97316" stroke-width="3" opacity="0.9" id="wire7"/>
-<circle r="4.2" fill="#f97316"><animateMotion dur="3.0s" repeatCount="indefinite" path="M 520.0 326.0 C 710.2 326.0, 710.2 428.4, 900.5 428.4"/></circle>
+<circle cx="520.0" cy="326.0" r="4.2" fill="#f97316"><animateMotion dur="3.0s" repeatCount="indefinite" path="M 520.0 326.0 C 710.2 326.0, 710.2 428.4, 900.5 428.4"/></circle>
 <path d="M 70.0 620.0 C 84.0 620.0, 84.0 334.0, 98.0 334.0" fill="none" stroke="#ef4444" stroke-width="3" opacity="0.9" id="wire8"/>
-<circle r="4.2" fill="#ef4444"><animateMotion dur="3.4s" repeatCount="indefinite" path="M 70.0 620.0 C 84.0 620.0, 84.0 334.0, 98.0 334.0"/></circle>
+<circle cx="70.0" cy="620.0" r="4.2" fill="#ef4444"><animateMotion dur="3.4s" repeatCount="indefinite" path="M 70.0 620.0 C 84.0 620.0, 84.0 334.0, 98.0 334.0"/></circle>
 <path d="M 70.0 620.0 C 447.5 620.0, 447.5 278.0, 825.0 278.0" fill="none" stroke="#ef4444" stroke-width="3" opacity="0.9" id="wire9"/>
-<circle r="4.2" fill="#ef4444"><animateMotion dur="3.8s" repeatCount="indefinite" path="M 70.0 620.0 C 447.5 620.0, 447.5 278.0, 825.0 278.0"/></circle>
+<circle cx="70.0" cy="620.0" r="4.2" fill="#ef4444"><animateMotion dur="3.8s" repeatCount="indefinite" path="M 70.0 620.0 C 447.5 620.0, 447.5 278.0, 825.0 278.0"/></circle>
 <path d="M 875.0 278.0 C 507.5 278.0, 507.5 620.0, 140.0 620.0" fill="none" stroke="#334155" stroke-width="3" opacity="0.9" id="wire10"/>
-<circle r="4.2" fill="#334155"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 875.0 278.0 C 507.5 278.0, 507.5 620.0, 140.0 620.0"/></circle>
+<circle cx="875.0" cy="278.0" r="4.2" fill="#334155"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 875.0 278.0 C 507.5 278.0, 507.5 620.0, 140.0 620.0"/></circle>
 <path d="M 809.5 428.4 C 474.8 428.4, 474.8 620.0, 140.0 620.0" fill="none" stroke="#334155" stroke-width="3" opacity="0.9" id="wire11"/>
-<circle r="4.2" fill="#334155"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 809.5 428.4 C 474.8 428.4, 474.8 620.0, 140.0 620.0"/></circle>
+<circle cx="809.5" cy="428.4" r="4.2" fill="#334155"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 809.5 428.4 C 474.8 428.4, 474.8 620.0, 140.0 620.0"/></circle>
 <path d="M 909.5 428.4 C 524.8 428.4, 524.8 620.0, 140.0 620.0" fill="none" stroke="#334155" stroke-width="3" opacity="0.9" id="wire12"/>
-<circle r="4.2" fill="#334155"><animateMotion dur="3.0s" repeatCount="indefinite" path="M 909.5 428.4 C 524.8 428.4, 524.8 620.0, 140.0 620.0"/></circle>
+<circle cx="909.5" cy="428.4" r="4.2" fill="#334155"><animateMotion dur="3.0s" repeatCount="indefinite" path="M 909.5 428.4 C 524.8 428.4, 524.8 620.0, 140.0 620.0"/></circle>
 <circle cx="70" cy="620" r="20" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/>
 <text x="70" y="624" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#b91c1c">V+</text>
 <circle cx="140" cy="620" r="20" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>

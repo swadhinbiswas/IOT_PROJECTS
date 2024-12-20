@@ -7,7 +7,7 @@ A **16-project IoT portfolio** built with ESP32/ESP8266 microcontrollers and Ras
 ## Highlights
 
 - **16 complete projects** - 13 microcontroller builds + 3 Raspberry Pi Python builds
-- **Real component artwork** - diagrams embed open-source Fritzing SVG parts and the Wokwi ESP32 DevKit C V4 board (Raspberry Pi 4B, Arduino Uno, sensors, actuators)
+- **Real component artwork** - diagrams embed open-source Fritzing SVG parts (ESP32-style dev boards, Raspberry Pi 4B, sensors, actuators)
 - **Animated signal flow** - moving dots on wires show power, data, I2C, analog readings and alerts
 - **Wokwi-ready** - selected ESP32 projects include `diagram.json` for simulation
 - **Proper documentation** - per-project components, pin tables, setup steps, code notes and safety guidance
@@ -89,7 +89,7 @@ See [Component Artwork & Attribution](assets/components/ATTRIBUTION.md).
 
 ### Wokwi simulation
 
-For projects with `diagram.json`, create a Wokwi project, paste the sketch, replace the generated `diagram.json`, and press play. The Wokwi ESP32 board uses numeric pin names (e.g. `2`, `4`, `21`, `34`) matching the sketch GPIO numbers; some simulations substitute a potentiometer for a physical sensor.
+For projects with `diagram.json`, create a Wokwi project, paste the sketch, replace the generated `diagram.json`, and press play.
 
 ## Safety & Best Practices
 

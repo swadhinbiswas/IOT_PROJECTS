@@ -12,27 +12,27 @@
 <text x="24" y="49" font-family="Arial,sans-serif" font-size="11" fill="#94a3b8">HC-SR04 + green/yellow/red LEDs + buzzer | motion-friendly distance zone feedback</text>
 <text x="1078" y="32" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#38bdf8">ANIMATED WIRING DIAGRAM</text>
 <path d="M 640.0 326.0 C 389.2 326.0, 389.2 304.0, 138.4 304.0" fill="none" stroke="#2563eb" stroke-width="3" opacity="0.9" id="wire0"/>
-<circle r="4.2" fill="#2563eb"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 640.0 326.0 C 389.2 326.0, 389.2 304.0, 138.4 304.0"/></circle>
+<circle cx="640.0" cy="326.0" r="4.2" fill="#2563eb"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 640.0 326.0 C 389.2 326.0, 389.2 304.0, 138.4 304.0"/></circle>
 <path d="M 181.6 304.0 C 425.8 304.0, 425.8 326.0, 670.0 326.0" fill="none" stroke="#2563eb" stroke-width="3" opacity="0.9" id="wire1"/>
-<circle r="4.2" fill="#2563eb"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 181.6 304.0 C 425.8 304.0, 425.8 326.0, 670.0 326.0"/></circle>
+<circle cx="181.6" cy="304.0" r="4.2" fill="#2563eb"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 181.6 304.0 C 425.8 304.0, 425.8 326.0, 670.0 326.0"/></circle>
 <path d="M 430.0 326.0 C 620.2 326.0, 620.2 188.4, 810.5 188.4" fill="none" stroke="#f97316" stroke-width="3" opacity="0.9" id="wire2"/>
-<circle r="4.2" fill="#f97316"><animateMotion dur="3.0s" repeatCount="indefinite" path="M 430.0 326.0 C 620.2 326.0, 620.2 188.4, 810.5 188.4"/></circle>
+<circle cx="430.0" cy="326.0" r="4.2" fill="#f97316"><animateMotion dur="3.0s" repeatCount="indefinite" path="M 430.0 326.0 C 620.2 326.0, 620.2 188.4, 810.5 188.4"/></circle>
 <path d="M 460.0 326.0 C 635.2 326.0, 635.2 308.4, 810.5 308.4" fill="none" stroke="#f97316" stroke-width="3" opacity="0.9" id="wire3"/>
-<circle r="4.2" fill="#f97316"><animateMotion dur="3.4s" repeatCount="indefinite" path="M 460.0 326.0 C 635.2 326.0, 635.2 308.4, 810.5 308.4"/></circle>
+<circle cx="460.0" cy="326.0" r="4.2" fill="#f97316"><animateMotion dur="3.4s" repeatCount="indefinite" path="M 460.0 326.0 C 635.2 326.0, 635.2 308.4, 810.5 308.4"/></circle>
 <path d="M 490.0 326.0 C 650.2 326.0, 650.2 428.4, 810.5 428.4" fill="none" stroke="#f97316" stroke-width="3" opacity="0.9" id="wire4"/>
-<circle r="4.2" fill="#f97316"><animateMotion dur="3.8s" repeatCount="indefinite" path="M 490.0 326.0 C 650.2 326.0, 650.2 428.4, 810.5 428.4"/></circle>
+<circle cx="490.0" cy="326.0" r="4.2" fill="#f97316"><animateMotion dur="3.8s" repeatCount="indefinite" path="M 490.0 326.0 C 650.2 326.0, 650.2 428.4, 810.5 428.4"/></circle>
 <path d="M 520.0 326.0 C 730.2 326.0, 730.2 430.2, 940.4 430.2" fill="none" stroke="#f97316" stroke-width="3" opacity="0.9" id="wire5"/>
-<circle r="4.2" fill="#f97316"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 520.0 326.0 C 730.2 326.0, 730.2 430.2, 940.4 430.2"/></circle>
+<circle cx="520.0" cy="326.0" r="4.2" fill="#f97316"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 520.0 326.0 C 730.2 326.0, 730.2 430.2, 940.4 430.2"/></circle>
 <path d="M 70.0 620.0 C 84.4 620.0, 84.4 304.0, 98.8 304.0" fill="none" stroke="#ef4444" stroke-width="3" opacity="0.9" id="wire6"/>
-<circle r="4.2" fill="#ef4444"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 70.0 620.0 C 84.4 620.0, 84.4 304.0, 98.8 304.0"/></circle>
+<circle cx="70.0" cy="620.0" r="4.2" fill="#ef4444"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 70.0 620.0 C 84.4 620.0, 84.4 304.0, 98.8 304.0"/></circle>
 <path d="M 221.2 304.0 C 180.6 304.0, 180.6 620.0, 140.0 620.0" fill="none" stroke="#334155" stroke-width="3" opacity="0.9" id="wire7"/>
-<circle r="4.2" fill="#334155"><animateMotion dur="3.0s" repeatCount="indefinite" path="M 221.2 304.0 C 180.6 304.0, 180.6 620.0, 140.0 620.0"/></circle>
+<circle cx="221.2" cy="304.0" r="4.2" fill="#334155"><animateMotion dur="3.0s" repeatCount="indefinite" path="M 221.2 304.0 C 180.6 304.0, 180.6 620.0, 140.0 620.0"/></circle>
 <path d="M 819.5 188.4 C 479.8 188.4, 479.8 620.0, 140.0 620.0" fill="none" stroke="#334155" stroke-width="3" opacity="0.9" id="wire8"/>
-<circle r="4.2" fill="#334155"><animateMotion dur="3.4s" repeatCount="indefinite" path="M 819.5 188.4 C 479.8 188.4, 479.8 620.0, 140.0 620.0"/></circle>
+<circle cx="819.5" cy="188.4" r="4.2" fill="#334155"><animateMotion dur="3.4s" repeatCount="indefinite" path="M 819.5 188.4 C 479.8 188.4, 479.8 620.0, 140.0 620.0"/></circle>
 <path d="M 819.5 308.4 C 479.8 308.4, 479.8 620.0, 140.0 620.0" fill="none" stroke="#334155" stroke-width="3" opacity="0.9" id="wire9"/>
-<circle r="4.2" fill="#334155"><animateMotion dur="3.8s" repeatCount="indefinite" path="M 819.5 308.4 C 479.8 308.4, 479.8 620.0, 140.0 620.0"/></circle>
+<circle cx="819.5" cy="308.4" r="4.2" fill="#334155"><animateMotion dur="3.8s" repeatCount="indefinite" path="M 819.5 308.4 C 479.8 308.4, 479.8 620.0, 140.0 620.0"/></circle>
 <path d="M 819.5 428.4 C 479.8 428.4, 479.8 620.0, 140.0 620.0" fill="none" stroke="#334155" stroke-width="3" opacity="0.9" id="wire10"/>
-<circle r="4.2" fill="#334155"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 819.5 428.4 C 479.8 428.4, 479.8 620.0, 140.0 620.0"/></circle>
+<circle cx="819.5" cy="428.4" r="4.2" fill="#334155"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 819.5 428.4 C 479.8 428.4, 479.8 620.0, 140.0 620.0"/></circle>
 <circle cx="70" cy="620" r="20" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/>
 <text x="70" y="624" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#b91c1c">V+</text>
 <circle cx="140" cy="620" r="20" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>

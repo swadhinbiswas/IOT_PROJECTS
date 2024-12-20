@@ -12,19 +12,19 @@
 <text x="24" y="49" font-family="Arial,sans-serif" font-size="11" fill="#94a3b8">MCU + HC-SR501 PIR + buzzer + LED | digital motion input drives local alarm</text>
 <text x="1078" y="32" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#38bdf8">ANIMATED WIRING DIAGRAM</text>
 <path d="M 153.0 298.6 C 319.3 298.6, 319.3 382.0, 485.6 382.0" fill="none" stroke="#2563eb" stroke-width="3" opacity="0.9" id="wire0"/>
-<circle r="4.2" fill="#2563eb"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 153.0 298.6 C 319.3 298.6, 319.3 382.0, 485.6 382.0"/></circle>
+<circle cx="153.0" cy="298.6" r="4.2" fill="#2563eb"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 153.0 298.6 C 319.3 298.6, 319.3 382.0, 485.6 382.0"/></circle>
 <path d="M 485.6 449.2 C 653.0 449.2, 653.0 310.2, 820.4 310.2" fill="none" stroke="#f97316" stroke-width="3" opacity="0.9" id="wire1"/>
-<circle r="4.2" fill="#f97316"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 485.6 449.2 C 653.0 449.2, 653.0 310.2, 820.4 310.2"/></circle>
+<circle cx="485.6" cy="449.2" r="4.2" fill="#f97316"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 485.6 449.2 C 653.0 449.2, 653.0 310.2, 820.4 310.2"/></circle>
 <path d="M 614.4 466.0 C 712.5 466.0, 712.5 438.4, 810.5 438.4" fill="none" stroke="#f97316" stroke-width="3" opacity="0.9" id="wire2"/>
-<circle r="4.2" fill="#f97316"><animateMotion dur="3.0s" repeatCount="indefinite" path="M 614.4 466.0 C 712.5 466.0, 712.5 438.4, 810.5 438.4"/></circle>
+<circle cx="614.4" cy="466.0" r="4.2" fill="#f97316"><animateMotion dur="3.0s" repeatCount="indefinite" path="M 614.4 466.0 C 712.5 466.0, 712.5 438.4, 810.5 438.4"/></circle>
 <path d="M 70.0 620.0 C 103.2 620.0, 103.2 298.6, 136.5 298.6" fill="none" stroke="#ef4444" stroke-width="3" opacity="0.9" id="wire3"/>
-<circle r="4.2" fill="#ef4444"><animateMotion dur="3.4s" repeatCount="indefinite" path="M 70.0 620.0 C 103.2 620.0, 103.2 298.6, 136.5 298.6"/></circle>
+<circle cx="70.0" cy="620.0" r="4.2" fill="#ef4444"><animateMotion dur="3.4s" repeatCount="indefinite" path="M 70.0 620.0 C 103.2 620.0, 103.2 298.6, 136.5 298.6"/></circle>
 <path d="M 169.5 298.6 C 154.8 298.6, 154.8 620.0, 140.0 620.0" fill="none" stroke="#334155" stroke-width="3" opacity="0.9" id="wire4"/>
-<circle r="4.2" fill="#334155"><animateMotion dur="3.8s" repeatCount="indefinite" path="M 169.5 298.6 C 154.8 298.6, 154.8 620.0, 140.0 620.0"/></circle>
+<circle cx="169.5" cy="298.6" r="4.2" fill="#334155"><animateMotion dur="3.8s" repeatCount="indefinite" path="M 169.5 298.6 C 154.8 298.6, 154.8 620.0, 140.0 620.0"/></circle>
 <path d="M 847.6 310.2 C 493.8 310.2, 493.8 620.0, 140.0 620.0" fill="none" stroke="#334155" stroke-width="3" opacity="0.9" id="wire5"/>
-<circle r="4.2" fill="#334155"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 847.6 310.2 C 493.8 310.2, 493.8 620.0, 140.0 620.0"/></circle>
+<circle cx="847.6" cy="310.2" r="4.2" fill="#334155"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 847.6 310.2 C 493.8 310.2, 493.8 620.0, 140.0 620.0"/></circle>
 <path d="M 819.5 438.4 C 479.8 438.4, 479.8 620.0, 140.0 620.0" fill="none" stroke="#334155" stroke-width="3" opacity="0.9" id="wire6"/>
-<circle r="4.2" fill="#334155"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 819.5 438.4 C 479.8 438.4, 479.8 620.0, 140.0 620.0"/></circle>
+<circle cx="819.5" cy="438.4" r="4.2" fill="#334155"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 819.5 438.4 C 479.8 438.4, 479.8 620.0, 140.0 620.0"/></circle>
 <circle cx="70" cy="620" r="20" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/>
 <text x="70" y="624" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#b91c1c">V+</text>
 <circle cx="140" cy="620" r="20" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
