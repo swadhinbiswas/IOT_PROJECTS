@@ -1,5 +1,8 @@
 # 16 - Raspberry Pi Weather Station
 
+[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg)
+
+
 Log temperature, humidity, pressure and altitude to CSV and expose a local Flask dashboard.
 
 ![Animated Circuit Diagram](diagram.svg)

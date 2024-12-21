@@ -1,5 +1,8 @@
 # 12 - ESP32 Air Quality Monitor
 
+[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg) · [Wokwi simulation](diagram.json)
+
+
 Monitor MQ-135 air quality on an OLED display and a WiFi dashboard with a local warning LED.
 
 ![Animated Circuit Diagram](diagram.svg)

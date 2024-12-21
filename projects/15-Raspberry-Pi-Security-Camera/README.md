@@ -1,5 +1,8 @@
 # 15 - Raspberry Pi Security Camera
 
+[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg)
+
+
 Use a PIR motion sensor and Raspberry Pi camera module to record timestamped snapshots.
 
 ![Animated Circuit Diagram](diagram.svg)

@@ -1,5 +1,8 @@
 # 01 - RFID Access Control with LCD
 
+[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg)
+
+
 An ESP32-based access control system that reads RFID cards using the MFRC522 module and displays authentication status on a 16x2 I2C LCD.
 
 ![Circuit Diagram](diagram.svg)

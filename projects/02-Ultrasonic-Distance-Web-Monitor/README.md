@@ -1,5 +1,8 @@
 # 02 - Ultrasonic Distance Web Monitor
 
+[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg) · [Wokwi simulation](diagram.json)
+
+
 An ESP32 project that measures distance using an HC-SR04 ultrasonic sensor, triggers a buzzer on close-range detection, and serves a live status page over WiFi.
 
 ![Circuit Diagram](diagram.svg)

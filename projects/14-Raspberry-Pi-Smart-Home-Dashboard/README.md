@@ -1,5 +1,8 @@
 # 14 - Raspberry Pi Smart Home Dashboard
 
+[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg)
+
+
 A Flask web dashboard for DHT11 temperature/humidity with LED and buzzer control via GPIO.
 
 ![Animated Circuit Diagram](diagram.svg)

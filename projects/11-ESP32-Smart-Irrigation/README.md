@@ -1,5 +1,8 @@
 # 11 - ESP32 Smart Irrigation System
 
+[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg) · [Wokwi simulation](diagram.json)
+
+
 Automate plant watering with a soil moisture sensor, relay-controlled pump, and ThingSpeak telemetry.
 
 ![Animated Circuit Diagram](diagram.svg)

@@ -1,5 +1,8 @@
 # 10 - Ultrasonic Parking Assistant
 
+[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg)
+
+
 A parking-distance assistant using HC-SR04 and three LEDs (green/yellow/red) with a buzzer for close-range warning.
 
 ![Circuit Diagram](diagram.svg)

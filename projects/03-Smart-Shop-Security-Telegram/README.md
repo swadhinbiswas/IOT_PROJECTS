@@ -1,5 +1,8 @@
 # 03 - Smart Shop Security System with Telegram Alerts
 
+[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg) · [Wokwi simulation](diagram.json)
+
+
 A multi-sensor ESP32 security system that monitors motion, obstacles, distance, and gas/smoke levels, then sends real-time alerts to Telegram.
 
 ![Circuit Diagram](diagram.svg)

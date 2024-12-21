@@ -1,5 +1,8 @@
 # 06 - IR Obstacle Detection System
 
+[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg)
+
+
 An IR sensor-based obstacle detection module that triggers buzzer and LED when an object is detected. Useful for proximity sensing, line/edge prototypes, and entry alerts.
 
 ![Circuit Diagram](diagram.svg)
