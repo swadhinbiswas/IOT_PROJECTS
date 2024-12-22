@@ -1,6 +1,6 @@
 # 05 - PIR Motion Alarm System
 
-[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg) · [Wokwi simulation](diagram.json)
+[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg) · [Watch 11s walkthrough](../../videos/05-PIR-Motion-Alarm-System.mp4) · [Wokwi simulation](diagram.json)
 
 
 A simple motion-detection alarm using a PIR sensor, buzzer, and LED. Ideal for learning digital sensor input and basic alarm logic.

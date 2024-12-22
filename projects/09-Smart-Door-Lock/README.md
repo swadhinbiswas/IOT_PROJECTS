@@ -1,6 +1,6 @@
 # 09 - Smart Door Lock System
 
-[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg)
+[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg) · [Watch 11s walkthrough](../../videos/09-Smart-Door-Lock.mp4)
 
 
 An RFID-based door lock prototype using Arduino/ESP-compatible MCU, MFRC522 reader, servo motor, and status indicators.

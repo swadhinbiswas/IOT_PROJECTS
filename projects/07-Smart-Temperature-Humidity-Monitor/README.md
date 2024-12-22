@@ -1,6 +1,6 @@
 # 07 - Smart Temperature & Humidity Monitor
 
-[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg) · [Wokwi simulation](diagram.json)
+[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg) · [Watch 11s walkthrough](../../videos/07-Smart-Temperature-Humidity-Monitor.mp4) · [Wokwi simulation](diagram.json)
 
 
 An ESP32 + DHT11/DHT22 environment monitor that serves temperature and humidity readings on a local web page.

@@ -1,6 +1,6 @@
 # 16 - Raspberry Pi Weather Station
 
-[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg)
+[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg) · [Watch 11s walkthrough](../../videos/16-Raspberry-Pi-Weather-Station.mp4)
 
 
 Log temperature, humidity, pressure and altitude to CSV and expose a local Flask dashboard.
@@ -45,8 +45,23 @@ python3 app.py
 
 Open the displayed URL from another device on the same network.
 
+## Historical Charts
+
+Every reading is appended to `~/weather_log.csv`. The `/history` page plots the last 200 samples with Chart.js (temperature, humidity and pressure) and shows a latest-readings table.
+
+![Weather history preview](history-preview.svg)
+
+| Route | Purpose |
+|---|---|
+| `/` | Live readings (logs one new sample per visit) |
+| `/history` | Interactive historical charts |
+| `/api/hhistory` | Same history as JSON |
+| `/health` | Service status and sample count |
+
+Set `WEATHER_LOG` to change the CSV path and `WEATHER_HISTORY` to change the chart window (default 200).
+
 ## Files
-- `weather_logger.py` - sensor read, CSV logging, Flask UI
+- `weather_logger.py` - sensor read, CSV logging, Flask UI, historical charts
 - `requirements.txt` - Python dependencies
 - CSV log path: `~/weather_log.csv`
 

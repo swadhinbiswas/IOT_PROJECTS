@@ -1,6 +1,6 @@
 # 13 - ESP32-CAM Motion Alert Node
 
-[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg)
+[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg) · [Watch 11s walkthrough](../../videos/13-ESP32-CAM-Motion-Alert.mp4)
 
 
 A motion-triggered security camera node concept using ESP32-CAM, PIR sensor and Telegram alerts.

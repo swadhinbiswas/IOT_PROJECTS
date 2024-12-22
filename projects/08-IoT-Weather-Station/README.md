@@ -1,6 +1,6 @@
 # 08 - IoT Weather Station
 
-[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg)
+[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg) · [Watch 11s walkthrough](../../videos/08-IoT-Weather-Station.mp4)
 
 
 A web-based weather station using ESP32, DHT11/DHT22 for temperature/humidity, and BMP180/BMP085 for pressure and altitude.

@@ -1,6 +1,6 @@
 # 11 - ESP32 Smart Irrigation System
 
-[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg) · [Wokwi simulation](diagram.json)
+[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg) · [Watch 11s walkthrough](../../videos/11-ESP32-Smart-Irrigation.mp4) · [Wokwi simulation](diagram.json)
 
 
 Automate plant watering with a soil moisture sensor, relay-controlled pump, and ThingSpeak telemetry.
@@ -54,6 +54,26 @@ Relay modules are commonly active-low: `LOW` energizes the pump. The sketch enfo
 
 ## Wokwi Simulation
 A ready [diagram.json](diagram.json) is included for Wokwi (simulates soil value with a potentiometer).
+
+## Historical Charts
+
+The ESP32 uploads moisture and pump state to ThingSpeak. A small Flask dashboard fetches that history and plots it with Chart.js.
+
+![Irrigation history preview](history-preview.svg)
+
+```bash
+pip3 install -r requirements.txt
+THINGSPEAK_CHANNEL_ID=1234567 python3 dashboard.py
+# open http://localhost:5001
+```
+
+| Variable | Default | Purpose |
+|---|---|---|
+| `THINGSPEAK_CHANNEL_ID` | unset | Numeric channel ID from ThingSpeak |
+| `THINGSPEAK_READ_KEY` | unset | Read key for a private channel |
+| `THINGSPEAK_RESULTS` | `96` | Number of points to plot |
+
+`/api/history` returns the same data as JSON for other dashboards.
 
 ---
 **Author:** Swadhin Biswas  

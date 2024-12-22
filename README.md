@@ -26,6 +26,7 @@ A hands-on collection that grew from a single shop-security sketch into a comple
 - [Project catalog](#project-catalog)
   - [Microcontroller projects (01–13)](#microcontroller-projects-0113)
   - [Raspberry Pi projects (14–16)](#raspberry-pi-projects-1416)
+- [Video walkthroughs](#video-walkthroughs)
 - [Choose your build](#choose-your-build)
 - [Repository layout](#repository-layout)
 - [Quick start](#quick-start)
@@ -58,6 +59,8 @@ A hands-on collection that grew from a single shop-security sketch into a comple
 - **Real component artwork** from the open-source [Fritzing parts library](https://github.com/fritzing/fritzing-parts) and the [Wokwi ESP32 board](https://github.com/wokwi/wokwi-boards) — not generic boxes.
 - **Animated SVG diagrams** with a light grid canvas, colored wires, moving signal dots and labeled pins. They stay fully readable as static images too.
 - **Wokwi simulation files** for six projects — test the logic before buying hardware.
+- **Video walkthroughs** — a short 11-second visual guide for every project.
+- **Modern integrations** — MQTT/Home Assistant discovery on project 14, historical Chart.js dashboards on projects 11 and 16.
 - **Two platforms, one structure**: every folder follows the same README + code + diagram convention.
 - **Honest documentation**: placeholders for secrets, voltage warnings, and sensor-calibration notes where they matter.
 
@@ -92,6 +95,23 @@ Click a card to open its full README with pin tables, code notes and safety guid
 | [![14](assets/cards/14.svg)](projects/14-Raspberry-Pi-Smart-Home-Dashboard/README.md) | [**14 · Smart Home Dashboard**](projects/14-Raspberry-Pi-Smart-Home-Dashboard/README.md)<br>`Pi · Flask · DHT11` | Read DHT11 and toggle an LED/buzzer from a browser dashboard. | [`app.py`](projects/14-Raspberry-Pi-Smart-Home-Dashboard/app.py) | — |
 | [![15](assets/cards/15.svg)](projects/15-Raspberry-Pi-Security-Camera/README.md) | [**15 · Security Camera**](projects/15-Raspberry-Pi-Security-Camera/README.md)<br>`Pi · PIR · camera` | PIR motion triggers timestamped snapshots from the Pi camera module. | [`security_camera.py`](projects/15-Raspberry-Pi-Security-Camera/security_camera.py) | — |
 | [![16](assets/cards/16.svg)](projects/16-Raspberry-Pi-Weather-Station/README.md) | [**16 · Weather Station**](projects/16-Raspberry-Pi-Weather-Station/README.md)<br>`Pi · DHT11 + BMP180` | Log environmental data to CSV and display it on a Flask dashboard. | [`weather_logger.py`](projects/16-Raspberry-Pi-Weather-Station/weather_logger.py) | — |
+
+---
+
+## Video walkthroughs
+
+Every project has a short, self-contained walkthrough video showing the title card, the real wiring diagram, what the build does and a quick-start checklist.
+
+[Open the full video index →](videos/README.md)
+
+Example: [Play the project 03 walkthrough](videos/03-Smart-Shop-Security-Telegram.mp4)
+
+| Format | Details |
+|---|---|
+| Resolution | 960 × 540, H.264 MP4 |
+| Length | ~11 seconds per project |
+| Audio | None — silent, captioned slides |
+| Source | Rendered from each project's `diagram.svg` and README |
 
 ---
 
@@ -236,9 +256,11 @@ Example — the multi-sensor shop security node:
 - [x] Rebuild all diagrams with real component artwork and animated signal flow.
 - [x] Add Wokwi simulation files for six projects.
 - [x] Add Raspberry Pi projects with Flask dashboards and CSV logging.
-- [ ] Add MQTT/Home Assistant integration to project 14.
-- [ ] Add historical charts to projects 11 and 16.
-- [ ] Add a short video walkthrough per project.
+- [x] Add MQTT/Home Assistant integration to project 14 (auto-discovery + command topics).
+- [x] Add historical charts to projects 11 and 16 (Chart.js + JSON endpoints).
+- [x] Add a short video walkthrough per project (16 × 11-second MP4 guides).
+- [ ] Add MQTT control to the ESP32 irrigation project.
+- [ ] Record real hardware footage for the walkthroughs.
 
 ---
 

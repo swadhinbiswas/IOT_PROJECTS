@@ -1,6 +1,6 @@
 # 04 - Gas Leak Detection System
 
-[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg)
+[← Back to portfolio](../../README.md) · [Wiring diagram](diagram.svg) · [Watch 11s walkthrough](../../videos/04-Gas-Leak-Detection-System.mp4)
 
 
 An ESP32-based gas/smoke detection node using an MQ-series sensor, with local buzzer/LED alarm and Telegram notifications.
