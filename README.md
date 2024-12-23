@@ -22,6 +22,7 @@ A hands-on collection that grew from a single shop-security sketch into a comple
 ## Contents
 
 - [Overview](#overview)
+- [Website & Cloudflare Pages](#website--cloudflare-pages)
 - [Highlights](#highlights)
 - [Project catalog](#project-catalog)
   - [Microcontroller projects (01–13)](#microcontroller-projects-0113)
@@ -50,6 +51,27 @@ A hands-on collection that grew from a single shop-security sketch into a comple
 | **Connectivity** | WiFi HTTP servers, Telegram Bot API, ThingSpeak, local CSV logging. |
 | **Learning path** | Start with a single sensor (05), add a web page (02), then combine sensors + cloud alerts (03). |
 | **Origin** | The five original sketches are preserved in [`archive/original-code/`](archive/original-code/). |
+
+---
+
+## Website & Cloudflare Pages
+
+A complete **world-class static site** lives in [`site/`](site/) and is ready to deploy to [Cloudflare Pages](https://pages.cloudflare.com/) with zero build step.
+
+![IoT Projects Portfolio website](site/assets/images/hero-banner.svg)
+
+**Features:** GSAP scroll animations, animated particle network, dark/light themes, searchable and filterable 16-project catalog, a detail modal with **Panzoom** circuit-diagram viewing, syntax-highlighted source, embedded videos, video walkthrough cards, quick-start accordions and a progress timeline.
+
+**Deploy:** connect this repository to Cloudflare Pages, set the build output directory to `site`, leave the build command empty, and deploy. `_headers`, `_redirects`, `404.html` and PWA metadata are included. Full instructions are in [`site/README.md`](site/README.md).
+
+**Preview locally:**
+
+```bash
+cd site && python3 -m http.server 8080
+# http://localhost:8080
+```
+
+After changing assets, run `bash scripts/sync-site.sh` to refresh the site's local copies.
 
 ---
 

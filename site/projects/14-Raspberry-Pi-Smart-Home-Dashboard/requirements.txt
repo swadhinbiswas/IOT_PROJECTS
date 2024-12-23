@@ -1,0 +1,4 @@
+Flask>=2.2
+gpiozero>=1.6
+Adafruit_DHT>=1.4.0
+paho-mqtt>=2.0

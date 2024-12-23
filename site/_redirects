@@ -1,0 +1,2 @@
+# Single-page portfolio: serve index.html for unknown routes (e.g. /projects/01)
+/*  /index.html  200

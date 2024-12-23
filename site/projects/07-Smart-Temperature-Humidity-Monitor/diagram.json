@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "author": "Swadhin Biswas",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht",
+      "top": 360,
+      "left": 220,
+      "attrs": {
+        "temperature": "26",
+        "humidity": "48"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:4",
+      "dht:SDA",
+      "",
+      []
+    ],
+    [
+      "dht:VCC",
+      "esp:5V",
+      "",
+      []
+    ],
+    [
+      "dht:GND",
+      "esp:GND",
+      "",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

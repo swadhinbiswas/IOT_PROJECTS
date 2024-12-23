@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IoT Projects Portfolio — Swadhin Biswas</title>
+  <meta name="description" content="16 world-class IoT projects built with ESP32, ESP8266, Arduino and Raspberry Pi. Interactive wiring diagrams, video walkthroughs, MQTT/Home Assistant and historical charts.">
+  <meta name="theme-color" content="#070b16">
+  <meta property="og:title" content="IoT Projects Portfolio — Swadhin Biswas">
+  <meta property="og:description" content="16 practical IoT projects with real component diagrams, Wokwi simulations and video walkthroughs.">
+  <meta property="og:image" content="assets/images/hero-banner.svg">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://iot-portfolio.pages.dev/">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230ea5e9'/%3E%3Crect x='18' y='18' width='28' height='28' rx='5' fill='%230f172a'/%3E%3Ctext x='32' y='39' font-family='Arial' font-size='13' font-weight='bold' text-anchor='middle' fill='white'%3EIOT%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@panzoom/panzoom@4.6.0/dist/panzoom.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <canvas id="network" aria-hidden="true"></canvas>
+  <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="IoT Projects Portfolio home">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <rect x="11" y="11" width="26" height="26" rx="6" fill="none" stroke="currentColor" stroke-width="2.5"/>
+        <rect x="18" y="18" width="12" height="12" rx="3" fill="currentColor" opacity=".85"/>
+        <path d="M2 18h9M2 30h9M37 18h9M37 30h9M18 2v9M30 2v9M18 37v9M30 37v9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span>IOT<span class="brand-accent">/</span>PORTFOLIO</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#videos">Videos</a>
+      <a href="#quickstart">Quick start</a>
+      <a href="#about">About</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">
+        <i data-lucide="moon"></i>
+      </button>
+      <a class="btn btn-ghost btn-sm nav-github" href="https://github.com/swadhinbiswas/IOT_PROJECTS" target="_blank" rel="noopener">
+        <i data-lucide="github"></i> GitHub
+      </a>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse-dot"></span> 16 PROJECTS · 4 PLATFORMS · 1 PORTFOLIO</div>
+          <h1 class="hero-title">
+            Build. Wire.
+            <span class="gradient-text" id="rotateWord">Automate.</span>
+          </h1>
+          <p class="hero-sub">A hands-on IoT portfolio spanning ESP32, ESP8266, Arduino and Raspberry Pi — with real component diagrams, Wokwi simulations, cloud alerts and video walkthroughs.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects"><i data-lucide="grid-2x2"></i> Explore projects <i data-lucide="arrow-down-right"></i></a>
+            <a class="btn btn-glass" href="#videos"><i data-lucide="play-circle"></i> Watch walkthroughs</a>
+          </div>
+          <div class="hero-stats" id="heroStats">
+            <div class="stat"><strong data-count="16">0</strong><span>Projects</span></div>
+            <div class="stat"><strong data-count="24">0</strong><span>Component assets</span></div>
+            <div class="stat"><strong data-count="6">0</strong><span>Wokwi sims</span></div>
+            <div class="stat"><strong data-count="16">0</strong><span>Videos</span></div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Portfolio system map">
+          <img src="assets/images/hero-banner.svg" alt="System map connecting ESP32, Raspberry Pi, sensors and cloud services" width="1200" height="430">
+          <div class="visual-glow"></div>
+        </div>
+      </div>
+      <div class="scroll-hint"><span></span> scroll to explore</div>
+    </section>
+
+    <!-- TECH MARQUEE -->
+    <div class="marquee" aria-label="Technologies used">
+      <div class="marquee-track">
+        <span>ESP32</span><b>◆</b><span>ESP8266</span><b>◆</b><span>Arduino</span><b>◆</b><span>Raspberry Pi</span><b>◆</b>
+        <span>MQTT</span><b>◆</b><span>Home Assistant</span><b>◆</b><span>Telegram Bot</span><b>◆</b><span>Flask</span><b>◆</b>
+        <span>Chart.js</span><b>◆</b><span>Wokwi</span><b>◆</b><span>Fritzing</span><b>◆</b><span>GSAP</span><b>◆</b>
+        <span>ESP32</span><b>◆</b><span>ESP8266</span><b>◆</b><span>Arduino</span><b>◆</b><span>Raspberry Pi</span><b>◆</b>
+        <span>MQTT</span><b>◆</b><span>Home Assistant</span><b>◆</b><span>Telegram Bot</span><b>◆</b><span>Flask</span><b>◆</b>
+        <span>Chart.js</span><b>◆</b><span>Wokwi</span><b>◆</b><span>Fritzing</span><b>◆</b><span>GSAP</span><b>◆</b>
+      </div>
+    </div>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker">THE COLLECTION</p>
+          <h2>16 projects, <span class="gradient-text">one learning path.</span></h2>
+          <p class="section-lead">From your first sensor to a cloud-connected security system. Filter, search and open any project for wiring, code and video.</p>
+        </div>
+        <div class="head-badge"><i data-lucide="sparkles"></i> Interactive catalog</div>
+      </div>
+
+      <div class="toolbar reveal">
+        <div class="filters" id="filters" role="group" aria-label="Filter projects by platform">
+          <button class="chip active" data-filter="all">All <span>16</span></button>
+          <button class="chip" data-filter="microcontroller">Microcontrollers <span>13</span></button>
+          <button class="chip" data-filter="raspberry-pi">Raspberry Pi <span>3</span></button>
+          <button class="chip" data-filter="wokwi">Wokwi ready <span>6</span></button>
+        </div>
+        <div class="toolbar-right">
+          <label class="search"><i data-lucide="search"></i><input id="searchInput" type="search" placeholder="Search projects, tags, sensors…" aria-label="Search projects"></label>
+          <div class="view-toggle" role="group" aria-label="View mode">
+            <button class="icon-btn active" data-view="grid" aria-label="Grid view"><i data-lucide="layout-grid"></i></button>
+            <button class="icon-btn" data-view="list" aria-label="List view"><i data-lucide="list"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-grid" id="projectGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden><i data-lucide="search-x"></i><p>No projects match that search.</p></div>
+    </section>
+
+    <!-- ARCHITECTURE -->
+    <section class="section" id="architecture">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker">HOW IT FITS TOGETHER</p>
+          <h2>Sensors → controllers → <span class="gradient-text">actions.</span></h2>
+          <p class="section-lead">A consistent architecture runs through every build: sense the world, decide on the controller, then act locally and in the cloud.</p>
+        </div>
+      </div>
+      <div class="arch-grid">
+        <article class="arch-card reveal">
+          <div class="arch-icon blue"><i data-lucide="radio"></i></div>
+          <h3>Sense</h3>
+          <p>RFID, ultrasonic, PIR, IR, gas, DHT, BMP180 and soil moisture modules feed digital, analog and I²C data into the controller.</p>
+        </article>
+        <article class="arch-card reveal">
+          <div class="arch-icon purple"><i data-lucide="cpu"></i></div>
+          <h3>Decide</h3>
+          <p>ESP32 and Arduino sketches apply thresholds and state machines. Raspberry Pi projects use Python, Flask and background threads.</p>
+        </article>
+        <article class="arch-card reveal">
+          <div class="arch-icon green"><i data-lucide="cloud"></i></div>
+          <h3>Act &amp; report</h3>
+          <p>Buzzers, LEDs, servos and relays respond locally. Telegram, ThingSpeak, MQTT and Home Assistant carry events to the cloud.</p>
+        </article>
+      </div>
+      <div class="arch-banner reveal">
+        <img src="assets/images/portfolio-overview.svg" alt="Portfolio system overview diagram" loading="lazy">
+      </div>
+    </section>
+
+    <!-- VIDEOS -->
+    <section class="section" id="videos">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker">WATCH, DON'T READ</p>
+          <h2>Short <span class="gradient-text">walkthroughs.</span></h2>
+          <p class="section-lead">Every project has an 11-second guided video: title, real wiring diagram, what it does and a quick-start checklist.</p>
+        </div>
+        <a class="btn btn-ghost" href="videos/README.md"><i data-lucide="list-video"></i> Video index</a>
+      </div>
+      <div class="video-grid" id="videoGrid"></div>
+    </section>
+
+    <!-- QUICK START -->
+    <section class="section" id="quickstart">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker">GET RUNNING</p>
+          <h2>Quick start, <span class="gradient-text">zero guesswork.</span></h2>
+        </div>
+      </div>
+      <div class="accordion">
+        <details class="acc-item reveal" open>
+          <summary><span class="acc-num">01</span> ESP32 / ESP8266 sketches <i data-lucide="chevron-down"></i></summary>
+          <div class="acc-body">
+            <ol>
+              <li>Install Arduino IDE or PlatformIO with ESP32 board support.</li>
+              <li>Install the libraries listed in the project README.</li>
+              <li>Replace placeholders such as <code>YOUR_WIFI_SSID</code> — never commit real secrets.</li>
+              <li>Wire from <code>diagram.svg</code>, upload, and open Serial Monitor.</li>
+            </ol>
+            <button class="copy-btn" data-copy="git clone https://github.com/swadhinbiswas/IOT_PROJECTS.git"><i data-lucide="copy"></i> Clone repository command</button>
+          </div>
+        </details>
+        <details class="acc-item reveal">
+          <summary><span class="acc-num">02</span> Raspberry Pi Python <i data-lucide="chevron-down"></i></summary>
+          <div class="acc-body">
+            <ol>
+              <li>Boot Raspberry Pi OS with network access.</li>
+              <li><code>pip3 install -r requirements.txt</code> inside the project folder.</li>
+              <li>Enable I²C or camera interfaces via <code>sudo raspi-config</code>.</li>
+              <li>Run <code>python3 app.py</code> and open <code>http://&lt;pi-ip&gt;:5000</code>.</li>
+            </ol>
+            <button class="copy-btn" data-copy="pip3 install -r requirements.txt && python3 app.py"><i data-lucide="copy"></i> Copy run command</button>
+          </div>
+        </details>
+        <details class="acc-item reveal">
+          <summary><span class="acc-num">03</span> Wokwi simulation <i data-lucide="chevron-down"></i></summary>
+          <div class="acc-body">
+            <ol>
+              <li>Open <a href="https://wokwi.com/" target="_blank" rel="noopener">wokwi.com</a> and create a project.</li>
+              <li>Paste the sketch and replace the generated <code>diagram.json</code>.</li>
+              <li>Press play. Wokwi uses numeric ESP32 pin names matching the GPIO numbers.</li>
+            </ol>
+            <span class="hint"><i data-lucide="info"></i> Six projects ship with ready simulation files.</span>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ROADMAP -->
+    <section class="section" id="roadmap">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker">PROGRESS</p>
+          <h2>Roadmap &amp; <span class="gradient-text">what's next.</span></h2>
+        </div>
+      </div>
+      <div class="roadmap">
+        <div class="road-item done reveal"><span class="road-dot"><i data-lucide="check"></i></span><div><h3>Real component diagrams</h3><p>All 16 projects rebuilt with Fritzing + Wokwi artwork and animated signal flow.</p></div></div>
+        <div class="road-item done reveal"><span class="road-dot"><i data-lucide="check"></i></span><div><h3>Wokwi simulations</h3><p>Six projects can be simulated before buying any hardware.</p></div></div>
+        <div class="road-item done reveal"><span class="road-dot"><i data-lucide="check"></i></span><div><h3>MQTT + Home Assistant</h3><p>Project 14 auto-discovers four entities and accepts MQTT commands.</p></div></div>
+        <div class="road-item done reveal"><span class="road-dot"><i data-lucide="check"></i></span><div><h3>Historical charts &amp; videos</h3><p>Chart.js dashboards for projects 11 &amp; 16, plus 16 video walkthroughs.</p></div></div>
+        <div class="road-item reveal"><span class="road-dot"><i data-lucide="circle"></i></span><div><h3>MQTT control for irrigation</h3><p>Extend project 11 with remote pump override and Home Assistant entities.</p></div></div>
+        <div class="road-item reveal"><span class="road-dot"><i data-lucide="circle"></i></span><div><h3>Real hardware footage</h3><p>Replace slide-based walkthroughs with filmed builds and demos.</p></div></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="about-card reveal">
+        <div class="about-avatar">SB</div>
+        <div class="about-copy">
+          <p class="kicker">BUILT BY</p>
+          <h2>Swadhin Biswas</h2>
+          <p>IoT enthusiast and maker who likes turning messy breadboards into documented, repeatable projects. Every build here ships with the wiring, the code and the reasoning behind it.</p>
+          <div class="about-links">
+            <a class="btn btn-primary" href="https://github.com/swadhinbiswas" target="_blank" rel="noopener"><i data-lucide="github"></i> GitHub</a>
+            <a class="btn btn-glass" href="mailto:swadhinbiswas.cse@gmail.com"><i data-lucide="mail"></i> Email</a>
+            <a class="btn btn-glass" href="https://github.com/swadhinbiswas/IOT_PROJECTS" target="_blank" rel="noopener"><i data-lucide="folder-git"></i> Source repo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div><span class="footer-brand">IOT/PORTFOLIO</span><p>16 projects · ESP32 · Arduino · Raspberry Pi</p></div>
+      <p>Made with care by Swadhin Biswas · Component artwork: Fritzing &amp; Wokwi</p>
+      <a href="#top"><i data-lucide="arrow-up"></i> Back to top</a>
+    </div>
+  </footer>
+
+  <!-- PROJECT MODAL -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel">
+      <button class="modal-close icon-btn" data-close aria-label="Close dialog"><i data-lucide="x"></i></button>
+      <div class="modal-head">
+        <div><p class="kicker" id="modalKicker">PROJECT 01</p><h2 id="modalTitle">Project</h2><p id="modalDesc"></p></div>
+        <div class="modal-tags" id="modalTags"></div>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Project details">
+        <button class="tab active" data-tab="overview" role="tab">Overview</button>
+        <button class="tab" data-tab="wiring" role="tab">Wiring diagram</button>
+        <button class="tab" data-tab="code" role="tab">Code</button>
+        <button class="tab" data-tab="video" role="tab">Video</button>
+        <button class="tab" data-tab="chart" role="tab">History</button>
+      </div>
+      <div class="tab-panels">
+        <div class="tab-panel active" id="panel-overview"></div>
+        <div class="tab-panel" id="panel-wiring">
+          <div class="diagram-toolbar">
+            <button class="icon-btn" id="zoomIn" title="Zoom in"><i data-lucide="zoom-in"></i></button>
+            <button class="icon-btn" id="zoomOut" title="Zoom out"><i data-lucide="zoom-out"></i></button>
+            <button class="icon-btn" id="zoomReset" title="Reset zoom"><i data-lucide="maximize"></i></button>
+            <span>Drag to pan · scroll to zoom</span>
+            <a class="btn btn-ghost btn-sm" id="diagramOpen" href="#" target="_blank" rel="noopener"><i data-lucide="external-link"></i> Open SVG</a>
+          </div>
+          <div class="diagram-stage"><img id="diagramImage" src="" alt="Interactive wiring diagram"></div>
+        </div>
+        <div class="tab-panel" id="panel-code"><pre><code id="codeBlock" class="language-c"></code></pre></div>
+        <div class="tab-panel" id="panel-video"><video id="modalVideo" controls preload="metadata" playsinline></video></div>
+        <div class="tab-panel" id="panel-chart"></div>
+      </div>
+      <div class="modal-actions" id="modalActions"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <a class="floating-github" href="https://github.com/swadhinbiswas/IOT_PROJECTS" target="_blank" rel="noopener" aria-label="View GitHub repository"><i data-lucide="github"></i></a>
+</body>
+</html>

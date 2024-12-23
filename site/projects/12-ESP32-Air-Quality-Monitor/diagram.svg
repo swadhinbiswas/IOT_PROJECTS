@@ -1,0 +1,4821 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" width="1100" height="700" viewBox="0 0 1100 700">
+<defs>
+      <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#dbe4ef" stroke-width="0.8"/></pattern>
+      <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.18"/></filter>
+      <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#64748b"/></marker>
+    </defs>
+<rect width="1100" height="700" rx="16" fill="#f8fafc"/>
+<rect width="1100" height="700" rx="16" fill="url(#grid)"/>
+<rect width="1100" height="62" rx="16" fill="#0f172a"/>
+<rect x="0" y="46" width="1100" height="16" fill="#0f172a"/>
+<text x="24" y="28" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#f8fafc">12 - ESP32 Air Quality Monitor</text>
+<text x="24" y="49" font-family="Arial,sans-serif" font-size="11" fill="#94a3b8">MQ-135 air quality is shown on OLED + web page; LED warns on poor air</text>
+<text x="1078" y="32" text-anchor="end" font-family="Arial,sans-serif" font-size="11" fill="#38bdf8">ANIMATED WIRING DIAGRAM</text>
+<path d="M 158.0 264.4 C 321.8 264.4, 321.8 337.2, 485.6 337.2" fill="none" stroke="#d97706" stroke-width="3" opacity="0.9" id="wire0"/>
+<circle cx="158.0" cy="264.4" r="4.2" fill="#d97706"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 158.0 264.4 C 321.8 264.4, 321.8 337.2, 485.6 337.2"/></circle>
+<path d="M 614.4 376.4 C 740.2 376.4, 740.2 259.6, 866.0 259.6" fill="none" stroke="#7c3aed" stroke-width="3" opacity="0.9" id="wire1"/>
+<circle cx="614.4" cy="376.4" r="4.2" fill="#7c3aed"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 614.4 376.4 C 740.2 376.4, 740.2 259.6, 866.0 259.6"/></circle>
+<path d="M 614.4 398.8 C 749.2 398.8, 749.2 259.6, 884.0 259.6" fill="none" stroke="#7c3aed" stroke-width="3" opacity="0.9" id="wire2"/>
+<circle cx="614.4" cy="398.8" r="4.2" fill="#7c3aed"><animateMotion dur="3.0s" repeatCount="indefinite" path="M 614.4 398.8 C 749.2 398.8, 749.2 259.6, 884.0 259.6"/></circle>
+<path d="M 485.6 359.6 C 663.0 359.6, 663.0 438.4, 840.5 438.4" fill="none" stroke="#f97316" stroke-width="3" opacity="0.9" id="wire3"/>
+<circle cx="485.6" cy="359.6" r="4.2" fill="#f97316"><animateMotion dur="3.4s" repeatCount="indefinite" path="M 485.6 359.6 C 663.0 359.6, 663.0 438.4, 840.5 438.4"/></circle>
+<path d="M 70.0 620.0 C 102.0 620.0, 102.0 264.4, 134.0 264.4" fill="none" stroke="#ef4444" stroke-width="3" opacity="0.9" id="wire4"/>
+<circle cx="70.0" cy="620.0" r="4.2" fill="#ef4444"><animateMotion dur="3.8s" repeatCount="indefinite" path="M 70.0 620.0 C 102.0 620.0, 102.0 264.4, 134.0 264.4"/></circle>
+<path d="M 70.0 620.0 C 459.0 620.0, 459.0 259.6, 848.0 259.6" fill="none" stroke="#ef4444" stroke-width="3" opacity="0.9" id="wire5"/>
+<circle cx="70.0" cy="620.0" r="4.2" fill="#ef4444"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 70.0 620.0 C 459.0 620.0, 459.0 259.6, 848.0 259.6"/></circle>
+<path d="M 158.0 331.6 C 149.0 331.6, 149.0 620.0, 140.0 620.0" fill="none" stroke="#334155" stroke-width="3" opacity="0.9" id="wire6"/>
+<circle cx="158.0" cy="331.6" r="4.2" fill="#334155"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 158.0 331.6 C 149.0 331.6, 149.0 620.0, 140.0 620.0"/></circle>
+<path d="M 866.0 320.4 C 503.0 320.4, 503.0 620.0, 140.0 620.0" fill="none" stroke="#334155" stroke-width="3" opacity="0.9" id="wire7"/>
+<circle cx="866.0" cy="320.4" r="4.2" fill="#334155"><animateMotion dur="3.0s" repeatCount="indefinite" path="M 866.0 320.4 C 503.0 320.4, 503.0 620.0, 140.0 620.0"/></circle>
+<path d="M 849.5 438.4 C 494.8 438.4, 494.8 620.0, 140.0 620.0" fill="none" stroke="#334155" stroke-width="3" opacity="0.9" id="wire8"/>
+<circle cx="849.5" cy="438.4" r="4.2" fill="#334155"><animateMotion dur="3.4s" repeatCount="indefinite" path="M 849.5 438.4 C 494.8 438.4, 494.8 620.0, 140.0 620.0"/></circle>
+<path d="M 485.6 337.2 C 745.3 337.2, 745.3 100.0, 1005.0 100.0" fill="none" stroke="#0891b2" stroke-width="3" opacity="0.9" id="wire9"/>
+<circle cx="485.6" cy="337.2" r="4.2" fill="#0891b2"><animateMotion dur="3.8s" repeatCount="indefinite" path="M 485.6 337.2 C 745.3 337.2, 745.3 100.0, 1005.0 100.0"/></circle>
+<g filter="url(#soft)"><rect x="933" y="72" width="144" height="56" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/></g>
+<text x="1005" y="96" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#075985">Cloud / Internet</text>
+<text x="1005" y="114" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#0369a1">API / MQTT / Web</text>
+<circle cx="70" cy="620" r="20" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/>
+<text x="70" y="624" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#b91c1c">V+</text>
+<circle cx="140" cy="620" r="20" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="140" y="624" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#0f172a">GND</text>
+<g filter="url(#soft)"><rect x="475.0" y="265.0" width="150" height="290" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/></g>
+<svg x="480.0" y="270.0" width="140" height="280" viewBox="0 0 27.9 56.6" preserveAspectRatio="xMidYMid meet">
+  <sodipodi:namedview
+     id="namedview434"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="9.3256176"
+     inkscape:cx="34.20685"
+     inkscape:cy="64.446134"
+     inkscape:window-width="1920"
+     inkscape:window-height="1045"
+     inkscape:window-x="0"
+     inkscape:window-y="25"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg434" />
+  <defs
+     id="defs1">
+    <path
+       id="d"
+       fill="#333"
+       d="m170.3 2.5 3.2-12.1 5 12.4z" />
+    <path
+       id="i"
+       fill="#b3b3b3"
+       d="M199.3 208.5h12v13.4h-12z" />
+    <path
+       id="j"
+       fill="#ececec"
+       stroke="#fff"
+       stroke-width="2"
+       d="M203.4 210.7v9.4"
+       filter="url(#a)" />
+    <path
+       id="k"
+       fill="#b3b3b3"
+       d="M235 208.5h-12v13.4h12z" />
+    <path
+       id="m"
+       d="m228 210.5 1 1.6-1.5-.6zm-20 11.7-1-1.6 1.6.6z" />
+    <path
+       id="n"
+       fill="#b3b3b3"
+       d="M209.4 211.5h1.9c1 3.4 1.2 7 0 11.4h-2c-.8 0-1.6-.7-1.6-1.6V213c0-.9.8-1.6 1.7-1.6zm18.6 0h-2c-1 3.4-1.2 7 .1 11.4h1.9c.9 0 1.6-.7 1.6-1.6V213c0-.9-.7-1.6-1.6-1.6z" />
+    <path
+       id="o"
+       fill="none"
+       stroke="#fff"
+       d="M209.7 213.3s1.3 2.3 1 4.1c-.2 1.8-.8 4-.8 4"
+       filter="url(#b)"
+       style="mix-blend-mode:normal" />
+    <path
+       id="p"
+       fill="none"
+       stroke="#fff"
+       d="M227 213.1s1.3 2.4 1 4.2c-.2 1.8-.8 3.9-.8 3.9"
+       filter="url(#c)" />
+    <path
+       id="aw"
+       fill="#b3b3b3"
+       d="M411.1 229.3H433v-22h-21.8z" />
+    <path
+       id="ay"
+       fill="#b3b3b3"
+       d="M506 227.8h-21.8v-22H506z" />
+    <path
+       id="aA"
+       fill="#4d4d4d"
+       stroke="#000"
+       stroke-width=".3"
+       d="M429.6 199v40.5h62.5v-40.8z" />
+    <path
+       id="aB"
+       d="m466.1 207.4-4.2.3 1.5 1zm4.7 22.9-4.2.4 1.5 1z" />
+    <path
+       id="aC"
+       fill="#666"
+       d="M204.5 135.4h11.2v14.4h-11.2z" />
+  </defs>
+  <defs
+     id="defs84">
+    <filter
+       id="h"
+       width="1.9365854"
+       height="1.6193548"
+       x="-0.46829269"
+       y="-0.30967742"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.6"
+         id="feGaussianBlur1" />
+    </filter>
+    <filter
+       id="g"
+       width="1.9365854"
+       height="1.6193548"
+       x="-0.46829269"
+       y="-0.30967742"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.6"
+         id="feGaussianBlur2" />
+    </filter>
+    <filter
+       id="f"
+       width="1.7609756"
+       height="1.5032258"
+       x="-0.38048779"
+       y="-0.25161289"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.3"
+         id="feGaussianBlur3" />
+    </filter>
+    <filter
+       id="e"
+       width="1.9365854"
+       height="1.6193548"
+       x="-0.46829269"
+       y="-0.30967742"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.6"
+         id="feGaussianBlur4" />
+    </filter>
+    <filter
+       id="a"
+       width="inf"
+       height="30360.891"
+       x="-inf"
+       y="-15180.078"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1"
+         id="feGaussianBlur5" />
+    </filter>
+    <filter
+       id="l"
+       width="inf"
+       height="30335.37"
+       x="-inf"
+       y="-15167.314"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1"
+         id="feGaussianBlur6" />
+    </filter>
+    <filter
+       id="b"
+       width="55666.733"
+       height="7181.1764"
+       x="-27831.202"
+       y="-3590.2747"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".6"
+         id="feGaussianBlur7" />
+    </filter>
+    <filter
+       id="c"
+       width="64936.856"
+       height="8379.8425"
+       x="-32468.823"
+       y="-4189.0399"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".7"
+         id="feGaussianBlur8" />
+    </filter>
+    <filter
+       id="t"
+       width="64888.174"
+       height="8373.5577"
+       x="-32444.482"
+       y="-4185.8975"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".6"
+         id="feGaussianBlur9" />
+    </filter>
+    <filter
+       id="s"
+       width="55625.385"
+       height="7175.8443"
+       x="-27810.534"
+       y="-3587.6087"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".6"
+         id="feGaussianBlur10" />
+    </filter>
+    <filter
+       id="q"
+       width="inf"
+       height="30335.37"
+       x="-inf"
+       y="-15167.314"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1"
+         id="feGaussianBlur11" />
+    </filter>
+    <filter
+       id="r"
+       width="inf"
+       height="30335.319"
+       x="-inf"
+       y="-15167.288"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".9"
+         id="feGaussianBlur12" />
+    </filter>
+    <filter
+       id="u"
+       width="inf"
+       height="30335.421"
+       x="-inf"
+       y="-15167.339"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.1"
+         id="feGaussianBlur13" />
+    </filter>
+    <filter
+       id="v"
+       width="inf"
+       height="30335.421"
+       x="-inf"
+       y="-15167.339"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.1"
+         id="feGaussianBlur14" />
+    </filter>
+    <filter
+       id="x"
+       width="64887.715"
+       height="8373.4984"
+       x="-32444.252"
+       y="-4185.8679"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".5"
+         id="feGaussianBlur15" />
+    </filter>
+    <filter
+       id="w"
+       width="55625.385"
+       height="7175.8443"
+       x="-27810.534"
+       y="-3587.6087"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".6"
+         id="feGaussianBlur16" />
+    </filter>
+    <filter
+       id="X"
+       width="inf"
+       height="30335.37"
+       x="-inf"
+       y="-15167.314"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1"
+         id="feGaussianBlur17" />
+    </filter>
+    <filter
+       id="af"
+       width="inf"
+       height="30335.268"
+       x="-inf"
+       y="-15167.263"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".8"
+         id="feGaussianBlur18" />
+    </filter>
+    <filter
+       id="ab"
+       width="inf"
+       height="30335.319"
+       x="-inf"
+       y="-15167.288"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".9"
+         id="feGaussianBlur19" />
+    </filter>
+    <filter
+       id="W"
+       width="inf"
+       height="30335.37"
+       x="-inf"
+       y="-15167.314"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1"
+         id="feGaussianBlur20" />
+    </filter>
+    <filter
+       id="ae"
+       width="inf"
+       height="30335.37"
+       x="-inf"
+       y="-15167.314"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1"
+         id="feGaussianBlur21" />
+    </filter>
+    <filter
+       id="aa"
+       width="inf"
+       height="30335.37"
+       x="-inf"
+       y="-15167.314"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1"
+         id="feGaussianBlur22" />
+    </filter>
+    <filter
+       id="Z"
+       width="64889.093"
+       height="8373.6762"
+       x="-32444.941"
+       y="-4185.9568"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".8"
+         id="feGaussianBlur23" />
+    </filter>
+    <filter
+       id="ah"
+       width="64889.552"
+       height="8373.7355"
+       x="-32445.171"
+       y="-4185.9864"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".9"
+         id="feGaussianBlur24" />
+    </filter>
+    <filter
+       id="ad"
+       width="64888.633"
+       height="8373.617"
+       x="-32444.711"
+       y="-4185.9271"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".7"
+         id="feGaussianBlur25" />
+    </filter>
+    <filter
+       id="Y"
+       width="55625.844"
+       height="7175.9036"
+       x="-27810.764"
+       y="-3587.6383"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".7"
+         id="feGaussianBlur26" />
+    </filter>
+    <filter
+       id="ag"
+       width="55626.304"
+       height="7175.9628"
+       x="-27810.994"
+       y="-3587.6679"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".8"
+         id="feGaussianBlur27" />
+    </filter>
+    <filter
+       id="ac"
+       width="55626.763"
+       height="7176.0221"
+       x="-27811.223"
+       y="-3587.6976"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".9"
+         id="feGaussianBlur28" />
+    </filter>
+    <filter
+       id="ai"
+       width="inf"
+       height="30335.472"
+       x="-inf"
+       y="-15167.365"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.2"
+         id="feGaussianBlur29" />
+    </filter>
+    <filter
+       id="aj"
+       width="inf"
+       height="30335.472"
+       x="-inf"
+       y="-15167.365"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.2"
+         id="feGaussianBlur30" />
+    </filter>
+    <filter
+       id="al"
+       width="64888.633"
+       height="8373.617"
+       x="-32444.711"
+       y="-4185.9271"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".7"
+         id="feGaussianBlur31" />
+    </filter>
+    <filter
+       id="ak"
+       width="55626.304"
+       height="7175.9628"
+       x="-27810.994"
+       y="-3587.6679"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".8"
+         id="feGaussianBlur32" />
+    </filter>
+    <filter
+       id="am"
+       width="inf"
+       height="30335.421"
+       x="-inf"
+       y="-15167.339"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.1"
+         id="feGaussianBlur33" />
+    </filter>
+    <filter
+       id="an"
+       width="inf"
+       height="30335.37"
+       x="-inf"
+       y="-15167.314"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1"
+         id="feGaussianBlur34" />
+    </filter>
+    <filter
+       id="ap"
+       width="64889.093"
+       height="8373.6762"
+       x="-32444.941"
+       y="-4185.9568"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".8"
+         id="feGaussianBlur35" />
+    </filter>
+    <filter
+       id="ao"
+       width="55626.304"
+       height="7175.9628"
+       x="-27810.994"
+       y="-3587.6679"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".8"
+         id="feGaussianBlur36" />
+    </filter>
+    <filter
+       id="y"
+       width="inf"
+       height="30335.421"
+       x="-inf"
+       y="-15167.339"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.1"
+         id="feGaussianBlur37" />
+    </filter>
+    <filter
+       id="C"
+       width="inf"
+       height="30335.421"
+       x="-inf"
+       y="-15167.339"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.1"
+         id="feGaussianBlur38" />
+    </filter>
+    <filter
+       id="G"
+       width="inf"
+       height="30335.472"
+       x="-inf"
+       y="-15167.365"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.2"
+         id="feGaussianBlur39" />
+    </filter>
+    <filter
+       id="K"
+       width="inf"
+       height="30335.421"
+       x="-inf"
+       y="-15167.339"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.1"
+         id="feGaussianBlur40" />
+    </filter>
+    <filter
+       id="O"
+       width="inf"
+       height="30335.421"
+       x="-inf"
+       y="-15167.339"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.1"
+         id="feGaussianBlur41" />
+    </filter>
+    <filter
+       id="S"
+       width="inf"
+       height="30335.37"
+       x="-inf"
+       y="-15167.314"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1"
+         id="feGaussianBlur42" />
+    </filter>
+    <filter
+       id="z"
+       width="inf"
+       height="30335.319"
+       x="-inf"
+       y="-15167.288"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".9"
+         id="feGaussianBlur43" />
+    </filter>
+    <filter
+       id="D"
+       width="inf"
+       height="30335.319"
+       x="-inf"
+       y="-15167.288"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".9"
+         id="feGaussianBlur44" />
+    </filter>
+    <filter
+       id="H"
+       width="inf"
+       height="30335.319"
+       x="-inf"
+       y="-15167.288"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".9"
+         id="feGaussianBlur45" />
+    </filter>
+    <filter
+       id="L"
+       width="inf"
+       height="30335.319"
+       x="-inf"
+       y="-15167.288"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".9"
+         id="feGaussianBlur46" />
+    </filter>
+    <filter
+       id="P"
+       width="inf"
+       height="30335.37"
+       x="-inf"
+       y="-15167.314"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1"
+         id="feGaussianBlur47" />
+    </filter>
+    <filter
+       id="T"
+       width="inf"
+       height="30335.268"
+       x="-inf"
+       y="-15167.263"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".8"
+         id="feGaussianBlur48" />
+    </filter>
+    <filter
+       id="V"
+       width="64888.174"
+       height="8373.5577"
+       x="-32444.482"
+       y="-4185.8975"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".6"
+         id="feGaussianBlur49" />
+    </filter>
+    <filter
+       id="U"
+       width="55625.844"
+       height="7175.9036"
+       x="-27810.764"
+       y="-3587.6383"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".7"
+         id="feGaussianBlur50" />
+    </filter>
+    <filter
+       id="Q"
+       width="55625.844"
+       height="7175.9036"
+       x="-27810.764"
+       y="-3587.6383"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".7"
+         id="feGaussianBlur51" />
+    </filter>
+    <filter
+       id="R"
+       width="64888.174"
+       height="8373.5577"
+       x="-32444.482"
+       y="-4185.8975"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".6"
+         id="feGaussianBlur52" />
+    </filter>
+    <filter
+       id="N"
+       width="64888.174"
+       height="8373.5577"
+       x="-32444.482"
+       y="-4185.8975"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".6"
+         id="feGaussianBlur53" />
+    </filter>
+    <filter
+       id="M"
+       width="55625.385"
+       height="7175.8443"
+       x="-27810.534"
+       y="-3587.6087"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".6"
+         id="feGaussianBlur54" />
+    </filter>
+    <filter
+       id="I"
+       width="55625.385"
+       height="7175.8443"
+       x="-27810.534"
+       y="-3587.6087"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".6"
+         id="feGaussianBlur55" />
+    </filter>
+    <filter
+       id="J"
+       width="64887.715"
+       height="8373.4984"
+       x="-32444.252"
+       y="-4185.8679"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".5"
+         id="feGaussianBlur56" />
+    </filter>
+    <filter
+       id="F"
+       width="64888.174"
+       height="8373.5577"
+       x="-32444.482"
+       y="-4185.8975"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".6"
+         id="feGaussianBlur57" />
+    </filter>
+    <filter
+       id="E"
+       width="55625.385"
+       height="7175.8443"
+       x="-27810.534"
+       y="-3587.6087"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".6"
+         id="feGaussianBlur58" />
+    </filter>
+    <filter
+       id="A"
+       width="55625.385"
+       height="7175.8443"
+       x="-27810.534"
+       y="-3587.6087"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".6"
+         id="feGaussianBlur59" />
+    </filter>
+    <filter
+       id="B"
+       width="64888.633"
+       height="8373.617"
+       x="-32444.711"
+       y="-4185.9271"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".7"
+         id="feGaussianBlur60" />
+    </filter>
+    <filter
+       id="aq"
+       width="inf"
+       height="30335.37"
+       x="-inf"
+       y="-15167.314"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1"
+         id="feGaussianBlur61" />
+    </filter>
+    <filter
+       id="ar"
+       width="inf"
+       height="30335.319"
+       x="-inf"
+       y="-15167.288"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".9"
+         id="feGaussianBlur62" />
+    </filter>
+    <filter
+       id="as"
+       width="inf"
+       height="30335.421"
+       x="-inf"
+       y="-15167.339"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.1"
+         id="feGaussianBlur63" />
+    </filter>
+    <filter
+       id="at"
+       width="inf"
+       height="30335.37"
+       x="-inf"
+       y="-15167.314"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1"
+         id="feGaussianBlur64" />
+    </filter>
+    <filter
+       id="au"
+       width="55625.844"
+       height="7175.9036"
+       x="-27810.764"
+       y="-3587.6383"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".7"
+         id="feGaussianBlur65" />
+    </filter>
+    <filter
+       id="av"
+       width="64888.633"
+       height="8373.617"
+       x="-32444.711"
+       y="-4185.9271"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".7"
+         id="feGaussianBlur66" />
+    </filter>
+    <filter
+       id="aI"
+       width="inf"
+       height="30335.268"
+       x="-inf"
+       y="-15167.263"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".8"
+         id="feGaussianBlur67" />
+    </filter>
+    <filter
+       id="aG"
+       width="inf"
+       height="30335.217"
+       x="-inf"
+       y="-15167.237"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".7"
+         id="feGaussianBlur68" />
+    </filter>
+    <filter
+       id="aE"
+       width="inf"
+       height="30335.472"
+       x="-inf"
+       y="-15167.365"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.2"
+         id="feGaussianBlur69" />
+    </filter>
+    <filter
+       id="aD"
+       width="inf"
+       height="30335.319"
+       x="-inf"
+       y="-15167.288"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".9"
+         id="feGaussianBlur70" />
+    </filter>
+    <filter
+       id="aF"
+       width="inf"
+       height="30335.319"
+       x="-inf"
+       y="-15167.288"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".9"
+         id="feGaussianBlur71" />
+    </filter>
+    <filter
+       id="aH"
+       width="inf"
+       height="30335.319"
+       x="-inf"
+       y="-15167.288"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation=".9"
+         id="feGaussianBlur72" />
+    </filter>
+    <filter
+       id="aJ"
+       width="inf"
+       height="30335.574"
+       x="-inf"
+       y="-15167.416"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.4"
+         id="feGaussianBlur73" />
+    </filter>
+    <filter
+       id="aK"
+       width="inf"
+       height="30335.472"
+       x="-inf"
+       y="-15167.365"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.2"
+         id="feGaussianBlur74" />
+    </filter>
+    <filter
+       id="ax"
+       width="inf"
+       height="30335.421"
+       x="-inf"
+       y="-15167.339"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.1"
+         id="feGaussianBlur75" />
+    </filter>
+    <filter
+       id="az"
+       width="inf"
+       height="30335.37"
+       x="-inf"
+       y="-15167.314"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1"
+         id="feGaussianBlur76" />
+    </filter>
+    <filter
+       id="aN"
+       width="inf"
+       height="30335.472"
+       x="-inf"
+       y="-15167.365"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.2"
+         id="feGaussianBlur77" />
+    </filter>
+    <filter
+       id="aL"
+       width="inf"
+       height="30335.472"
+       x="-inf"
+       y="-15167.365"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.2"
+         id="feGaussianBlur78" />
+    </filter>
+    <filter
+       id="aM"
+       width="inf"
+       height="30335.472"
+       x="-inf"
+       y="-15167.365"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.2"
+         id="feGaussianBlur79" />
+    </filter>
+    <filter
+       id="aO"
+       width="inf"
+       height="30335.472"
+       x="-inf"
+       y="-15167.365"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.2"
+         id="feGaussianBlur80" />
+    </filter>
+    <filter
+       id="aR"
+       width="inf"
+       height="30335.523"
+       x="-inf"
+       y="-15167.391"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.3"
+         id="feGaussianBlur81" />
+    </filter>
+    <filter
+       id="aP"
+       width="inf"
+       height="30335.523"
+       x="-inf"
+       y="-15167.391"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.3"
+         id="feGaussianBlur82" />
+    </filter>
+    <filter
+       id="aQ"
+       width="inf"
+       height="30335.574"
+       x="-inf"
+       y="-15167.416"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.4"
+         id="feGaussianBlur83" />
+    </filter>
+    <filter
+       id="aS"
+       width="inf"
+       height="30335.574"
+       x="-inf"
+       y="-15167.416"
+       color-interpolation-filters="sRGB">
+      <feGaussianBlur
+         stdDeviation="1.4"
+         id="feGaussianBlur84" />
+    </filter>
+  </defs>
+  <rect
+     width="49"
+     height="27.8"
+     x="6.2"
+     y="-27.9"
+     fill="#1a1a1a"
+     stroke="#000"
+     stroke-width=".1"
+     ry="1.2"
+     transform="rotate(90)"
+     id="rect84" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="translate(9.7 26.8) scale(.05713)"
+     id="rect85" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="translate(8.4 26.8) scale(.05713)"
+     id="rect86" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="translate(7.2 26.8) scale(.05713)"
+     id="rect87" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="translate(6 26.8) scale(.05713)"
+     id="rect88" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="translate(4.7 26.8) scale(.05713)"
+     id="rect89" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="translate(3.4 26.8) scale(.05713)"
+     id="rect90" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="translate(2.1 26.8) scale(.05713)"
+     id="rect91" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="translate(.9 26.8) scale(.05713)"
+     id="rect92" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="translate(-.4 26.8) scale(.05713)"
+     id="rect93" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="translate(-1.7 26.8) scale(.05713)"
+     id="rect94" />
+  <g
+     transform="rotate(90 1.6 20) scale(.07197)"
+     id="g114">
+    <g
+       transform="translate(-303.4)"
+       id="g95">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect95" />
+      <use
+         xlink:href="#d"
+         id="use95" />
+    </g>
+    <g
+       transform="translate(-285.5)"
+       id="g96">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect96" />
+      <use
+         xlink:href="#d"
+         id="use96" />
+    </g>
+    <g
+       transform="translate(-267.7)"
+       id="g97">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect97" />
+      <use
+         xlink:href="#d"
+         id="use97" />
+    </g>
+    <g
+       transform="translate(-249.8)"
+       id="g98">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect98" />
+      <use
+         xlink:href="#d"
+         id="use98" />
+    </g>
+    <g
+       transform="translate(-232)"
+       id="g99">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect99" />
+      <use
+         xlink:href="#d"
+         id="use99" />
+    </g>
+    <g
+       transform="translate(-214.1)"
+       id="g100">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect100" />
+      <use
+         xlink:href="#d"
+         id="use100" />
+    </g>
+    <g
+       transform="translate(-196.3)"
+       id="g101">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect101" />
+      <use
+         xlink:href="#d"
+         id="use101" />
+    </g>
+    <g
+       transform="translate(-178.4)"
+       id="g102">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect102" />
+      <use
+         xlink:href="#d"
+         id="use102" />
+    </g>
+    <g
+       transform="translate(-160.6)"
+       id="g103">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect103" />
+      <use
+         xlink:href="#d"
+         id="use103" />
+    </g>
+    <g
+       transform="translate(-142.8)"
+       id="g104">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect104" />
+      <use
+         xlink:href="#d"
+         id="use104" />
+    </g>
+    <g
+       transform="translate(-125)"
+       id="g105">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect105" />
+      <use
+         xlink:href="#d"
+         id="use105" />
+    </g>
+    <g
+       transform="translate(-107)"
+       id="g106">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect106" />
+      <use
+         xlink:href="#d"
+         id="use106" />
+    </g>
+    <g
+       transform="translate(-89.2)"
+       id="g107">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect107" />
+      <use
+         xlink:href="#d"
+         id="use107" />
+    </g>
+    <g
+       transform="translate(-71.4)"
+       id="g108">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect108" />
+      <use
+         xlink:href="#d"
+         id="use108" />
+    </g>
+    <rect
+       width="13.2"
+       height="28"
+       x="167.6"
+       y="-23.9"
+       fill="#4d4d4d"
+       ry="2.9"
+       transform="translate(-53.5)"
+       id="rect109" />
+    <rect
+       width="13.2"
+       height="28"
+       x="167.6"
+       y="-23.9"
+       fill="#4d4d4d"
+       ry="2.9"
+       transform="translate(-35.7)"
+       id="rect110" />
+    <rect
+       width="13.2"
+       height="28"
+       x="167.6"
+       y="-23.9"
+       fill="#4d4d4d"
+       ry="2.9"
+       transform="translate(-17.8)"
+       id="rect111" />
+    <rect
+       width="13.2"
+       height="28"
+       x="167.6"
+       y="-23.9"
+       fill="#4d4d4d"
+       ry="2.9"
+       id="rect112" />
+    <g
+       transform="translate(-321.2)"
+       id="g113">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect113" />
+      <use
+         xlink:href="#d"
+         id="use113" />
+    </g>
+  </g>
+  <g
+     transform="rotate(90 -6.8 11.6) scale(.07197)"
+     id="g133">
+    <rect
+       width="13.2"
+       height="28"
+       x="167.6"
+       y="-23.9"
+       fill="#4d4d4d"
+       ry="2.9"
+       transform="translate(-53.5)"
+       id="rect114" />
+    <rect
+       width="13.2"
+       height="28"
+       x="167.6"
+       y="-23.9"
+       fill="#4d4d4d"
+       ry="2.9"
+       transform="translate(-35.7)"
+       id="rect115" />
+    <rect
+       width="13.2"
+       height="28"
+       x="167.6"
+       y="-23.9"
+       fill="#4d4d4d"
+       ry="2.9"
+       transform="translate(-17.8)"
+       id="rect116" />
+    <rect
+       width="13.2"
+       height="28"
+       x="167.6"
+       y="-23.9"
+       fill="#4d4d4d"
+       ry="2.9"
+       id="rect117" />
+    <g
+       transform="translate(-125)"
+       id="g118">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect118" />
+      <use
+         xlink:href="#d"
+         filter="url(#e)"
+         id="use118" />
+    </g>
+    <g
+       transform="translate(-107.1)"
+       id="g119">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect119" />
+      <use
+         xlink:href="#d"
+         filter="url(#f)"
+         id="use119" />
+    </g>
+    <g
+       transform="translate(-89.3)"
+       id="g120">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect120" />
+      <use
+         xlink:href="#d"
+         filter="url(#g)"
+         id="use120" />
+    </g>
+    <g
+       transform="translate(-71.4)"
+       id="g121">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect121" />
+      <use
+         xlink:href="#d"
+         filter="url(#h)"
+         id="use121" />
+    </g>
+    <g
+       transform="translate(-196.4)"
+       id="g122">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect122" />
+      <use
+         xlink:href="#d"
+         filter="url(#e)"
+         id="use122" />
+    </g>
+    <g
+       transform="translate(-178.6)"
+       id="g123">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect123" />
+      <use
+         xlink:href="#d"
+         filter="url(#f)"
+         id="use123" />
+    </g>
+    <g
+       transform="translate(-160.7)"
+       id="g124">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect124" />
+      <use
+         xlink:href="#d"
+         filter="url(#g)"
+         id="use124" />
+    </g>
+    <g
+       transform="translate(-142.9)"
+       id="g125">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect125" />
+      <use
+         xlink:href="#d"
+         filter="url(#h)"
+         id="use125" />
+    </g>
+    <g
+       transform="translate(-267.9)"
+       id="g126">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect126" />
+      <use
+         xlink:href="#d"
+         filter="url(#e)"
+         id="use126" />
+    </g>
+    <g
+       transform="translate(-250)"
+       id="g127">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect127" />
+      <use
+         xlink:href="#d"
+         filter="url(#f)"
+         id="use127" />
+    </g>
+    <g
+       transform="translate(-232.2)"
+       id="g128">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect128" />
+      <use
+         xlink:href="#d"
+         filter="url(#g)"
+         id="use128" />
+    </g>
+    <g
+       transform="translate(-214.3)"
+       id="g129">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect129" />
+      <use
+         xlink:href="#d"
+         filter="url(#h)"
+         id="use129" />
+    </g>
+    <g
+       transform="translate(-321.8 .5)"
+       id="g130">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect130" />
+      <use
+         xlink:href="#d"
+         filter="url(#e)"
+         id="use130" />
+    </g>
+    <g
+       transform="translate(-304 .5)"
+       id="g131">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect131" />
+      <use
+         xlink:href="#d"
+         filter="url(#f)"
+         id="use131" />
+    </g>
+    <g
+       transform="translate(-286.1 .5)"
+       id="g132">
+      <rect
+         width="13.2"
+         height="28"
+         x="167.6"
+         y="-23.9"
+         fill="#4d4d4d"
+         ry="2.9"
+         id="rect132" />
+      <use
+         xlink:href="#d"
+         filter="url(#g)"
+         id="use132" />
+    </g>
+  </g>
+  <path
+     fill="none"
+     stroke="#6a7782"
+     stroke-width=".1"
+     d="M23.9 7v24.9H4V7z"
+     id="path133" />
+  <path
+     fill="#4d4d4d"
+     stroke="#000"
+     stroke-width=".1"
+     d="M23 0v26H4.8V0z"
+     id="path134" />
+  <rect
+     width="18.5"
+     height="16.4"
+     x="6.6"
+     y="-21.842"
+     fill="#999"
+     stroke="#000"
+     stroke-width=".1"
+     ry=".4"
+     transform="rotate(90)"
+     id="rect134" />
+  <g
+     fill="gray"
+     stroke-width=".265"
+     id="g137">
+    <path
+       d="M12.489 22.43a.478.478 0 1 1-.478-.477.478.478 0 0 1 .478.478m4.171-.498a4.956 4.956 0 0 0-4.2-4.2 3.144 3.144 0 0 0-.695.5v.462a3.935 3.935 0 0 1 3.932 3.929h.462a3.312 3.312 0 0 0 .501-.692"
+       class="cls-1"
+       id="path135" />
+    <path
+       d="M17.034 20.482a3.108 3.108 0 0 0-3.124-3.108c-.11 0-.217 0-.324.016l-.07.206a5.347 5.347 0 0 1 3.276 3.273l.206-.074c0-.103.02-.207.02-.323m-3.072 3.687a3.696 3.696 0 0 1-3.697-3.68 3.67 3.67 0 0 1 1.083-2.614l.21.197a3.412 3.412 0 0 0 0 4.846 3.412 3.412 0 0 0 4.846 0l.197.197a3.667 3.667 0 0 1-2.64 1.054"
+       class="cls-1"
+       id="path136" />
+    <path
+       d="M13.904 22.837a2.149 2.149 0 0 0-.843-1.91 2.103 2.103 0 0 0-1.083-.439.197.197 0 0 1-.17-.206.19.19 0 0 1 .21-.175 2.536 2.536 0 0 1 2.26 2.772 2.213 2.213 0 0 1-.083.437l.562.158a3.121 3.121 0 0 0 .485-.184 3.438 3.438 0 0 0 .061-.663 3.554 3.554 0 0 0-3.014-3.509 1.564 1.564 0 0 0-.566 0 1.231 1.231 0 0 0-.61.378 1.208 1.208 0 0 0 .54 1.94 2.798 2.798 0 0 0 .303.054 1.134 1.134 0 0 1 .943 1.118 1.121 1.121 0 0 1-.18.61l.387.25a2.879 2.879 0 0 0 .582.096 2.126 2.126 0 0 0 .213-.743"
+       class="cls-1"
+       id="path137" />
+  </g>
+  <g
+     transform="rotate(90 1.6 20) scale(.07197)"
+     id="g144">
+    <use
+       xlink:href="#i"
+       id="use137" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#a)"
+       id="use138" />
+    <use
+       xlink:href="#k"
+       id="use139" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#l)"
+       transform="matrix(-1 0 0 1 434.3 0)"
+       id="use140" />
+    <g
+       fill="#4d4d4d"
+       id="g141">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect140" />
+      <use
+         xlink:href="#m"
+         id="use141" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#d4aa00"
+       ry="1.6"
+       id="rect141" />
+    <use
+       xlink:href="#n"
+       id="use142" />
+    <use
+       xlink:href="#o"
+       filter="url(#b)"
+       style="mix-blend-mode:normal"
+       transform="matrix(-1 0 0 1 420 0)"
+       id="use143" />
+    <use
+       xlink:href="#p"
+       filter="url(#c)"
+       id="use144" />
+  </g>
+  <g
+     transform="rotate(90 2.7 21.1) scale(.07197)"
+     id="g152">
+    <use
+       xlink:href="#i"
+       id="use145" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#q)"
+       id="use146" />
+    <use
+       xlink:href="#k"
+       id="use147" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#r)"
+       transform="matrix(-1 0 0 1 434.3 0)"
+       id="use148" />
+    <g
+       fill="#4d4d4d"
+       id="g149">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect148" />
+      <use
+         xlink:href="#m"
+         id="use149" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#d4aa00"
+       ry="1.6"
+       id="rect149" />
+    <use
+       xlink:href="#n"
+       id="use150" />
+    <use
+       xlink:href="#o"
+       filter="url(#s)"
+       style="mix-blend-mode:normal"
+       transform="matrix(-1 0 0 1 420 0)"
+       id="use151" />
+    <use
+       xlink:href="#p"
+       filter="url(#t)"
+       id="use152" />
+  </g>
+  <g
+     transform="rotate(90 1 23) scale(.07197)"
+     id="g160">
+    <use
+       xlink:href="#i"
+       id="use153" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#u)"
+       id="use154" />
+    <use
+       xlink:href="#k"
+       id="use155" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#v)"
+       transform="matrix(-1 0 0 1 434.3 0)"
+       id="use156" />
+    <g
+       fill="#4d4d4d"
+       id="g157">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect156" />
+      <use
+         xlink:href="#m"
+         id="use157" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#d4aa00"
+       ry="1.6"
+       id="rect157" />
+    <use
+       xlink:href="#n"
+       id="use158" />
+    <use
+       xlink:href="#o"
+       filter="url(#w)"
+       style="mix-blend-mode:normal"
+       transform="matrix(-1 0 0 1 420 0)"
+       id="use159" />
+    <use
+       xlink:href="#p"
+       filter="url(#x)"
+       id="use160" />
+  </g>
+  <g
+     transform="translate(-1.3 30) scale(.04788)"
+     id="g168">
+    <use
+       xlink:href="#i"
+       id="use161" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#y)"
+       id="use162" />
+    <use
+       xlink:href="#k"
+       id="use163" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#z)"
+       transform="matrix(-1 0 0 1 434.3 0)"
+       id="use164" />
+    <g
+       fill="#4d4d4d"
+       id="g165">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect164" />
+      <use
+         xlink:href="#m"
+         id="use165" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#d4aa00"
+       ry="1.6"
+       id="rect165" />
+    <use
+       xlink:href="#n"
+       id="use166" />
+    <use
+       xlink:href="#o"
+       filter="url(#A)"
+       style="mix-blend-mode:normal"
+       transform="matrix(-1 0 0 1 420 0)"
+       id="use167" />
+    <use
+       xlink:href="#p"
+       filter="url(#B)"
+       id="use168" />
+  </g>
+  <g
+     transform="translate(-1.3 31) scale(.04788)"
+     id="g176">
+    <use
+       xlink:href="#i"
+       id="use169" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#C)"
+       id="use170" />
+    <use
+       xlink:href="#k"
+       id="use171" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#D)"
+       transform="matrix(-1 0 0 1 434.3 0)"
+       id="use172" />
+    <g
+       fill="#4d4d4d"
+       id="g173">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect172" />
+      <use
+         xlink:href="#m"
+         id="use173" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#d4aa00"
+       ry="1.6"
+       id="rect173" />
+    <use
+       xlink:href="#n"
+       id="use174" />
+    <use
+       xlink:href="#o"
+       filter="url(#E)"
+       style="mix-blend-mode:normal"
+       transform="matrix(-1 0 0 1 420 0)"
+       id="use175" />
+    <use
+       xlink:href="#p"
+       filter="url(#F)"
+       id="use176" />
+  </g>
+  <g
+     transform="translate(-1.3 31.9) scale(.04788)"
+     id="g184">
+    <use
+       xlink:href="#i"
+       id="use177" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#G)"
+       id="use178" />
+    <use
+       xlink:href="#k"
+       id="use179" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#H)"
+       transform="matrix(-1 0 0 1 434.3 0)"
+       id="use180" />
+    <g
+       fill="#4d4d4d"
+       id="g181">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect180" />
+      <use
+         xlink:href="#m"
+         id="use181" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#333"
+       ry="1.6"
+       id="rect181" />
+    <use
+       xlink:href="#n"
+       id="use182" />
+    <use
+       xlink:href="#o"
+       filter="url(#I)"
+       style="mix-blend-mode:normal"
+       transform="matrix(-1 0 0 1 420 0)"
+       id="use183" />
+    <use
+       xlink:href="#p"
+       filter="url(#J)"
+       id="use184" />
+  </g>
+  <g
+     transform="translate(-1.3 33) scale(.04788)"
+     id="g192">
+    <use
+       xlink:href="#i"
+       id="use185" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#K)"
+       id="use186" />
+    <use
+       xlink:href="#k"
+       id="use187" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#L)"
+       transform="matrix(-1 0 0 1 434.3 0)"
+       id="use188" />
+    <g
+       fill="#4d4d4d"
+       id="g189">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect188" />
+      <use
+         xlink:href="#m"
+         id="use189" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#333"
+       ry="1.6"
+       id="rect189" />
+    <use
+       xlink:href="#n"
+       id="use190" />
+    <use
+       xlink:href="#o"
+       filter="url(#M)"
+       style="mix-blend-mode:normal"
+       transform="matrix(-1 0 0 1 420 0)"
+       id="use191" />
+    <use
+       xlink:href="#p"
+       filter="url(#N)"
+       id="use192" />
+  </g>
+  <g
+     transform="translate(-1.3 34) scale(.04788)"
+     id="g200">
+    <use
+       xlink:href="#i"
+       id="use193" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#O)"
+       id="use194" />
+    <use
+       xlink:href="#k"
+       id="use195" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#P)"
+       transform="matrix(-1 0 0 1 434.3 0)"
+       id="use196" />
+    <g
+       fill="#4d4d4d"
+       id="g197">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect196" />
+      <use
+         xlink:href="#m"
+         id="use197" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#333"
+       ry="1.6"
+       id="rect197" />
+    <use
+       xlink:href="#n"
+       id="use198" />
+    <use
+       xlink:href="#o"
+       filter="url(#Q)"
+       style="mix-blend-mode:normal"
+       transform="matrix(-1 0 0 1 420 0)"
+       id="use199" />
+    <use
+       xlink:href="#p"
+       filter="url(#R)"
+       id="use200" />
+  </g>
+  <g
+     transform="translate(-1.3 35) scale(.04788)"
+     id="g208">
+    <use
+       xlink:href="#i"
+       id="use201" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#S)"
+       id="use202" />
+    <use
+       xlink:href="#k"
+       id="use203" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#T)"
+       transform="matrix(-1 0 0 1 434.3 0)"
+       id="use204" />
+    <g
+       fill="#4d4d4d"
+       id="g205">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect204" />
+      <use
+         xlink:href="#m"
+         id="use205" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#333"
+       ry="1.6"
+       id="rect205" />
+    <use
+       xlink:href="#n"
+       id="use206" />
+    <use
+       xlink:href="#o"
+       filter="url(#U)"
+       style="mix-blend-mode:normal"
+       transform="matrix(-1 0 0 1 420 0)"
+       id="use207" />
+    <use
+       xlink:href="#p"
+       filter="url(#V)"
+       id="use208" />
+  </g>
+  <g
+     transform="translate(-2.7 27.5) scale(.04177)"
+     id="g216">
+    <use
+       xlink:href="#i"
+       id="use209" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#W)"
+       id="use210" />
+    <use
+       xlink:href="#k"
+       id="use211" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#X)"
+       transform="matrix(-1 0 0 1 434.3 0)"
+       id="use212" />
+    <g
+       fill="#4d4d4d"
+       id="g213">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect212" />
+      <use
+         xlink:href="#m"
+         id="use213" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#d4aa00"
+       ry="1.6"
+       id="rect213" />
+    <use
+       xlink:href="#n"
+       id="use214" />
+    <use
+       xlink:href="#o"
+       filter="url(#Y)"
+       style="mix-blend-mode:normal"
+       transform="matrix(-1 0 0 1 420 0)"
+       id="use215" />
+    <use
+       xlink:href="#p"
+       filter="url(#Z)"
+       id="use216" />
+  </g>
+  <g
+     transform="translate(-2.7 29.6) scale(.04177)"
+     id="g224">
+    <use
+       xlink:href="#i"
+       id="use217" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#aa)"
+       id="use218" />
+    <use
+       xlink:href="#k"
+       id="use219" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#ab)"
+       transform="matrix(-1 0 0 1 434.3 0)"
+       id="use220" />
+    <g
+       fill="#4d4d4d"
+       id="g221">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect220" />
+      <use
+         xlink:href="#m"
+         id="use221" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#d4aa00"
+       ry="1.6"
+       id="rect221" />
+    <use
+       xlink:href="#n"
+       id="use222" />
+    <use
+       xlink:href="#o"
+       filter="url(#ac)"
+       style="mix-blend-mode:normal"
+       transform="matrix(-1 0 0 1 420 0)"
+       id="use223" />
+    <use
+       xlink:href="#p"
+       filter="url(#ad)"
+       id="use224" />
+  </g>
+  <g
+     transform="translate(-2.8 28.4) scale(.0422)"
+     id="g232">
+    <use
+       xlink:href="#i"
+       id="use225" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#ae)"
+       id="use226" />
+    <use
+       xlink:href="#k"
+       id="use227" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#af)"
+       transform="matrix(-1 0 0 1 434.3 0)"
+       id="use228" />
+    <g
+       fill="#4d4d4d"
+       id="g229">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect228" />
+      <use
+         xlink:href="#m"
+         id="use229" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#333"
+       ry="1.6"
+       id="rect229" />
+    <use
+       xlink:href="#n"
+       id="use230" />
+    <use
+       xlink:href="#o"
+       filter="url(#ag)"
+       style="mix-blend-mode:normal"
+       transform="matrix(-1 0 0 1 420 0)"
+       id="use231" />
+    <use
+       xlink:href="#p"
+       filter="url(#ah)"
+       id="use232" />
+  </g>
+  <g
+     transform="rotate(90 -3.5 24) scale(.06638)"
+     id="g240">
+    <use
+       xlink:href="#i"
+       id="use233" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#ai)"
+       id="use234" />
+    <use
+       xlink:href="#k"
+       id="use235" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#aj)"
+       transform="matrix(-1 0 0 1 434.3 0)"
+       id="use236" />
+    <g
+       fill="#4d4d4d"
+       id="g237">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect236" />
+      <use
+         xlink:href="#m"
+         id="use237" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#d4aa00"
+       ry="1.6"
+       id="rect237" />
+    <use
+       xlink:href="#n"
+       id="use238" />
+    <use
+       xlink:href="#o"
+       filter="url(#ak)"
+       style="mix-blend-mode:normal"
+       transform="matrix(-1 0 0 1 420 0)"
+       id="use239" />
+    <use
+       xlink:href="#p"
+       filter="url(#al)"
+       id="use240" />
+  </g>
+  <g
+     transform="rotate(90 -10.1 25.5) scale(.0423)"
+     id="g248">
+    <use
+       xlink:href="#i"
+       id="use241" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#am)"
+       id="use242" />
+    <use
+       xlink:href="#k"
+       id="use243" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#an)"
+       transform="matrix(-1 0 0 1 434.3 0)"
+       id="use244" />
+    <g
+       fill="#4d4d4d"
+       id="g245">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect244" />
+      <use
+         xlink:href="#m"
+         id="use245" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#333"
+       ry="1.6"
+       id="rect245" />
+    <use
+       xlink:href="#n"
+       id="use246" />
+    <use
+       xlink:href="#o"
+       filter="url(#ao)"
+       style="mix-blend-mode:normal"
+       transform="matrix(-1 0 0 1 420 0)"
+       id="use247" />
+    <use
+       xlink:href="#p"
+       filter="url(#ap)"
+       id="use248" />
+  </g>
+  <g
+     transform="translate(-8 29.9) scale(.07933)"
+     id="g252">
+    <path
+       fill="#b3b3b3"
+       d="M201 209.5h8.6v9.6H201z"
+       id="path248" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#aq)"
+       transform="translate(57.8 59.7) scale(.71835)"
+       id="use249" />
+    <path
+       fill="#b3b3b3"
+       d="M234.4 209.5h-8.3v9.3h8.3z"
+       id="path249" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#ar)"
+       transform="matrix(-.69582 0 0 .69582 373 64.4)"
+       id="use250" />
+    <g
+       fill="#4d4d4d"
+       id="g251">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect250" />
+      <use
+         xlink:href="#m"
+         id="use251" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#333"
+       ry="1.6"
+       id="rect251" />
+  </g>
+  <g
+     transform="rotate(90 -11.6 28.7) scale(.03923)"
+     id="g259">
+    <use
+       xlink:href="#i"
+       id="use252" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#as)"
+       id="use253" />
+    <use
+       xlink:href="#k"
+       id="use254" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       filter="url(#at)"
+       transform="matrix(-1 0 0 1 434.3 0)"
+       id="use255" />
+    <g
+       fill="#4d4d4d"
+       id="g256">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect255" />
+      <use
+         xlink:href="#m"
+         id="use256" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#d4aa00"
+       ry="1.6"
+       id="rect256" />
+    <use
+       xlink:href="#n"
+       id="use257" />
+    <use
+       xlink:href="#o"
+       filter="url(#au)"
+       style="mix-blend-mode:normal"
+       transform="matrix(-1 0 0 1 420 0)"
+       id="use258" />
+    <use
+       xlink:href="#p"
+       filter="url(#av)"
+       id="use259" />
+  </g>
+  <g
+     transform="rotate(90 1.6 20) scale(.07197)"
+     id="g266">
+    <g
+       opacity=".9"
+       id="g261">
+      <use
+         xlink:href="#aw"
+         id="use260" />
+      <use
+         xlink:href="#j"
+         stroke-width="2"
+         filter="url(#ax)"
+         transform="matrix(1.8142 0 0 -1.645 49.6 572.3)"
+         id="use261" />
+    </g>
+    <g
+       opacity=".9"
+       id="g263">
+      <use
+         xlink:href="#ay"
+         id="use262" />
+      <use
+         xlink:href="#j"
+         stroke-width="2"
+         filter="url(#az)"
+         transform="matrix(-1.8142 0 0 -1.645 867.6 570.7)"
+         id="use263" />
+    </g>
+    <use
+       xlink:href="#aA"
+       stroke-width=".3"
+       id="use264" />
+    <g
+       fill="#1a1a1a"
+       id="g265">
+      <ellipse
+         cx="462.6"
+         cy="220.4"
+         rx="12"
+         ry="12.7"
+         id="ellipse264" />
+      <use
+         xlink:href="#aB"
+         id="use265" />
+    </g>
+    <ellipse
+       cx="466.3"
+       cy="219.4"
+       fill="#333"
+       rx="11.2"
+       ry="11.9"
+       id="ellipse265" />
+  </g>
+  <g
+     transform="rotate(90 1.6 20) scale(.07197)"
+     id="g272">
+    <rect
+       width="21.4"
+       height="28.1"
+       x="198.7"
+       y="135.7"
+       fill="#999"
+       ry="0"
+       id="rect266" />
+    <use
+       xlink:href="#aC"
+       id="use266" />
+    <g
+       transform="translate(32 -.1)"
+       id="g267">
+      <rect
+         width="21.4"
+         height="28.1"
+         x="198.7"
+         y="135.7"
+         fill="#999"
+         ry="0"
+         id="rect267" />
+      <use
+         xlink:href="#aC"
+         id="use267" />
+    </g>
+    <g
+       transform="translate(64 .4)"
+       id="g268">
+      <rect
+         width="21.4"
+         height="28.1"
+         x="198.7"
+         y="135.7"
+         fill="#999"
+         ry="0"
+         id="rect268" />
+      <use
+         xlink:href="#aC"
+         id="use268" />
+    </g>
+    <rect
+       width="52.2"
+       height="28.9"
+       x="215.7"
+       y="49"
+       fill="#b3b3b3"
+       ry="0"
+       id="rect269" />
+    <rect
+       width="43.2"
+       height="28.2"
+       x="220.5"
+       y="59"
+       fill="#999"
+       ry="0"
+       id="rect270" />
+    <rect
+       width="87"
+       height="51.1"
+       x="200.5"
+       y="84.4"
+       fill="#1a1a1a"
+       stroke="#666"
+       stroke-width=".6"
+       ry="1.7"
+       id="rect271" />
+    <rect
+       width="82"
+       height="44.3"
+       x="203"
+       y="89.7"
+       fill="#333"
+       stroke="#666"
+       stroke-width=".5"
+       ry="1.5"
+       id="rect272" />
+  </g>
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(-.02356 0 0 .02356 16.554 45.6)"
+     id="rect273" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(-.02356 0 0 .02356 17.054 45.6)"
+     id="rect274" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(-.02356 0 0 .02356 17.554 45.6)"
+     id="rect275" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(-.02356 0 0 .02356 18.054 45.6)"
+     id="rect276" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(-.02356 0 0 .02356 18.554 45.6)"
+     id="rect277" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(-.02356 0 0 .02356 19.054 45.6)"
+     id="rect278" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(-.02356 0 0 .02356 19.554 45.6)"
+     id="rect279" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(0 .02356 .02356 0 16.488 40.346)"
+     id="rect280" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(0 .02356 .02356 0 16.488 39.846)"
+     id="rect281" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(0 .02356 .02356 0 16.488 39.346)"
+     id="rect282" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(0 .02356 .02356 0 16.488 38.846)"
+     id="rect283" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(0 .02356 .02356 0 16.488 38.346)"
+     id="rect284" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(0 .02356 .02356 0 16.488 37.846)"
+     id="rect285" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(0 .02356 .02356 0 16.488 37.346)"
+     id="rect286" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(-.02356 0 0 .02356 16.554 40.757)"
+     id="rect287" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(-.02356 0 0 .02356 17.054 40.757)"
+     id="rect288" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(-.02356 0 0 .02356 17.554 40.757)"
+     id="rect289" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(-.02356 0 0 .02356 18.054 40.757)"
+     id="rect290" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(-.02356 0 0 .02356 18.554 40.757)"
+     id="rect291" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(-.02356 0 0 .02356 19.054 40.757)"
+     id="rect292" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(-.02356 0 0 .02356 19.554 40.757)"
+     id="rect293" />
+  <path
+     d="M16.4 40.4v5.1h-4.9v-5.1z"
+     id="path293" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(0 .02356 .02356 0 11.858 40.346)"
+     id="rect294" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(0 .02356 .02356 0 11.858 39.846)"
+     id="rect295" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(0 .02356 .02356 0 11.858 39.346)"
+     id="rect296" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(0 .02356 .02356 0 11.858 38.846)"
+     id="rect297" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(0 .02356 .02356 0 11.858 38.346)"
+     id="rect298" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(0 .02356 .02356 0 11.858 37.846)"
+     id="rect299" />
+  <rect
+     width="13.2"
+     height="28"
+     x="167.6"
+     y="-23.9"
+     fill="#4d4d4d"
+     opacity=".9"
+     ry="2.9"
+     transform="matrix(0 .02356 .02356 0 11.858 37.346)"
+     id="rect300" />
+  <path
+     fill="#333"
+     d="M16.4 40.4v5.1h-4.9v-5.1z"
+     id="path300" />
+  <path
+     fill="#b3b3b3"
+     d="M15.6 46.4v.5H15v-.5z"
+     id="path301" />
+  <use
+     xlink:href="#j"
+     stroke-width="2"
+     filter="url(#aD)"
+     transform="rotate(90 -7.2 31.2) scale(.04026)"
+     id="use301" />
+  <path
+     fill="#b3b3b3"
+     d="M15.6 48.3v-.5H15v.5z"
+     id="path302" />
+  <use
+     xlink:href="#j"
+     stroke-width="2"
+     filter="url(#aE)"
+     transform="matrix(0 -.039 -.039 0 23.7 56)"
+     id="use302" />
+  <g
+     transform="rotate(90 -3.9 31.3) scale(.05605)"
+     id="g304">
+    <g
+       fill="#4d4d4d"
+       id="g303">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect302" />
+      <use
+         xlink:href="#m"
+         id="use303" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#333"
+       ry="1.6"
+       id="rect303" />
+  </g>
+  <path
+     fill="#b3b3b3"
+     d="M14.2 46.4v.5h-.6v-.5z"
+     id="path304" />
+  <use
+     xlink:href="#j"
+     stroke-width="2"
+     filter="url(#aF)"
+     transform="rotate(90 -7.9 30.5) scale(.04026)"
+     id="use304" />
+  <path
+     fill="#b3b3b3"
+     d="M14.2 48.3v-.5h-.6v.5z"
+     id="path305" />
+  <use
+     xlink:href="#j"
+     stroke-width="2"
+     filter="url(#aG)"
+     transform="matrix(0 -.039 -.039 0 22.3 56)"
+     id="use305" />
+  <g
+     transform="rotate(90 -4.6 30.6) scale(.05605)"
+     id="g307">
+    <g
+       fill="#4d4d4d"
+       id="g306">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect305" />
+      <use
+         xlink:href="#m"
+         id="use306" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#333"
+       ry="1.6"
+       id="rect306" />
+  </g>
+  <path
+     fill="#b3b3b3"
+     d="M12.7 46.4v.5h-.5v-.5z"
+     id="path307" />
+  <use
+     xlink:href="#j"
+     stroke-width="2"
+     filter="url(#aH)"
+     transform="rotate(90 -8.6 29.8) scale(.04026)"
+     id="use307" />
+  <path
+     fill="#b3b3b3"
+     d="M12.7 48.3v-.5h-.5v.5z"
+     id="path308" />
+  <use
+     xlink:href="#j"
+     stroke-width="2"
+     filter="url(#aI)"
+     transform="matrix(0 -.039 -.039 0 20.9 56)"
+     id="use308" />
+  <g
+     transform="rotate(90 -5.3 29.8) scale(.05605)"
+     id="g310">
+    <g
+       fill="#4d4d4d"
+       id="g309">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect308" />
+      <use
+         xlink:href="#m"
+         id="use309" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#333"
+       ry="1.6"
+       id="rect309" />
+  </g>
+  <g
+     transform="rotate(90 9.8 28.2) scale(.07197)"
+     id="g316">
+    <g
+       opacity=".9"
+       id="g311">
+      <use
+         xlink:href="#aw"
+         id="use310" />
+      <use
+         xlink:href="#j"
+         stroke-width="2"
+         filter="url(#aJ)"
+         transform="matrix(1.8142 0 0 -1.645 49.6 572.3)"
+         id="use311" />
+    </g>
+    <g
+       opacity=".9"
+       id="g313">
+      <use
+         xlink:href="#ay"
+         id="use312" />
+      <use
+         xlink:href="#j"
+         stroke-width="2"
+         filter="url(#aK)"
+         transform="matrix(-1.8142 0 0 -1.645 867.6 570.7)"
+         id="use313" />
+    </g>
+    <use
+       xlink:href="#aA"
+       stroke-width=".3"
+       id="use314" />
+    <g
+       fill="#1a1a1a"
+       id="g315">
+      <ellipse
+         cx="462.6"
+         cy="220.4"
+         rx="12"
+         ry="12.7"
+         id="ellipse314" />
+      <use
+         xlink:href="#aB"
+         id="use315" />
+    </g>
+    <ellipse
+       cx="466.3"
+       cy="219.4"
+       fill="#333"
+       rx="11.2"
+       ry="11.9"
+       id="ellipse315" />
+  </g>
+  <g
+     transform="rotate(90 1.6 20) scale(.07197)"
+     id="g322">
+    <ellipse
+       cx="432.5"
+       cy="60.5"
+       fill="#ccc"
+       fill-opacity=".9"
+       rx="12"
+       ry="11.2"
+       id="ellipse316" />
+    <ellipse
+       cx="432.5"
+       cy="156"
+       fill="#ccc"
+       fill-opacity=".9"
+       rx="12"
+       ry="11.2"
+       id="ellipse317" />
+    <path
+       d="m530.4 55-89.7 1.1s0 13.2 2.5 15.7 5.7 1.5 5.7 1.5l18 .3-.3 9.8-8.1.5.2 48.8 8 .8-.2 8.5s-20.5.6-22.6 2.7c-2.2 2.2-2.5 3.6-2.5 3.6l.7 12.9 88.5-1.5zm-34.2 13.4h8.1l.1 10.5h-9.6s-1.6-.1-1.6-1.7V70c0-1 .9-1.6 3-1.6zm0 68.2h8.1l.1 10.6h-9.6s-1.6-.1-1.6-1.7v-7.2c0-1.1.9-1.6 3-1.7z"
+       id="path317" />
+    <g
+       fill="#ccc"
+       fill-opacity=".9"
+       id="g321">
+      <rect
+         width="28.4"
+         height="3"
+         x="426.3"
+         y="88.6"
+         ry="0"
+         id="rect317" />
+      <rect
+         width="28.4"
+         height="3"
+         x="426.2"
+         y="97.2"
+         ry="0"
+         id="rect318" />
+      <rect
+         width="28.4"
+         height="3"
+         x="426.2"
+         y="106.7"
+         ry="0"
+         id="rect319" />
+      <rect
+         width="28.4"
+         height="3"
+         x="425.7"
+         y="115.2"
+         ry="0"
+         id="rect320" />
+      <rect
+         width="28.4"
+         height="3"
+         x="425.8"
+         y="124.5"
+         ry="0"
+         id="rect321" />
+    </g>
+    <path
+       fill="#333"
+       d="m444.8 73.4 22 .2-.2 9.8-8.1.5.2 48.8 8 .8-.2 8.5-20.2.4-.2-9.7 6.9.2-.2-49-7.4-.2z"
+       id="path321" />
+    <path
+       fill="#ccc"
+       d="m530.4 55-89.7 1.1s0 13.2 2.5 15.7 5.7 1.5 5.7 1.5l18 .3-.3 9.8-8.1.5.2 48.8 8 .8-.2 8.5s-20.5.6-22.6 2.7c-2.2 2.2-2.5 3.6-2.5 3.6l.7 12.9 88.5-1.5zm-34.2 13.4h8.1l.1 10.5h-9.6s-1.6-.1-1.6-1.7V70c0-1 .9-1.6 3-1.6zm0 68.2h8.1l.1 10.6h-9.6s-1.6-.1-1.6-1.7v-7.2c0-1.1.9-1.6 3-1.7z"
+       id="path322" />
+  </g>
+  <path
+     fill="#b3b3b3"
+     d="M19.1 44.4v.4h-.4v-.4z"
+     id="path323" />
+  <use
+     xlink:href="#j"
+     stroke-width="2"
+     filter="url(#aL)"
+     transform="rotate(90 -6 32) scale(.03246)"
+     id="use323" />
+  <path
+     fill="#b3b3b3"
+     d="M19.1 46v-.5h-.4v.4z"
+     id="path324" />
+  <use
+     xlink:href="#j"
+     stroke-width="2"
+     filter="url(#aM)"
+     transform="matrix(0 -.03144 -.03144 0 25.7 52.2)"
+     id="use324" />
+  <g
+     transform="rotate(90 -3.3 32) scale(.04518)"
+     id="g326">
+    <g
+       fill="#4d4d4d"
+       id="g325">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect324" />
+      <use
+         xlink:href="#m"
+         id="use325" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#333"
+       ry="1.6"
+       id="rect325" />
+  </g>
+  <path
+     fill="#b3b3b3"
+     d="M18.3 44.4v.4H18v-.4z"
+     id="path326" />
+  <use
+     xlink:href="#j"
+     stroke-width="2"
+     filter="url(#aN)"
+     transform="matrix(0 .03246 -.03246 0 25 38)"
+     id="use326" />
+  <path
+     fill="#b3b3b3"
+     d="M18.3 46v-.4H18v.3z"
+     id="path327" />
+  <use
+     xlink:href="#j"
+     stroke-width="2"
+     filter="url(#aO)"
+     transform="matrix(0 -.03144 -.03144 0 24.9 52.2)"
+     id="use327" />
+  <g
+     transform="rotate(90 -3.7 31.6) scale(.04518)"
+     id="g329">
+    <g
+       fill="#4d4d4d"
+       id="g328">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect327" />
+      <use
+         xlink:href="#m"
+         id="use328" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#333"
+       ry="1.6"
+       id="rect328" />
+  </g>
+  <g
+     transform="translate(14.2 32.3) scale(.03024)"
+     id="g335">
+    <rect
+       width="21.4"
+       height="28.1"
+       x="198.7"
+       y="135.7"
+       fill="#999"
+       ry="0"
+       id="rect329" />
+    <use
+       xlink:href="#aC"
+       id="use329" />
+    <g
+       transform="translate(32 -.1)"
+       id="g330">
+      <rect
+         width="21.4"
+         height="28.1"
+         x="198.7"
+         y="135.7"
+         fill="#999"
+         ry="0"
+         id="rect330" />
+      <use
+         xlink:href="#aC"
+         id="use330" />
+    </g>
+    <g
+       transform="translate(64 .4)"
+       id="g331">
+      <rect
+         width="21.4"
+         height="28.1"
+         x="198.7"
+         y="135.7"
+         fill="#999"
+         ry="0"
+         id="rect331" />
+      <use
+         xlink:href="#aC"
+         id="use331" />
+    </g>
+    <rect
+       width="52.2"
+       height="28.9"
+       x="215.7"
+       y="49"
+       fill="#b3b3b3"
+       ry="0"
+       id="rect332" />
+    <rect
+       width="43.2"
+       height="28.2"
+       x="220.5"
+       y="59"
+       fill="#999"
+       ry="0"
+       id="rect333" />
+    <rect
+       width="87"
+       height="51.1"
+       x="200.5"
+       y="84.4"
+       fill="#1a1a1a"
+       stroke="#666"
+       stroke-width=".6"
+       ry="1.7"
+       id="rect334" />
+    <rect
+       width="82"
+       height="44.3"
+       x="203"
+       y="89.7"
+       fill="#333"
+       stroke="#666"
+       stroke-width=".5"
+       ry="1.5"
+       id="rect335" />
+  </g>
+  <g
+     transform="matrix(.03024 0 0 -.03024 14.2 46.9)"
+     id="g342">
+    <rect
+       width="21.4"
+       height="28.1"
+       x="198.7"
+       y="135.7"
+       fill="#999"
+       ry="0"
+       id="rect336" />
+    <use
+       xlink:href="#aC"
+       id="use336" />
+    <g
+       transform="translate(32 -.1)"
+       id="g337">
+      <rect
+         width="21.4"
+         height="28.1"
+         x="198.7"
+         y="135.7"
+         fill="#999"
+         ry="0"
+         id="rect337" />
+      <use
+         xlink:href="#aC"
+         id="use337" />
+    </g>
+    <g
+       transform="translate(64 .4)"
+       id="g338">
+      <rect
+         width="21.4"
+         height="28.1"
+         x="198.7"
+         y="135.7"
+         fill="#999"
+         ry="0"
+         id="rect338" />
+      <use
+         xlink:href="#aC"
+         id="use338" />
+    </g>
+    <rect
+       width="52.2"
+       height="28.9"
+       x="215.7"
+       y="49"
+       fill="#b3b3b3"
+       ry="0"
+       id="rect339" />
+    <rect
+       width="43.2"
+       height="28.2"
+       x="220.5"
+       y="59"
+       fill="#999"
+       ry="0"
+       id="rect340" />
+    <rect
+       width="87"
+       height="51.1"
+       x="200.5"
+       y="84.4"
+       fill="#1a1a1a"
+       stroke="#666"
+       stroke-width=".6"
+       ry="1.7"
+       id="rect341" />
+    <rect
+       width="82"
+       height="44.3"
+       x="203"
+       y="89.7"
+       fill="#333"
+       stroke="#666"
+       stroke-width=".5"
+       ry="1.5"
+       id="rect342" />
+  </g>
+  <path
+     fill="#b3b3b3"
+     d="M19.1 39.9v.4h-.4v-.4z"
+     id="path342" />
+  <use
+     xlink:href="#j"
+     stroke-width="2"
+     filter="url(#aP)"
+     transform="rotate(90 -3.8 29.7) scale(.03246)"
+     id="use342" />
+  <path
+     fill="#b3b3b3"
+     d="M19.1 41.4V41h-.4v.4z"
+     id="path343" />
+  <use
+     xlink:href="#j"
+     stroke-width="2"
+     filter="url(#aQ)"
+     transform="matrix(0 -.03144 -.03144 0 25.7 47.7)"
+     id="use343" />
+  <g
+     transform="rotate(90 -1 29.8) scale(.04518)"
+     id="g345">
+    <g
+       fill="#4d4d4d"
+       id="g344">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect343" />
+      <use
+         xlink:href="#m"
+         id="use344" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#333"
+       ry="1.6"
+       id="rect344" />
+  </g>
+  <path
+     fill="#b3b3b3"
+     d="M18.3 40v.3H18V40z"
+     id="path345" />
+  <use
+     xlink:href="#j"
+     stroke-width="2"
+     filter="url(#aR)"
+     transform="rotate(90 -4.2 29.3) scale(.03246)"
+     id="use345" />
+  <path
+     fill="#b3b3b3"
+     d="M18.3 41.4v-.3H18v.3z"
+     id="path346" />
+  <use
+     xlink:href="#j"
+     stroke-width="2"
+     filter="url(#aS)"
+     transform="matrix(0 -.03144 -.03144 0 24.9 47.7)"
+     id="use346" />
+  <g
+     transform="rotate(90 -1.5 29.4) scale(.04518)"
+     id="g348">
+    <g
+       fill="#4d4d4d"
+       id="g347">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect346" />
+      <use
+         xlink:href="#m"
+         id="use347" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#333"
+       ry="1.6"
+       id="rect347" />
+  </g>
+  <g
+     transform="rotate(90 -6.2 34) scale(.03923)"
+     id="g354">
+    <use
+       xlink:href="#i"
+       id="use348" />
+    <use
+       xlink:href="#j"
+       stroke-width="2"
+       id="use349" />
+    <use
+       xlink:href="#k"
+       id="use350" />
+    <path
+       fill="#ececec"
+       stroke="#fff"
+       stroke-width="2"
+       d="M230.9 210.7v9.4"
+       id="path350" />
+    <g
+       fill="#4d4d4d"
+       id="g351">
+      <rect
+         width="21.7"
+         height="11.4"
+         x="206.7"
+         y="209.9"
+         ry="1.6"
+         id="rect350" />
+      <use
+         xlink:href="#m"
+         id="use351" />
+    </g>
+    <rect
+       width="21.7"
+       height="11.4"
+       x="207.7"
+       y="211.5"
+       fill="#d4aa00"
+       ry="1.6"
+       id="rect351" />
+    <use
+       xlink:href="#n"
+       id="use352" />
+    <use
+       xlink:href="#o"
+       style="mix-blend-mode:normal"
+       transform="matrix(-1 0 0 1 420 0)"
+       id="use353" />
+    <use
+       xlink:href="#p"
+       id="use354" />
+  </g>
+  <path
+     fill="none"
+     stroke="#6a7782"
+     stroke-width=".1"
+     d="M23.4 33.5v4.1h-3.7v-4.1zm-3.9 6.1v2.3h-2.1v-2.3zm3.9 1.9v4.1h-3.6v-4.1zm-3.9 2.6v2.2h-2.1v-2.2zm.4 3.6V50h-1.3v-2.3zm-10.6 0v2.2H8.1v-2.2zm-2.4-4V46H5.6v-2.3zm.1-3.4v3.3H5.4v-3.3zm3.2-.6V46H8v-6.3zm-2.8-3.9v3.3H5.2v-3.3zm-.3-3.4v3.2H5.5v-3.2zm2.1 0v3.2H7.6v-3.2zm0 3.6v3.2H7.6V36zm7-2.4h2.3V38h-2.3v1.2H9.5v-7h6.7z"
+     id="path354" />
+  <path
+     fill="none"
+     stroke="#5c5c5c"
+     stroke-width=".576"
+     d="M20.833 6.105V.96h-4.42v2.807H13.88v-2.8h-2.303v2.779H8.95V.895H6.755V5.5M18.601.93v5.037"
+     id="path355" />
+  <g
+     fill="#f8d840"
+     transform="rotate(90)"
+     id="g392">
+    <circle
+       cx="7.6"
+       cy="-26.6"
+       r=".7"
+       id="circle355" />
+    <circle
+       cx="10.2"
+       cy="-26.6"
+       r=".7"
+       id="circle356" />
+    <circle
+       cx="12.7"
+       cy="-26.6"
+       r=".7"
+       id="circle357" />
+    <circle
+       cx="15.2"
+       cy="-26.6"
+       r=".7"
+       id="circle358" />
+    <circle
+       cx="17.8"
+       cy="-26.6"
+       r=".7"
+       id="circle359" />
+    <circle
+       cx="20.3"
+       cy="-26.6"
+       r=".7"
+       id="circle360" />
+    <circle
+       cx="22.9"
+       cy="-26.6"
+       r=".7"
+       id="circle361" />
+    <circle
+       cx="25.4"
+       cy="-26.6"
+       r=".7"
+       id="circle362" />
+    <circle
+       cx="27.9"
+       cy="-26.6"
+       r=".7"
+       id="circle363" />
+    <circle
+       cx="30.5"
+       cy="-26.6"
+       r=".7"
+       id="circle364" />
+    <circle
+       cx="33"
+       cy="-26.6"
+       r=".7"
+       id="circle365" />
+    <circle
+       cx="35.6"
+       cy="-26.6"
+       r=".7"
+       id="circle366" />
+    <circle
+       cx="38.1"
+       cy="-26.6"
+       r=".7"
+       id="circle367" />
+    <circle
+       cx="40.6"
+       cy="-26.6"
+       r=".7"
+       id="circle368" />
+    <circle
+       cx="43.2"
+       cy="-26.6"
+       r=".7"
+       id="circle369" />
+    <circle
+       cx="45.7"
+       cy="-26.6"
+       r=".7"
+       id="circle370" />
+    <circle
+       cx="48.3"
+       cy="-26.6"
+       r=".7"
+       id="circle371" />
+    <circle
+       cx="50.8"
+       cy="-26.6"
+       r=".7"
+       id="circle372" />
+    <circle
+       cx="53.3"
+       cy="-26.6"
+       r=".7"
+       id="circle373" />
+    <circle
+       cx="7.6"
+       cy="-1.2"
+       r=".7"
+       id="circle374" />
+    <circle
+       cx="10.2"
+       cy="-1.2"
+       r=".7"
+       id="circle375" />
+    <circle
+       cx="12.7"
+       cy="-1.2"
+       r=".7"
+       id="circle376" />
+    <circle
+       cx="15.2"
+       cy="-1.2"
+       r=".7"
+       id="circle377" />
+    <circle
+       cx="17.8"
+       cy="-1.2"
+       r=".7"
+       id="circle378" />
+    <circle
+       cx="20.3"
+       cy="-1.2"
+       r=".7"
+       id="circle379" />
+    <circle
+       cx="22.9"
+       cy="-1.2"
+       r=".7"
+       id="circle380" />
+    <circle
+       cx="25.4"
+       cy="-1.2"
+       r=".7"
+       id="circle381" />
+    <circle
+       cx="27.9"
+       cy="-1.2"
+       r=".7"
+       id="circle382" />
+    <circle
+       cx="30.5"
+       cy="-1.2"
+       r=".7"
+       id="circle383" />
+    <circle
+       cx="33"
+       cy="-1.2"
+       r=".7"
+       id="circle384" />
+    <circle
+       cx="35.6"
+       cy="-1.2"
+       r=".7"
+       id="circle385" />
+    <circle
+       cx="38.1"
+       cy="-1.2"
+       r=".7"
+       id="circle386" />
+    <circle
+       cx="40.6"
+       cy="-1.2"
+       r=".7"
+       id="circle387" />
+    <circle
+       cx="43.2"
+       cy="-1.2"
+       r=".7"
+       id="circle388" />
+    <circle
+       cx="45.7"
+       cy="-1.2"
+       r=".7"
+       id="circle389" />
+    <circle
+       cx="48.3"
+       cy="-1.2"
+       r=".7"
+       id="circle390" />
+    <circle
+       cx="50.8"
+       cy="-1.2"
+       r=".7"
+       id="circle391" />
+    <circle
+       cx="53.3"
+       cy="-1.2"
+       r=".7"
+       id="circle392" />
+  </g>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="20.155001"
+     y="16.1"
+     fill="#e6e6e6"
+     font-size="5.002px"
+     letter-spacing="-0.1"
+     style="line-height:0"
+     id="text392"><tspan
+       x="13.555"
+       y="14.4"
+       style="text-align:center"
+       text-anchor="middle"
+       id="tspan392">ESP32</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="5.1999998"
+     y="47.200001"
+     font-size="1.3px"
+     style="line-height:1.25;fill:#b3b3b3;fill-opacity:1;stroke:none"
+     id="text393"><tspan
+       x="5.1999998"
+       y="47.200001"
+       fill="#b3b3b3"
+       id="tspan393"
+       style="fill:#b3b3b3;fill-opacity:1;stroke:none">EN</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="20.299999"
+     y="47.299999"
+     font-size="1.3px"
+     style="line-height:1.25;fill:#b3b3b3;fill-opacity:1;stroke:none"
+     id="text394"><tspan
+       x="20.299999"
+       y="47.299999"
+       fill="#b3b3b3"
+       id="tspan394"
+       style="fill:#b3b3b3;fill-opacity:1;stroke:none">Boot</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="6.8000002"
+     y="-2.5999999"
+     style="font-size:1px;line-height:1.25;fill:#b3b3b3;fill-opacity:1;stroke:none"
+     transform="rotate(90)"
+     id="text395"><tspan
+       x="6.8000002"
+       y="-2.5999999"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan395"
+       style="fill:#b3b3b3;fill-opacity:1;stroke:none">3V3</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="9.3999996"
+     y="-2.5999999"
+     style="font-size:1px;line-height:1.25;fill:#b3b3b3;fill-opacity:1;stroke:none"
+     transform="rotate(90)"
+     id="text396"><tspan
+       x="9.3999996"
+       y="-2.5999999"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan396"
+       style="fill:#b3b3b3;fill-opacity:1;stroke:none">EN</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="12"
+     y="-2.5999999"
+     style="font-size:1px;line-height:1.25;fill:#b3b3b3;fill-opacity:1;stroke:none"
+     transform="rotate(90)"
+       fill="#b3b3b3"
+       font-weight="bold">VP</text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="14.5"
+     y="-2.5999999"
+     style="font-size:1px;line-height:1.25;fill:#b3b3b3;fill-opacity:1;stroke:none"
+     transform="rotate(90)"
+     id="text398"><tspan
+       x="14.5"
+       y="-2.5999999"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan398"
+       style="fill:#b3b3b3;fill-opacity:1;stroke:none">VN</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="17.1"
+     y="-2.5999999"
+     style="font-size:1px;line-height:1.25;fill:#b3b3b3;fill-opacity:1;stroke:none"
+     transform="rotate(90)"
+     id="text399"><tspan
+       x="17.1"
+       y="-2.5999999"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan399"
+       style="fill:#b3b3b3;fill-opacity:1;stroke:none">34</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="19.700001"
+     y="-2.5999999"
+     style="font-size:1px;line-height:1.25;fill:#b3b3b3;fill-opacity:1;stroke:none"
+     transform="rotate(90)"
+     id="text400"><tspan
+       x="19.700001"
+       y="-2.5999999"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan400"
+       style="fill:#b3b3b3;fill-opacity:1;stroke:none">35</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="22.200001"
+     y="-2.5999999"
+     style="font-size:1px;line-height:1.25;fill:#b3b3b3;fill-opacity:1;stroke:none"
+     transform="rotate(90)"
+     id="text401"><tspan
+       x="22.200001"
+       y="-2.5999999"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan401"
+       style="fill:#b3b3b3;fill-opacity:1;stroke:none">32</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="24.700001"
+     y="-2.5999999"
+     style="font-size:1px;line-height:1.25;fill:#b3b3b3;fill-opacity:1;stroke:none"
+     transform="rotate(90)"
+     id="text402"><tspan
+       x="24.700001"
+       y="-2.5999999"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan402"
+       style="fill:#b3b3b3;fill-opacity:1;stroke:none">33</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="27.299999"
+     y="-2.5999999"
+     style="font-size:1px;line-height:1.25;fill:#b3b3b3;fill-opacity:1;stroke:none"
+     transform="rotate(90)"
+     id="text403"><tspan
+       x="27.299999"
+       y="-2.5999999"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan403"
+       style="fill:#b3b3b3;fill-opacity:1;stroke:none">25</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="29.799999"
+     y="-2.5999999"
+     style="font-size:1px;line-height:1.25;stroke:none;stroke-opacity:1;fill:#b3b3b3;fill-opacity:1"
+     transform="rotate(90)"
+     id="text404"><tspan
+       x="29.799999"
+       y="-2.5999999"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan404"
+       style="stroke:none;stroke-opacity:1;fill:#b3b3b3;fill-opacity:1">26</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="32.299999"
+     y="-2.5999999"
+     style="font-size:1px;line-height:1.25;stroke:none;stroke-opacity:1;fill:#b3b3b3;fill-opacity:1"
+     transform="rotate(90)"
+     id="text405"><tspan
+       x="32.299999"
+       y="-2.5999999"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan405"
+       style="stroke:none;stroke-opacity:1;fill:#b3b3b3;fill-opacity:1">27</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="34.799999"
+     y="-2.5999999"
+     style="font-size:1px;line-height:1.25;stroke:none;stroke-opacity:1;fill:#b3b3b3;fill-opacity:1"
+     transform="rotate(90)"
+     id="text406"><tspan
+       x="34.799999"
+       y="-2.5999999"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan406"
+       style="stroke:none;stroke-opacity:1;fill:#b3b3b3;fill-opacity:1">14</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="37.400002"
+     y="-2.5999999"
+     style="font-size:1px;line-height:1.25;stroke:none;stroke-opacity:1;fill:#b3b3b3;fill-opacity:1"
+     transform="rotate(90)"
+     id="text407"><tspan
+       x="37.400002"
+       y="-2.5999999"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan407"
+       style="stroke:none;stroke-opacity:1;fill:#b3b3b3;fill-opacity:1">12</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="39.400002"
+     y="-2.5999999"
+     style="font-size:1px;line-height:1.25;stroke:none;stroke-opacity:1;fill:#b3b3b3;fill-opacity:1"
+     transform="rotate(90)"
+     id="text408"><tspan
+       x="39.400002"
+       y="-2.5999999"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan408"
+       style="stroke:none;stroke-opacity:1;fill:#b3b3b3;fill-opacity:1">GND</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="42.5"
+     y="-2.5999999"
+     style="font-size:1px;line-height:1.25;stroke:none;stroke-opacity:1;fill:#b3b3b3;fill-opacity:1"
+     transform="rotate(90)"
+     id="text409"><tspan
+       x="42.5"
+       y="-2.5999999"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan409"
+       style="stroke:none;stroke-opacity:1;fill:#b3b3b3;fill-opacity:1">13</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="45"
+     y="-2.5999999"
+     style="font-size:1px;line-height:1.25;stroke:none;stroke-opacity:1;fill:#b3b3b3;fill-opacity:1"
+     transform="rotate(90)"
+     id="text410"><tspan
+       x="45"
+       y="-2.5999999"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan410"
+       style="stroke:none;stroke-opacity:1;fill:#b3b3b3;fill-opacity:1">D2</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="47.5"
+     y="-2.5999999"
+     style="font-size:1px;line-height:1.25;stroke:none;stroke-opacity:1;fill:#b3b3b3;fill-opacity:1"
+     transform="rotate(90)"
+     id="text411"><tspan
+       x="47.5"
+       y="-2.5999999"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan411"
+       style="stroke:none;stroke-opacity:1;fill:#b3b3b3;fill-opacity:1">D3</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="49.5"
+     y="-2.5999999"
+     style="font-size:1px;line-height:1.25;stroke:none;stroke-opacity:1;fill:#b3b3b3;fill-opacity:1"
+     transform="rotate(90)"
+     id="text412"><tspan
+       x="49.5"
+       y="-2.5999999"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan412"
+       style="stroke:none;stroke-opacity:1;fill:#b3b3b3;fill-opacity:1">CMD</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="52.599998"
+     y="-2.5999999"
+     style="font-size:1px;line-height:1.25;stroke:none;stroke-opacity:1;fill:#b3b3b3;fill-opacity:1"
+     transform="rotate(90)"
+     id="text413"><tspan
+       x="52.599998"
+       y="-2.5999999"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan413"
+       style="stroke:none;stroke-opacity:1;fill:#b3b3b3;fill-opacity:1">5V</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="-54.5"
+     y="25.4"
+     style="font-size:1px;line-height:1.25;fill:#b3b3b3;fill-opacity:1;stroke:none"
+     transform="rotate(-90)"
+     id="text414"><tspan
+       x="-54.5"
+       y="25.4"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan414"
+       style="fill:#b3b3b3;fill-opacity:1;stroke:none">CLK</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="-51.700001"
+     y="25.4"
+     style="font-size:1px;line-height:1.25;fill:#b3b3b3;fill-opacity:1;stroke:none"
+     transform="rotate(-90)"
+     id="text415"><tspan
+       x="-51.700001"
+       y="25.4"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan415"
+       style="fill:#b3b3b3;fill-opacity:1;stroke:none">D0</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="-49.099998"
+     y="25.4"
+     style="font-size:1px;line-height:1.25;fill:#b3b3b3;fill-opacity:1;stroke:none"
+     transform="rotate(-90)"
+     id="text416"><tspan
+       x="-49.099998"
+       y="25.4"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan416"
+       style="fill:#b3b3b3;fill-opacity:1;stroke:none">D1</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="-46.5"
+     y="25.4"
+     style="font-size:1px;line-height:1.25;stroke:none;fill:#b3b3b3;fill-opacity:1"
+     transform="rotate(-90)"
+     id="text417"><tspan
+       x="-46.5"
+       y="25.4"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan417"
+       style="stroke:none;fill:#b3b3b3;fill-opacity:1">15</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="-43.700001"
+     y="25.4"
+     style="font-size:1px;line-height:1.25;stroke:none;fill:#b3b3b3;fill-opacity:1"
+     transform="rotate(-90)"
+     id="text418"><tspan
+       x="-43.700001"
+       y="25.4"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan418"
+       style="stroke:none;fill:#b3b3b3;fill-opacity:1">2</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="-41"
+     y="25.4"
+     style="font-size:1px;line-height:1.25;stroke:none;fill:#b3b3b3;fill-opacity:1"
+     transform="rotate(-90)"
+     id="text419"><tspan
+       x="-41"
+       y="25.4"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan419"
+       style="stroke:none;fill:#b3b3b3;fill-opacity:1">0</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="-38.5"
+     y="25.4"
+     style="font-size:1px;line-height:1.25;stroke:none;fill:#b3b3b3;fill-opacity:1"
+     transform="rotate(-90)"
+     id="text420"><tspan
+       x="-38.5"
+       y="25.4"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan420"
+       style="stroke:none;fill:#b3b3b3;fill-opacity:1">4</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="-36.400002"
+     y="25.4"
+     style="font-size:1px;line-height:1.25;stroke:none;fill:#b3b3b3;fill-opacity:1"
+     transform="rotate(-90)"
+     id="text421"><tspan
+       x="-36.400002"
+       y="25.4"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan421"
+       style="stroke:none;fill:#b3b3b3;fill-opacity:1">16</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="-33.799999"
+     y="25.4"
+     style="font-size:1px;line-height:1.25;stroke:none;fill:#b3b3b3;fill-opacity:1"
+     transform="rotate(-90)"
+     id="text422"><tspan
+       x="-33.799999"
+       y="25.4"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan422"
+       style="stroke:none;fill:#b3b3b3;fill-opacity:1">17</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="-30.9"
+     y="25.4"
+     style="font-size:1px;line-height:1.25;stroke:none;fill:#b3b3b3;fill-opacity:1"
+     transform="rotate(-90)"
+     id="text423"><tspan
+       x="-30.9"
+       y="25.4"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan423"
+       style="stroke:none;fill:#b3b3b3;fill-opacity:1">5</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="-28.700001"
+     y="25.4"
+     style="font-size:1px;line-height:1.25;stroke:none;fill:#b3b3b3;fill-opacity:1"
+     transform="rotate(-90)"
+     id="text424"><tspan
+       x="-28.700001"
+       y="25.4"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan424"
+       style="stroke:none;fill:#b3b3b3;fill-opacity:1">18</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="-26.200001"
+     y="25.4"
+     style="font-size:1px;line-height:1.25;fill:#b3b3b3;fill-opacity:1;stroke:none"
+     transform="rotate(-90)"
+     id="text425"><tspan
+       x="-26.200001"
+       y="25.4"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan425"
+       style="fill:#b3b3b3;fill-opacity:1;stroke:none">19</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="-24.200001"
+     y="25.4"
+     letter-spacing="0"
+     style="font-size:1px;line-height:1.25;fill:#b3b3b3;fill-opacity:1;stroke:none"
+     transform="rotate(-90)"
+     id="text426"><tspan
+       x="-24.200001"
+       y="25.4"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan426"
+       style="fill:#b3b3b3;fill-opacity:1;stroke:none">GND</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="-21.1"
+     y="25.4"
+     style="font-size:1px;line-height:1.25;fill:#b3b3b3;fill-opacity:1;stroke:none"
+     transform="rotate(-90)"
+     id="text427"><tspan
+       x="-21.1"
+       y="25.4"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan427"
+       style="fill:#b3b3b3;fill-opacity:1;stroke:none">21</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="-18.6"
+     y="25.4"
+     style="font-size:1px;line-height:1.25;fill:#b3b3b3;fill-opacity:1;stroke:none"
+     transform="rotate(-90)"
+     id="text428"><tspan
+       x="-18.6"
+       y="25.4"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan428"
+       style="fill:#b3b3b3;fill-opacity:1;stroke:none">RX</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="-16.1"
+     y="25.4"
+     style="font-size:1px;line-height:1.25;stroke:none;fill:#b3b3b3;fill-opacity:1"
+     transform="rotate(-90)"
+     id="text429"><tspan
+       x="-16.1"
+       y="25.4"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan429"
+       style="stroke:none;fill:#b3b3b3;fill-opacity:1">TX</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="-13.5"
+     y="25.4"
+     style="font-size:1px;line-height:1.25;fill:#b3b3b3;fill-opacity:1;stroke:none"
+     transform="rotate(-90)"
+     id="text430"><tspan
+       x="-13.5"
+       y="25.4"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan430"
+       style="fill:#b3b3b3;fill-opacity:1;stroke:none">22</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="-11"
+     y="25.4"
+     style="font-size:1px;line-height:1.25;stroke:none;fill:#b3b3b3;fill-opacity:1"
+     transform="rotate(-90)"
+     id="text431"><tspan
+       x="-11"
+       y="25.4"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan431"
+       style="stroke:none;fill:#b3b3b3;fill-opacity:1">23</tspan></text>
+  <text
+     font-family="sans-serif"
+     xml:space="preserve"
+     x="-9"
+     y="25.4"
+     style="font-size:1px;line-height:1.25;fill:#b3b3b3;fill-opacity:1;stroke:none"
+     transform="rotate(-90)"
+     id="text432"><tspan
+       x="-9"
+       y="25.4"
+       fill="#b3b3b3"
+       font-weight="bold"
+       id="tspan432"
+       style="fill:#b3b3b3;fill-opacity:1;stroke:none">GND</tspan></text>
+  <circle
+     cx="5.9"
+     cy="-20.9"
+     r=".4"
+     fill="#a80"
+     fill-opacity=".996"
+     transform="rotate(90)"
+     id="circle433" />
+  <circle
+     cx="5.9"
+     cy="-18.7"
+     r=".4"
+     fill="#a80"
+     fill-opacity=".996"
+     transform="rotate(90)"
+     id="circle434" />
+</svg>
+<text x="550.0" y="572.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#0f172a">ESP32 DevKit C V4</text>
+<g filter="url(#soft)"><rect x="107" y="247" width="102" height="102" rx="8" fill="#ffffff" stroke="#cbd5e1"/></g>
+<svg x="110" y="250" width="96" height="96" viewBox="0 0 47.622 47.622" preserveAspectRatio="xMidYMid meet">
+ <desc >Fritzing breadboard generated by brd2svg</desc>
+ <g  id="breadboard" stroke-width="0">
+  <g  id="icon" stroke-width="0">
+   <path  fill="#C62717" stroke="none" stroke-width="0.576" d="M0,23.811a23.811,23.811,0,1,0,47.622,0,23.811,23.811,0,1,0,-47.622,0zM19.5591,23.811a4.25197,4.25197,0,1,1,8.50392,0,4.25197,4.25197,0,1,1,-8.50392,0zM12.875,14.315a1.44,1.44,0,1,1,2.88,0,1.44,1.44,0,1,1,-2.88,0zM12.875,33.3071a1.44,1.44,0,1,1,2.88,0,1.44,1.44,0,1,1,-2.88,0zM31.8671,14.315a1.44,1.44,0,1,1,2.88,0,1.44,1.44,0,1,1,-2.88,0zM31.8671,33.3071a1.44,1.44,0,1,1,2.88,0,1.44,1.44,0,1,1,-2.88,0zM8.90647,23.811a1.44,1.44,0,1,1,2.88,0,1.44,1.44,0,1,1,-2.88,0zM35.8356,23.811a1.44,1.44,0,1,1,2.88,0,1.44,1.44,0,1,1,-2.88,0zM25.971,5.81103a1.44,1.44,0,1,1,2.88,0,1.44,1.44,0,1,1,-2.88,0zM18.771,5.81103a1.44,1.44,0,1,1,2.88,0,1.44,1.44,0,1,1,-2.88,0zM18.771,41.811a1.44,1.44,0,1,1,2.88,0,1.44,1.44,0,1,1,-2.88,0zM25.971,41.811a1.44,1.44,0,1,1,2.88,0,1.44,1.44,0,1,1,-2.88,0z"/>
+   <g  stroke-width="0">
+    <title >layer 21</title>
+    <g  stroke-width="0">
+     <title >element:U$1</title>
+     <g  stroke-width="0">
+      <title >package:SFE-LOGO-FLAME</title>
+     </g>
+    </g>
+    <g  stroke-width="0">
+     <title >element:U$2</title>
+     <g  stroke-width="0">
+      <title >package:SFE-LOGO-FLAME</title>
+     </g>
+    </g>
+    <g  stroke-width="0">
+     <title >element:U1</title>
+     <g  stroke-width="0">
+      <title >package:MQ-3</title>
+      <circle  fill="none" cx="23.811" cy="23.811" stroke="white" r="23.811" stroke-width="0.283465"/>
+     </g>
+    </g>
+    <g  stroke-width="0">
+     <title >element:U2</title>
+     <g  stroke-width="0">
+      <title >package:1X02</title>
+     </g>
+    </g>
+    <g  stroke-width="0">
+     <title >element:U3</title>
+     <g  stroke-width="0">
+      <title >package:1X02</title>
+     </g>
+    </g>
+   </g>
+   <g  stroke-width="0">
+    <title >layer 22</title>
+    <g  stroke-width="0">
+     <title >text:GND</title>
+     <g  stroke-width="0" transform="matrix(1, 0, 0, 1, 30.147, 37.491)">
+      <g  stroke-width="0" transform="rotate(-90)">
+       <text  x="0" y="0" font-family="OCRA" fill="white" text-anchor="start" stroke="none" stroke-width="0" font-size="4.176">GND</text>
+      </g>
+     </g>
+    </g>
+    <g  stroke-width="0">
+     <title >text:H1</title>
+     <g  stroke-width="0" transform="matrix(1, 0, 0, 1, 29.571, 9.41105)">
+      <g  stroke-width="0" transform="rotate(-90)">
+       <text  x="0" y="0" font-family="OCRA" fill="white" text-anchor="end" stroke="none" stroke-width="0" font-size="4.176">H1</text>
+      </g>
+     </g>
+    </g>
+    <g  stroke-width="0">
+     <title >text:A1</title>
+     <g  stroke-width="0" transform="matrix(1, 0, 0, 1, 22.371, 9.41105)">
+      <g  stroke-width="0" transform="rotate(-90)">
+       <text  x="0" y="0" font-family="OCRA" fill="white" text-anchor="end" stroke="none" stroke-width="0" font-size="4.176">A1</text>
+      </g>
+     </g>
+    </g>
+    <g  stroke-width="0">
+     <title >text:B1</title>
+     <g  stroke-width="0" transform="matrix(1, 0, 0, 1, 22.947, 37.491)">
+      <g  stroke-width="0" transform="rotate(-90)">
+       <text  x="0" y="0" font-family="OCRA" fill="white" text-anchor="start" stroke="none" stroke-width="0" font-size="4.176">B1</text>
+      </g>
+     </g>
+    </g>
+    <g  stroke-width="0">
+     <title >text:Sensor</title>
+     <g  stroke-width="0" transform="matrix(1, 0, 0, 1, 7.25105, 13.731)">
+      <g  stroke-width="0" transform="rotate(-90)">
+       <text  x="0" y="0" font-family="OCRA" fill="white" text-anchor="end" stroke="none" stroke-width="0" font-size="4.176">Sensor</text>
+      </g>
+     </g>
+    </g>
+    <g  stroke-width="0">
+     <title >text:Gas</title>
+     <g  stroke-width="0" transform="matrix(1, 0, 0, 1, 18.051, 18.771)">
+      <g  stroke-width="0" transform="rotate(-90)">
+       <text  x="0" y="0" font-family="OCRA" fill="white" text-anchor="end" stroke="none" stroke-width="0" font-size="4.176">Gas</text>
+      </g>
+     </g>
+    </g>
+    <g  stroke-width="0">
+     <title >element:U$1</title>
+     <g  stroke-width="0">
+      <title >package:SFE-LOGO-FLAME</title>
+      <g  stroke-width="0">
+       <title >polygon</title>
+       <path  fill="white" stroke="none" stroke-linecap="round" stroke-width="0" d="M41.4294,17.2228L41.451,17.3596L41.472,17.6261L41.451,17.8926L41.3988,18.0907L41.3078,18.2744L41.182,18.4362L41.0261,18.5692L40.8186,18.6828L40.5922,18.7512L40.3566,18.7708L36.0581,18.7708L37.6134,17.3886L37.8388,17.1426L38.0094,16.8556L38.0478,16.7502L38.067,16.6396L38.067,15.9916L38.1022,15.6053L38.2065,15.2314L38.3766,14.8828L38.6081,14.5548L38.8837,14.2623L39.1974,14.0116L39.674,13.7432L40.191,13.5652L40.7316,13.4836L41.2781,13.5006L41.5729,13.5593L41.8558,13.6607L42.1206,13.8028L42.4428,14.0599L42.7039,14.3788L42.4519,14.3788L42.4108,14.3844L42.3726,14.4006L42.2685,14.4847L42.1926,14.5948L42.171,14.6526L42.1535,14.8147L42.1832,14.9751L42.2574,15.1206L42.4446,15.3796L42.5478,15.4996L42.6679,15.6028L42.8026,15.6858L42.9486,15.7468L43.0412,15.7652L43.1359,15.7612L43.2919,15.7141L43.4305,15.6282L43.5416,15.5092L43.6181,15.3652L43.6589,15.2201L43.6759,15.0701L43.6759,14.8972L43.6759,14.8974L43.683,14.9046L43.7788,15.0278L43.8414,15.1708L43.8846,15.2716L43.9134,15.3366L43.9756,15.5855L43.9999,15.8406L43.9812,16.0869L43.9155,16.325L43.8054,16.5461L43.6468,16.7664L43.4599,16.9636L43.2887,17.0858L43.0926,17.1615L42.8836,17.1862L42.6753,17.1578L42.4806,17.0788L41.982,16.7425L41.5446,16.3301L41.417,16.2215L41.2659,16.1495L41.1015,16.1189L40.9345,16.132L40.7767,16.1875L40.6386,16.2822L40.5294,16.4092L40.4433,16.5691L40.3852,16.7412L40.3566,16.9206L40.3671,17.1303L40.4283,17.331L40.5366,17.5108L40.6369,17.606L40.7599,17.6692L40.8861,17.6972L41.0153,17.6972L41.1414,17.6692L41.19,17.6437L41.2279,17.6046L41.4006,17.3668L41.4244,17.3223L41.4343,17.2729L41.4294,17.2228"/>
+      </g>
+     </g>
+    </g>
+    <g  stroke-width="0">
+     <title >element:U$2</title>
+     <g  stroke-width="0">
+      <title >package:SFE-LOGO-FLAME</title>
+      <g  stroke-width="0">
+       <title >polygon</title>
+       <path  fill="white" stroke="none" stroke-linecap="round" stroke-width="0" d="M38.5926,28.9593L38.571,28.8224L38.55,28.5559L38.571,28.2894L38.6232,28.0913L38.7142,27.9076L38.84,27.7458L38.9959,27.6129L39.2034,27.4992L39.4299,27.4308L39.6654,27.4113L43.9639,27.4113L42.4086,28.7934L42.1832,29.0395L42.0126,29.3264L41.9743,29.4319L41.955,29.5424L41.955,30.1904L41.9198,30.5767L41.8156,30.9506L41.6454,31.2993L41.4139,31.6273L41.1384,31.9198L40.8246,32.1704L40.3481,32.4388L39.831,32.6169L39.2905,32.6985L38.7439,32.6814L38.4492,32.6228L38.1663,32.5213L37.9014,32.3793L37.5792,32.1222L37.3181,31.8033L37.5701,31.8033L37.6112,31.7976L37.6494,31.7814L37.7535,31.6973L37.8294,31.5873L37.851,31.5294L37.8686,31.3673L37.8388,31.2069L37.7646,31.0614L37.5774,30.8024L37.4743,30.6825L37.3541,30.5793L37.2195,30.4962L37.0734,30.4353L36.9808,30.4169L36.8861,30.4209L36.7302,30.4679L36.5916,30.5538L36.4805,30.6729L36.4039,30.8169L36.3631,30.962L36.3461,31.1119L36.3461,31.2849L36.3461,31.2846L36.339,31.2774L36.2432,31.1542L36.1806,31.0113L36.1374,30.9104L36.1086,30.8454L36.0465,30.5966L36.0221,30.3414L36.0408,30.0951L36.1066,29.857L36.2166,29.6359L36.3753,29.4157L36.5621,29.2184L36.7333,29.0962L36.9294,29.0205L37.1384,28.9958L37.3468,29.0242L37.5414,29.1033L38.0401,29.4395L38.4774,29.8519L38.605,29.9605L38.7562,30.0325L38.9205,30.0631L39.0875,30.0501L39.2454,29.9946L39.3834,29.8999L39.4926,29.7729L39.5788,29.613L39.6369,29.4409L39.6654,29.2614L39.655,29.0517L39.5937,28.851L39.4854,28.6713L39.3852,28.5761L39.2621,28.5129L39.136,28.4848L39.0067,28.4848L38.8806,28.5129L38.8321,28.5384L38.7941,28.5774L38.6214,28.8153L38.5977,28.8598L38.5878,28.9092L38.5926,28.9593"/>
+      </g>
+     </g>
+    </g>
+    <g  stroke-width="0">
+     <title >element:U1</title>
+     <g  stroke-width="0">
+      <title >package:MQ-3</title>
+     </g>
+    </g>
+    <g  stroke-width="0">
+     <title >element:U2</title>
+     <g  stroke-width="0">
+      <title >package:1X02</title>
+      <line  stroke="white" stroke-linecap="round" y1="2.21103" x1="29.211" y2="2.21103" stroke-width="0.576" x2="25.611"/>
+      <line  stroke="white" stroke-linecap="round" y1="2.21103" x1="25.611" y2="4.01103" stroke-width="0.576" x2="23.811"/>
+      <line  stroke="white" stroke-linecap="round" y1="7.61105" x1="23.811" y2="9.41105" stroke-width="0.576" x2="25.611"/>
+      <line  stroke="white" stroke-linecap="round" y1="4.01103" x1="23.811" y2="2.21103" stroke-width="0.576" x2="22.011"/>
+      <line  stroke="white" stroke-linecap="round" y1="2.21103" x1="22.011" y2="2.21103" stroke-width="0.576" x2="18.411"/>
+      <line  stroke="white" stroke-linecap="round" y1="2.21103" x1="18.411" y2="4.01103" stroke-width="0.576" x2="16.611"/>
+      <line  stroke="white" stroke-linecap="round" y1="7.61105" x1="16.611" y2="9.41105" stroke-width="0.576" x2="18.411"/>
+      <line  stroke="white" stroke-linecap="round" y1="9.41105" x1="18.411" y2="9.41105" stroke-width="0.576" x2="22.011"/>
+      <line  stroke="white" stroke-linecap="round" y1="9.41105" x1="22.011" y2="7.61105" stroke-width="0.576" x2="23.811"/>
+      <line  stroke="white" stroke-linecap="round" y1="4.01103" x1="31.011" y2="7.61105" stroke-width="0.576" x2="31.011"/>
+      <line  stroke="white" stroke-linecap="round" y1="2.21103" x1="29.211" y2="4.01103" stroke-width="0.576" x2="31.011"/>
+      <line  stroke="white" stroke-linecap="round" y1="7.61105" x1="31.011" y2="9.41105" stroke-width="0.576" x2="29.211"/>
+      <line  stroke="white" stroke-linecap="round" y1="9.41105" x1="25.611" y2="9.41105" stroke-width="0.576" x2="29.211"/>
+      <line  stroke="white" stroke-linecap="round" y1="4.01103" x1="16.611" y2="7.61105" stroke-width="0.576" x2="16.611"/>
+     </g>
+    </g>
+    <g  stroke-width="0">
+     <title >element:U3</title>
+     <g  stroke-width="0">
+      <title >package:1X02</title>
+      <line  stroke="white" stroke-linecap="round" y1="45.411" x1="18.411" y2="45.411" stroke-width="0.576" x2="22.011"/>
+      <line  stroke="white" stroke-linecap="round" y1="45.411" x1="22.011" y2="43.611" stroke-width="0.576" x2="23.811"/>
+      <line  stroke="white" stroke-linecap="round" y1="40.011" x1="23.811" y2="38.211" stroke-width="0.576" x2="22.011"/>
+      <line  stroke="white" stroke-linecap="round" y1="43.611" x1="23.811" y2="45.411" stroke-width="0.576" x2="25.611"/>
+      <line  stroke="white" stroke-linecap="round" y1="45.411" x1="25.611" y2="45.411" stroke-width="0.576" x2="29.211"/>
+      <line  stroke="white" stroke-linecap="round" y1="45.411" x1="29.211" y2="43.611" stroke-width="0.576" x2="31.011"/>
+      <line  stroke="white" stroke-linecap="round" y1="40.011" x1="31.011" y2="38.211" stroke-width="0.576" x2="29.211"/>
+      <line  stroke="white" stroke-linecap="round" y1="38.211" x1="29.211" y2="38.211" stroke-width="0.576" x2="25.611"/>
+      <line  stroke="white" stroke-linecap="round" y1="38.211" x1="25.611" y2="40.011" stroke-width="0.576" x2="23.811"/>
+      <line  stroke="white" stroke-linecap="round" y1="43.611" x1="16.611" y2="40.011" stroke-width="0.576" x2="16.611"/>
+      <line  stroke="white" stroke-linecap="round" y1="45.411" x1="18.411" y2="43.611" stroke-width="0.576" x2="16.611"/>
+      <line  stroke="white" stroke-linecap="round" y1="40.011" x1="16.611" y2="38.211" stroke-width="0.576" x2="18.411"/>
+      <line  stroke="white" stroke-linecap="round" y1="38.211" x1="22.011" y2="38.211" stroke-width="0.576" x2="18.411"/>
+      <line  stroke="white" stroke-linecap="round" y1="43.611" x1="31.011" y2="40.011" stroke-width="0.576" x2="31.011"/>
+     </g>
+    </g>
+   </g>
+   <circle  fill="none" cx="14.315" cy="14.315" connectorname="A1" stroke="#9A916C" r="1.872" id="connector0pin" stroke-width="0.864"/>
+   <circle  fill="none" cx="14.315" cy="33.3071" connectorname="A2" stroke="#9A916C" r="1.872" id="connector1pin" stroke-width="0.864"/>
+   <circle  fill="none" cx="33.3071" cy="14.315" connectorname="B1" stroke="#9A916C" r="1.872" id="connector2pin" stroke-width="0.864"/>
+   <circle  fill="none" cx="33.3071" cy="33.3071" connectorname="B2" stroke="#9A916C" r="1.872" id="connector3pin" stroke-width="0.864"/>
+   <circle  fill="none" cx="10.3465" cy="23.811" connectorname="H1" stroke="#9A916C" r="1.872" id="connector4pin" stroke-width="0.864"/>
+   <circle  fill="none" cx="37.2756" cy="23.811" connectorname="GND" stroke="#9A916C" r="1.872" id="connector5pin" stroke-width="0.864"/>
+   <circle  fill="none" cx="27.411" cy="5.81103" connectorname="H1" stroke="#9A916C" r="1.872" id="connector6pin" stroke-width="0.864"/>
+   <circle  fill="none" cx="20.211" cy="5.81103" connectorname="A1" stroke="#9A916C" r="1.872" id="connector7pin" stroke-width="0.864"/>
+   <circle  fill="none" cx="20.211" cy="41.811" connectorname="B1" stroke="#9A916C" r="1.872" id="connector8pin" stroke-width="0.864"/>
+   <circle  fill="none" cx="27.411" cy="41.811" connectorname="GND" stroke="#9A916C" r="1.872" id="connector9pin" stroke-width="0.864"/>
+  </g>
+ </g>
+</svg>
+<text x="158.0" y="362.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="10.5" font-weight="bold" fill="#334155">MQ-135 Air Quality</text>
+<g filter="url(#soft)"><rect x="827" y="247" width="78" height="86" rx="8" fill="#ffffff" stroke="#cbd5e1"/></g>
+<svg x="830" y="250" width="72" height="80" viewBox="0 0 72.567 80.267" preserveAspectRatio="xMidYMid meet">
+<g id="breadboard">
+	<g id="icon">
+
+		<g class="PCB">
+			<path fill="#0D4C75" d="M0,57.8c0,0.2,0.1,0.4,0.3,0.5l5,2.3c0.2,0.1,0.3,0.3,0.3,0.5v17.2c0,1.1,0.9,2,2,2h63c1.1,0,2-0.9,2-2V1c0-0.6-0.4-1-1-1H1C0.4,0,0,0.4,0,1V57.8z M68.7,2.6c0.7,0,1.3,0.6,1.3,1.3s-0.6,1.3-1.3,1.3s-1.3-0.6-1.3-1.3C67.4,3.2,68,2.6,68.7,2.6z M68.7,9.8c0.7,0,1.3,0.6,1.3,1.3s-0.6,1.3-1.3,1.3s-1.3-0.6-1.3-1.3S68,9.8,68.7,9.8z M68.7,17c0.7,0,1.3,0.6,1.3,1.3s-0.6,1.3-1.3,1.3s-1.3-0.6-1.3-1.3S68,17,68.7,17z M68.7,24.2c0.7,0,1.3,0.6,1.3,1.3s-0.6,1.3-1.3,1.3s-1.3-0.6-1.3-1.3S68,24.2,68.7,24.2z M68.7,31.4c0.7,0,1.3,0.6,1.3,1.3c0,0.7-0.6,1.3-1.3,1.3s-1.3-0.6-1.3-1.3C67.4,32,68,31.4,68.7,31.4z M68.7,38.6c0.7,0,1.3,0.6,1.3,1.3s-0.6,1.3-1.3,1.3s-1.3-0.6-1.3-1.3C67.4,39.2,68,38.6,68.7,38.6z M68.7,45.8c0.7,0,1.3,0.6,1.3,1.3s-0.6,1.3-1.3,1.3s-1.3-0.6-1.3-1.3S68,45.8,68.7,45.8z M68.7,53c0.7,0,1.3,0.6,1.3,1.3s-0.6,1.3-1.3,1.3s-1.3-0.6-1.3-1.3S68,53,68.7,53z M3.9,2.6c0.7,0,1.3,0.6,1.3,1.3S4.6,5.2,3.9,5.2S2.6,4.6,2.6,3.9S3.2,2.6,3.9,2.6z M3.9,9.8c0.7,0,1.3,0.6,1.3,1.3s-0.6,1.3-1.3,1.3s-1.3-0.6-1.3-1.3S3.2,9.8,3.9,9.8z M3.9,17c0.7,0,1.3,0.6,1.3,1.3s-0.6,1.3-1.3,1.3S2.6,19,2.6,18.3S3.2,17,3.9,17z M3.9,24.2c0.7,0,1.3,0.6,1.3,1.3s-0.6,1.3-1.3,1.3s-1.3-0.6-1.3-1.3S3.2,24.2,3.9,24.2z M3.9,31.4c0.7,0,1.3,0.6,1.3,1.3c0,0.7-0.6,1.3-1.3,1.3s-1.3-0.6-1.3-1.3S3.2,31.4,3.9,31.4z M3.9,38.6c0.7,0,1.3,0.6,1.3,1.3s-0.6,1.3-1.3,1.3s-1.3-0.6-1.3-1.3S3.2,38.6,3.9,38.6z M3.9,45.8c0.7,0,1.3,0.6,1.3,1.3s-0.6,1.3-1.3,1.3s-1.3-0.6-1.3-1.3S3.2,45.8,3.9,45.8z M3.9,53c0.7,0,1.3,0.6,1.3,1.3s-0.6,1.3-1.3,1.3S2.6,55,2.6,54.3S3.2,53,3.9,53z"/>
+		</g>
+
+		<g transform="translate(0.2835 0)">
+
+			<g class="silkscreen" fill="none" stroke="#EEEEEE" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10">
+				<g transform="translate(11 65)">
+					<path class="oled-shield" stroke-width="0.6" d="M24.431,0.732l0.732,0.732 M24.431,0.732h-1.341 M23.089,0.732l-0.732,0.732 M22.358,1.463v0.61 M23.089,2.805l-0.732-0.732 M23.089,2.805h1.341 M25.163,3.537l-0.732-0.732 M25.163,3.537v0.732 M25.163,4.268L24.431,5 M24.431,5h-1.341 M23.089,5l-0.732-0.732 M26.626,0.732V5 M26.626,2.805l0.732-0.732 M27.358,2.073h1.463 M28.821,2.073l0.61,0.732 M29.431,2.805V5 M31.016,2.073h0.61 M31.626,2.073V5 M31.016,5h1.341 M31.626,0v0.732 M36.016,5h-1.463 M34.553,5l-0.732-0.732 M33.821,4.268V2.805 M33.821,2.805l0.732-0.732 M34.553,2.073h1.463 M36.016,2.073l0.61,0.732 M36.626,2.805v0.732 M36.626,3.537h-2.805 M38.089,0.732h0.732 M38.821,0.732V5 M38.089,5h1.463 M43.821,0.732V5 M43.821,5h-2.073 M41.748,5l-0.732-0.732 M41.016,4.268V2.805 M41.016,2.805l0.732-0.732 M41.748,2.073h2.073 M2.073,0.732H0.732 M0,1.463l0.732-0.732 M0,1.463v2.805 M0,4.268L0.732,5 M0.732,5h1.341 M2.073,5l0.732-0.732 M2.805,4.268V1.463 M2.805,1.463L2.073,0.732 M4.268,0.732V5 M4.268,5h2.805 M11.463,0.732H8.658 M8.658,0.732V5 M8.658,5h2.805 M8.658,2.805H10 M12.927,0.732V5 M12.927,5H15 M15,5l0.732-0.732 M15.732,4.268V1.463 M15.732,1.463L15,0.732 M15,0.732h-2.073"/>
+				</g>
+				<g transform="translate(44.5 74)">
+					<path class="wemos-cc-bigger-w" d="M6.689,3.487H5.833 M5.833,3.487L5.404,3.058 M5.404,3.058V2.274 M5.404,2.274l0.429-0.429 M5.833,1.845h0.857 M6.689,1.845l0.357,0.429 M7.046,2.274v0.357 M7.046,2.631H5.404 M7.973,3.487V0.988 M7.973,0.988l0.786,0.857 M8.759,1.845l0.857-0.857 M9.616,0.988v2.499 M10.901,3.487h0.786 M11.686,3.487l0.429-0.429 M12.114,3.058V2.274 M12.114,2.274l-0.429-0.429 M11.686,1.845h-0.786 M10.901,1.845l-0.429,0.429 M10.472,2.274v0.786 M10.472,3.058l0.429,0.429 M12.971,3.487h1.285 M14.256,3.487l0.357-0.429 M14.613,3.058L14.256,2.63 M14.256,2.631h-0.857 M12.971,2.274l0.429,0.357 M12.971,2.274l0.429-0.429 M13.399,1.845h1.213 M15.541,3.487V3.058 M15.541,3.058h0.357 M15.898,3.058v0.429 M15.898,3.487h-0.357 M18.396,1.845h-1.213 M17.183,1.845l-0.429,0.429 M16.754,2.274v0.786 M16.754,3.058l0.429,0.429 M17.183,3.487h1.213 M20.967,1.845h-1.285 M19.682,1.845l-0.357,0.429 M19.325,2.274v0.786 M19.682,3.487l-0.357-0.429 M19.682,3.487h1.285 M0.621,0c-1.914,3.7,1.148,4.977,1.786,3.063C3.046,4.977,5.98,3.319,3.555,0"/>
+				</g>
+				<g transform="translate(67.8 76)">
+					<circle class="bottom-right-dot" cx="0.8" cy="0.8" r="1.6" fill="#EEEEEE" stroke="none" stroke-width="0"/>
+				</g>
+			</g>
+
+			<g class="OLED-64x48" transform="translate(9 2)">
+				<path class="tab-orange" fill="#FF9900" opacity="0.4" d="M2,41v11c0,0.6,0.4,1,1,1h7v6.7h34V53h7c0.6,0,1-0.4,1-1V41H2z"/>
+				<path class="tab-black" fill="#111111" d="M48,43H6c-0.6,0-1,0.4-1,1v5c0,0.6,0.4,1,1,1h9.7v9.7h22.7V50H48c0.6,0,1-0.4,1-1v-5C49,43.4,48.6,43,48,43z"/>
+				<rect class="border" x="2" y="1.9" width="50" height="39"/>
+				<rect class="glass" fill="#000000" opacity="0.3" x="0" y="0" width="54" height="52"/>
+				<rect class="screen" x="7" y="6.4" fill="#FFFFFF" width="40" height="30"/>
+				
+				<g class="pixels-words" fill="#000000">
+					<path d="M13.242,7.645h1.249v4.372h-1.249v-0.625h-0.625v-0.625h-0.625v0.625h-0.625v0.625h-1.249V7.645h1.249v2.499h0.625V9.519h0.625v0.625h0.625V7.645z M15.741,11.393h-0.625V9.519h0.625V8.895h2.499v0.625h0.625v0.625v0.625h-2.499v0.625h2.499v0.625h-3.123V11.393z M16.366,9.519v0.625h1.249V9.519H16.366z M23.237,9.519h-0.625v0.625h-0.625V9.519h-0.625V8.895h-1.249v3.123h1.249v-1.249h0.625v0.625h0.625v-0.625h0.625v1.249h1.249V8.895h-1.249V9.519z M25.735,11.393h-0.625V9.519h0.625V8.895h2.499v0.625h0.625v1.874h-0.625v0.625h-2.499V11.393z M26.36,11.393h1.249V9.519H26.36V11.393z M30.732,9.519h-0.625v0.625h0.625v0.625h1.874v0.625h-2.499v0.625h3.123v-0.625h0.625v-0.625h-0.625v-0.625h-1.874V9.519h2.499V8.895h-3.123V9.519z"/>
+					<path d="M13.242,13.267h-2.499v0.625h-0.625v3.123h0.625v0.625h2.499v-0.625h0.625v-3.123h-0.625V13.267z M12.618,17.015h-1.249v-3.123h1.249V17.015z M16.366,17.64h-1.249v-4.372h1.249v3.748h2.499v0.625H16.366z M21.363,13.267h2.499v0.625h-2.499v1.249h1.249v0.625h-1.249v1.249h2.499v0.625h-2.499h-1.249v-4.372H21.363z M27.609,17.64v-0.625h0.625V16.39h0.625v-1.874h-0.625v-0.625h-0.625v-0.625H26.36h-1.249v4.372h1.249H27.609z M26.36,13.892h0.625v0.625h0.625v1.874h-0.625v0.625H26.36V13.892z"/>
+					<path d="M13.242,19.513h0.625v0.625h-1.249v-0.625h-1.249v1.249h1.874v0.625h0.625v1.249h-0.625v0.625h-2.499v-0.625h-0.625v-0.625h1.249v0.625h1.249v-1.249h-1.874v-0.625h-0.625v-1.249h0.625v-0.625h2.499V19.513z M16.366,20.763h1.249v2.499h1.249v-2.499H18.24v-0.625h-1.874v-1.249h-1.249v4.372h1.249V20.763z M22.612,18.889h-1.249v0.625h1.249V18.889z M21.363,23.261h1.249v-3.123h-1.249V23.261z M25.735,22.637h-0.625v-1.874h0.625v-0.625h2.499v0.625h0.625v1.249h-1.249H26.36v0.625h2.499v0.625h-3.123V22.637z M26.36,20.763v0.625h1.249v-0.625H26.36z M30.732,22.637v0.625h2.499v-0.625h-0.625v-3.123v-0.625h-1.874v0.625h0.625v3.123H30.732z M37.603,18.889h1.249v4.372h-1.249h-1.874v-0.625h-0.625v-1.874h0.625v-0.625h1.874V18.889z M37.603,20.763h-1.249v1.874h1.249V20.763z"/>
+					<path d="M13.242,25.135h0.625v0.625h-1.249v-0.625h-1.249v1.249h1.874v0.625h0.625v1.249h-0.625v0.625h-2.499v-0.625h-0.625v-0.625h1.249v0.625h1.249v-1.249h-1.874v-0.625h-0.625v-1.249h0.625v-0.625h2.499V25.135z M15.741,28.883h2.499v-0.625h0.625v-1.249H18.24v-0.625h-1.874v-1.249h1.249v0.625h1.249v-0.625H18.24v-0.625h-2.499v0.625h-0.625v1.249h0.625v0.625h1.874v1.249h-1.249v-0.625h-1.249v0.625h0.625V28.883z M23.237,25.76h0.625v1.874h-0.625v0.625h-0.625v0.625h-1.249h-1.249v-4.372h1.249h1.249v0.625h0.625V25.76z M22.612,25.76h-0.625v-0.625h-0.625v3.123h0.625v-0.625h0.625V25.76z M28.858,28.258h-1.249v-3.748H26.36v1.249h-0.625v0.625h0.625v1.874h-1.249v0.625h3.748V28.258z M33.231,24.511h-2.499v0.625h-0.625v0.625h1.249v-0.625h1.249v1.249h-1.249v0.625h1.249v1.249h-1.249v-0.625h-1.249v0.625h0.625v0.625h2.499v-0.625h0.625v-1.249h-0.625v-0.625h0.625v-1.249h-0.625V24.511z M38.228,25.135h0.625v3.123h-0.625v0.625h-2.499v-0.625h-0.625v-3.123h0.625v-0.625h2.499V25.135z M37.603,25.135h-1.249v1.249h0.625v0.625h-0.625v1.249h1.249v-1.874h-0.625V25.76h0.625V25.135z M42.601,25.76v-0.625h-1.249v1.249h1.874v0.625h0.625v1.249h-0.625v0.625h-2.499v-0.625h-0.625v-3.123h0.625v-0.625h2.499v0.625h0.625v0.625H42.601z M41.351,27.009v1.249h1.249v-1.249H41.351z"/>
+					<path d="M33.231,30.132h-2.499v0.625h-0.625v1.249h0.625v0.625h-0.625v1.249h0.625v0.625h2.499V33.88h0.625v-1.249h-0.625v-0.625h0.625v-1.249h-0.625V30.132z M32.606,33.88h-1.249v-1.249h1.249V33.88z M32.606,32.006h-1.249v-1.249h1.249V32.006z M28.858,32.631h0.625v0.625h-0.625v1.249h-1.249v-1.249h-2.499v-0.625v-0.625h1.249v0.625h1.249v-0.625H26.36v-0.625h0.625v-0.625h0.625v-0.625h1.249v0.625v0.625v0.625V32.631z M22.612,30.757h1.249v0.625h-0.625v0.625h-0.625v1.249h0.625v0.625h0.625v0.625h-1.249V33.88h-1.249v0.625h-1.249V33.88h0.625v-0.625h0.625v-1.249h-0.625v-0.625h-0.625v-0.625h1.249v0.625h1.249V30.757z M13.242,30.132h-2.499v0.625h-0.625v3.123h0.625v0.625h2.499V33.88h0.625v-1.249h-0.625v-0.625h-1.874v-1.249h1.249v0.625h1.249v-0.625h-0.625V30.132z M12.618,32.631v1.249h-1.249v-1.249H12.618z M18.864,32.631h0.625v0.625h-0.625v1.249h-1.249v-1.249h-2.499v-0.625v-0.625h1.249v0.625h1.249v-0.625h-1.249v-0.625h0.625v-0.625h0.625v-0.625h1.249v0.625v0.625v0.625V32.631z"/>
+				</g>
+			</g>
+
+			<g class="pads">
+				<g class="pads-left" transform="translate(0 0.322)">
+					<circle id="connector0pin" class="pad-rst" cx="3.6" cy="3.6"  r="2.05" fill="none" stroke="#9A916C" stroke-width="1.5"/>
+					<circle id="connector1pin" class="pad-a0"  cx="3.6" cy="10.8" r="2.05" fill="none" stroke="#9A916C" stroke-width="1.5"/>
+					<circle id="connector2pin" class="pad-d0"  cx="3.6" cy="18"   r="2.05" fill="none" stroke="#9A916C" stroke-width="1.5"/>
+					<circle id="connector3pin" class="pad-d5"  cx="3.6" cy="25.2" r="2.05" fill="none" stroke="#9A916C" stroke-width="1.5"/>
+					<circle id="connector4pin" class="pad-d6"  cx="3.6" cy="32.4" r="2.05" fill="none" stroke="#9A916C" stroke-width="1.5"/>
+					<circle id="connector5pin" class="pad-d7"  cx="3.6" cy="39.6" r="2.05" fill="none" stroke="#9A916C" stroke-width="1.5"/>
+					<circle id="connector6pin" class="pad-d8"  cx="3.6" cy="46.8" r="2.05" fill="none" stroke="#9A916C" stroke-width="1.5"/>
+					<circle id="connector7pin" class="pad-3v3" cx="3.6" cy="54"   r="2.05" fill="none" stroke="#9A916C" stroke-width="1.5"/>
+				</g>
+				<g class="pads-right" transform="translate(64.8 0.322)">
+					<circle id="connector8pin"  class="pad-5v" cx="3.6" cy="54"   r="2.05" fill="none" stroke="#9A916C" stroke-width="1.5"/>
+					<circle id="connector9pin"  class="pad-g"  cx="3.6" cy="46.8" r="2.05" fill="none" stroke="#9A916C" stroke-width="1.5"/>
+					<circle id="connector10pin" class="pad-d4" cx="3.6" cy="39.6" r="2.05" fill="none" stroke="#9A916C" stroke-width="1.5"/>
+					<circle id="connector11pin" class="pad-d3" cx="3.6" cy="32.4" r="2.05" fill="none" stroke="#9A916C" stroke-width="1.5"/>
+					<circle id="connector12pin" class="pad-d2" cx="3.6" cy="25.2" r="2.05" fill="none" stroke="#9A916C" stroke-width="1.5"/>
+					<circle id="connector13pin" class="pad-d1" cx="3.6" cy="18"   r="2.05" fill="none" stroke="#9A916C" stroke-width="1.5"/>
+					<circle id="connector14pin" class="pad-rx" cx="3.6" cy="10.8" r="2.05" fill="none" stroke="#9A916C" stroke-width="1.5"/>
+					<circle id="connector15pin" class="pad-tx" cx="3.6" cy="3.6"  r="2.05" fill="none" stroke="#9A916C" stroke-width="1.5"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</g>
+</svg>
+<text x="866.0" y="346.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="10.5" font-weight="bold" fill="#334155">SSD1306 OLED</text>
+<g filter="url(#soft)"><rect x="827" y="427" width="36" height="62" rx="8" fill="#ffffff" stroke="#cbd5e1"/></g>
+<svg x="830" y="430" width="30" height="56" viewBox="0 0 21.467 40.565" preserveAspectRatio="xMidYMid meet">
+
+<g id="breadboard">
+	<rect id="connector0pin" x="4.793" y="35.307" fill="none" width="2.989" height="1"/>
+	<rect id="connector1pin" x="14.793" y="35.307" fill="none" width="2.992" height="1"/>
+
+	<line  id="connector0leg" stroke-linecap="round" x1="6.287" y1="40.565" x2="6.287" y2="74.754" stroke="#8C8C8C" fill="none" stroke-width="2.988" />
+	<line  id="connector1leg" stroke-linecap="round" x1="16.29" y1="40.565" x2="16.29" y2="74.754" stroke="#8C8C8C" fill="none" stroke-width="2.988" />
+
+	<rect x="4.793" y="26.916" fill="#8C8C8C" width="2.988" height="13.649"/>
+	<path fill="#8C8C8C" d="M17.784,40.565c0-1.63-1.479-2.92-2.9-4.155c-0.578-0.51-1.666-1.391-1.666-1.979v-7.598h-3.002v8.028
+		c0,1.47,1.316,2.609,2.703,3.817c0.617,0.522,1.873,1.736,1.873,2.458"/>
+	<g id="g12">
+		<path id="color_path14" opacity="0.3" fill="#E60000" d="M19.685,18.057V9.845
+			C19.685,4.41,15.285,0,9.844,0C4.41,0,0,4.402,0,9.845v18.957c2.047,2.293,5.69,3.823,9.844,3.823
+			c6.416,0,11.623-3.636,11.623-8.138v-2.116C21.466,20.784,20.808,19.31,19.685,18.057z"/>
+		<path id="path16" opacity="0.5" fill="#E6E6E6" d="M19.685,18.057V9.845
+			C19.685,4.41,15.285,0,9.844,0C4.41,0,0,4.402,0,9.845v18.957c2.047,2.293,5.69,3.823,9.844,3.823
+			c6.416,0,11.623-3.636,11.623-8.138v-2.116C21.466,20.784,20.808,19.31,19.685,18.057z"/>
+		<path id="path18" opacity="0.9" fill="#D1D1D1" d="M19.685,18.057v4.313
+			c0,3.804-4.397,6.896-9.841,6.896C4.41,29.266,0,26.184,0,22.37v4.313V28.8c2.047,2.294,5.69,3.823,9.844,3.823
+			c6.416,0,11.623-3.636,11.623-8.137V22.37C21.466,20.784,20.808,19.31,19.685,18.057z"/>
+		<path id="color_path20" opacity="0.7" fill="#E60000" d="M19.685,18.057v4.313
+			c0,3.804-4.397,6.896-9.841,6.896C4.41,29.266,0,26.184,0,22.37v4.313V28.8c2.047,2.294,5.69,3.823,9.844,3.823
+			c6.416,0,11.623-3.636,11.623-8.137V22.37C21.466,20.784,20.808,19.31,19.685,18.057z"/>
+		<path id="color_path22" opacity="0.25" fill="#E60000" d="M19.685,18.057v4.313c0,3.804-4.397,6.896-9.841,6.896
+			C4.41,29.266,0,26.184,0,22.37v4.313c2.047,2.292,5.69,3.823,9.844,3.823c6.416,0,11.623-3.636,11.623-8.137
+			C21.466,20.784,20.808,19.31,19.685,18.057z"/>
+		<ellipse id="ellipse24" opacity="0.25" fill="#E6E6E6" cx="9.844" cy="22.37" rx="9.843" ry="6.89"/>
+		<ellipse id="color_ellipse26" opacity="0.25" fill="#E60000" cx="9.844" cy="22.37" rx="9.843" ry="6.89"/>
+		<polygon id="polygon28" fill="#666666" points="3.06,13.4 3.06,22.371 4.439,22.371 4.439,18.187 8.355,18.187 13.906,12.229 
+			4.732,12.229 "/>
+		<polygon id="polygon30" fill="#666666" points="14.97,11.839 15.576,12.547 10.294,18.187 15.361,18.187 15.361,22.371 
+			16.63,22.371 16.63,11.839 "/>
+		<path id="color_path32" opacity="0.65" fill="#E60000" d="M19.685,18.057V9.845
+			C19.685,4.41,15.285,0,9.844,0C4.41,0,0,4.402,0,9.845v18.957c2.047,2.293,5.69,3.823,9.844,3.823
+			c6.416,0,11.623-3.636,11.623-8.138v-2.116C21.466,20.784,20.808,19.31,19.685,18.057z"/>
+		<path id="path34" opacity="0.5" fill="#FFFFFF" d="M14.428,5.214l1.995-0.38
+			c-1.169-1.572-2.892-2.719-4.919-3.109l0.353,1.501C12.918,3.602,13.811,4.31,14.428,5.214z"/>
+		<path id="path36" opacity="0.5" fill="#FFFFFF" d="M1.067,27.675v2.111
+			c0.901,0.735,1.991,1.356,3.205,1.829v-2.118C3.052,29.03,1.971,28.411,1.067,27.675z"/>
+		<path id="path38" opacity="0.5" fill="#FFFFFF" d="M15.379,28.069
+			c-0.355,0.17-0.736,0.319-1.119,0.458c-0.081,0.027-0.163,0.056-0.247,0.081c-0.783,0.249-1.613,0.443-2.493,0.548
+			c-0.104,0.013-0.21,0.026-0.312,0.027c-0.445,0.042-0.894,0.081-1.348,0.081c-0.206,0-0.427-0.021-0.655-0.033
+			c-1.667-0.079-3.237-0.437-4.58-1.027V16.552V9.85c0-2.043,1.178-3.791,2.88-4.652L7.474,5.124l-1.733-2.1
+			c-2.319,1.393-3.875,3.92-3.875,6.822v16.535c-0.069-0.069-0.428-0.429-0.667-0.736l-0.427,0.955
+			c1.946,2.058,5.29,3.419,9.087,3.419c2.333,0,4.496-0.519,6.266-1.392l-0.732-0.568C15.379,28.069,15.379,28.069,15.379,28.069z"
+			/>
+	</g>
+</g>
+</svg>
+<text x="845.0" y="502.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="10.5" font-weight="bold" fill="#334155">Warning LED</text>
+<rect x="228.8" y="252.4" width="34" height="17" rx="8" fill="#ffffff" stroke="#d97706" stroke-opacity="0.4"/>
+<text x="245.8" y="265.4" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#334155">AO</text>
+<rect x="703.1" y="314.3" width="36" height="17" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-opacity="0.4"/>
+<text x="721.1" y="327.3" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#334155">SDA</text>
+<rect x="747.5" y="291.6" width="36" height="17" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-opacity="0.4"/>
+<text x="765.5" y="304.6" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#334155">SCL</text>
+<rect x="717.5" y="406.0" width="42" height="17" rx="8" fill="#ffffff" stroke="#f97316" stroke-opacity="0.4"/>
+<text x="738.5" y="419.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#334155">WARN</text>
+<rect x="70.2" y="572.9" width="34" height="17" rx="8" fill="#ffffff" stroke="#ef4444" stroke-opacity="0.4"/>
+<text x="87.2" y="585.9" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#334155">5V</text>
+<rect x="381.9" y="490.1" width="36" height="17" rx="8" fill="#ffffff" stroke="#ef4444" stroke-opacity="0.4"/>
+<text x="399.9" y="503.1" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#334155">3V3</text>
+<rect x="129.9" y="507.1" width="36" height="17" rx="8" fill="#ffffff" stroke="#334155" stroke-opacity="0.4"/>
+<text x="147.9" y="520.1" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#334155">GND</text>
+<rect x="330.7" y="573.5" width="36" height="17" rx="8" fill="#ffffff" stroke="#334155" stroke-opacity="0.4"/>
+<text x="348.7" y="586.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#334155">GND</text>
+<rect x="641.3" y="439.9" width="36" height="17" rx="8" fill="#ffffff" stroke="#334155" stroke-opacity="0.4"/>
+<text x="659.3" y="452.9" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#334155">GND</text>
+<rect x="657.8" y="232.7" width="96" height="17" rx="8" fill="#ffffff" stroke="#0891b2" stroke-opacity="0.4"/>
+<text x="705.8" y="245.7" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#334155">Web Dashboard</text>
+<text x="22" y="682" font-family="Arial,sans-serif" font-size="10" fill="#64748b">Project 12 | Animated diagram built with real Fritzing component artwork | Swadhin Biswas</text>
+<text x="1078" y="682" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#64748b">swadhinbiswas.cse@gmail.com</text>
+</svg>

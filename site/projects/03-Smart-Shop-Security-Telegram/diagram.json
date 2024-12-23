@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "author": "Swadhin Biswas",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-hc-sr04",
+      "id": "us",
+      "top": 360,
+      "left": 120,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pir-motion-sensor",
+      "id": "pir",
+      "top": 360,
+      "left": 330,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz",
+      "top": 700,
+      "left": 120,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "esp:18",
+      "us:TRIG",
+      "",
+      []
+    ],
+    [
+      "esp:19",
+      "us:ECHO",
+      "",
+      []
+    ],
+    [
+      "esp:2",
+      "pir:OUT",
+      "",
+      []
+    ],
+    [
+      "esp:23",
+      "bz:2",
+      "",
+      []
+    ],
+    [
+      "us:VCC",
+      "esp:5V",
+      "",
+      []
+    ],
+    [
+      "us:GND",
+      "esp:GND",
+      "",
+      []
+    ],
+    [
+      "pir:VCC",
+      "esp:5V",
+      "",
+      []
+    ],
+    [
+      "pir:GND",
+      "esp:GND",
+      "",
+      []
+    ],
+    [
+      "bz:1",
+      "esp:GND",
+      "",
+      []
+    ]
+  ],
+  "dependencies": {}
+}
